@@ -2,6 +2,28 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 392531203,
+      "name": {
+        "cn": "Sounds Of The Orchestra"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1792270126111,
+      "_discountType": "app"
+    },
+    {
+      "id": 413898473,
+      "name": {
+        "cn": "djTurntables"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1792270126111,
+      "_discountType": "app"
+    },
+    {
       "id": 497734847,
       "name": {
         "cn": "MyPoint PowerPoint Presentation Pro"
@@ -9,7 +31,18 @@
       "addType": "auto",
       "addSource": "paid-top",
       "_shouldBePaid": true,
-      "_externalSourceFirstSeen": 1792251871960,
+      "_externalSourceFirstSeen": 1792270123267,
+      "_discountType": "app"
+    },
+    {
+      "id": 516492507,
+      "name": {
+        "cn": "Hunting Calendar Deluxe"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1792270117676,
       "_discountType": "app"
     },
     {
@@ -20,7 +53,7 @@
       "addType": "auto",
       "addSource": "paid-top",
       "_shouldBePaid": true,
-      "_externalSourceFirstSeen": 1792251880730,
+      "_externalSourceFirstSeen": 1792270131415,
       "_discountType": "app"
     },
     {
@@ -31,7 +64,7 @@
       "addType": "auto",
       "addSource": "paid-top",
       "_shouldBePaid": true,
-      "_externalSourceFirstSeen": 1792251880730,
+      "_externalSourceFirstSeen": 1792270131415,
       "_discountType": "app"
     },
     {
@@ -42,18 +75,18 @@
       "addType": "external",
       "addSource": "OODATA",
       "_externalSource": "OODATA",
-      "_externalSourceFirstSeen": 1792251925954,
+      "_externalSourceFirstSeen": 1792270200089,
       "_discountType": "iap"
     },
     {
-      "id": 1317489990,
+      "id": 1037609940,
       "name": {
-        "cn": "遇见-开放世界捉宠冒险"
+        "cn": "B-System CBA Accordion Tutor"
       },
       "addType": "auto",
       "addSource": "paid-top",
       "_shouldBePaid": true,
-      "_externalSourceFirstSeen": 1792251878163,
+      "_externalSourceFirstSeen": 1792270126111,
       "_discountType": "app"
     },
     {
@@ -64,7 +97,7 @@
       "addType": "auto",
       "addSource": "paid-top",
       "_shouldBePaid": true,
-      "_externalSourceFirstSeen": 1792251869090,
+      "_externalSourceFirstSeen": 1792270120409,
       "_discountType": "app"
     },
     {
@@ -75,7 +108,7 @@
       "addType": "auto",
       "addSource": "paid-top",
       "_shouldBePaid": true,
-      "_externalSourceFirstSeen": 1792251871960,
+      "_externalSourceFirstSeen": 1792270123267,
       "_discountType": "app"
     },
     {
@@ -86,7 +119,7 @@
       "addType": "auto",
       "addSource": "paid-top",
       "_shouldBePaid": true,
-      "_externalSourceFirstSeen": 1792251866256,
+      "_externalSourceFirstSeen": 1792270117531,
       "_discountType": "app"
     },
     {
@@ -97,7 +130,7 @@
       "addType": "auto",
       "addSource": "paid-top",
       "_shouldBePaid": true,
-      "_externalSourceFirstSeen": 1792251871960,
+      "_externalSourceFirstSeen": 1792270123267,
       "_discountType": "app"
     },
     {
@@ -108,7 +141,7 @@
       "addType": "auto",
       "addSource": "paid-top",
       "_shouldBePaid": true,
-      "_externalSourceFirstSeen": 1792251871807,
+      "_externalSourceFirstSeen": 1792270123446,
       "_discountType": "app"
     },
     {
@@ -119,18 +152,73 @@
       "addType": "auto",
       "addSource": "paid-top",
       "_shouldBePaid": true,
-      "_externalSourceFirstSeen": 1792251871807,
+      "_externalSourceFirstSeen": 1792270123446,
       "_discountType": "app"
     },
     {
-      "id": 6781578484,
+      "id": 6763262937,
       "name": {
-        "cn": "演唱会抢票排座清单2026"
+        "cn": "Double Cam双摄录制"
       },
       "addType": "auto",
       "addSource": "paid-top",
       "_shouldBePaid": true,
-      "_externalSourceFirstSeen": 1792251880782,
+      "_externalSourceFirstSeen": 1792270123446,
+      "_discountType": "app"
+    },
+    {
+      "id": 6789770185,
+      "name": {
+        "cn": "改衣尺码记录-量体试穿助手2026"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1792270128816,
+      "_discountType": "app"
+    },
+    {
+      "id": 6762996384,
+      "name": {
+        "cn": "MRALA - Bedtime Reminder"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1792270128691,
+      "_discountType": "app"
+    },
+    {
+      "id": 6757993810,
+      "name": {
+        "cn": "爱禅"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1792270128691,
+      "_discountType": "app"
+    },
+    {
+      "id": 6749245492,
+      "name": {
+        "cn": "Baby Genie: Newborn Tracker"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1792270128691,
+      "_discountType": "app"
+    },
+    {
+      "id": 6760709923,
+      "name": {
+        "cn": "投资目标规划器 - 财务自由"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1792270131480,
       "_discountType": "app"
     },
     {
@@ -141,7 +229,7 @@
       "addType": "auto",
       "addSource": "paid-top",
       "_shouldBePaid": true,
-      "_externalSourceFirstSeen": 1792251880730,
+      "_externalSourceFirstSeen": 1792270131415,
       "_discountType": "app"
     },
     {
@@ -152,7 +240,7 @@
       "addType": "auto",
       "addSource": "paid-top",
       "_shouldBePaid": true,
-      "_externalSourceFirstSeen": 1792251880730,
+      "_externalSourceFirstSeen": 1792270131415,
       "_discountType": "app"
     },
     {
@@ -163,7 +251,7 @@
       "addType": "external",
       "addSource": "OODATA",
       "_externalSource": "OODATA",
-      "_externalSourceFirstSeen": 1792251925954,
+      "_externalSourceFirstSeen": 1792270200089,
       "_discountType": "iap"
     },
     {
@@ -174,7 +262,7 @@
       "addType": "external",
       "addSource": "OODATA",
       "_externalSource": "OODATA",
-      "_externalSourceFirstSeen": 1792251925954,
+      "_externalSourceFirstSeen": 1792270200089,
       "_discountType": "iap"
     },
     {
@@ -185,7 +273,7 @@
       "addType": "external",
       "addSource": "OODATA",
       "_externalSource": "OODATA",
-      "_externalSourceFirstSeen": 1792251925954,
+      "_externalSourceFirstSeen": 1792270200089,
       "_discountType": "iap"
     },
     {
@@ -196,7 +284,7 @@
       "addType": "external",
       "addSource": "OODATA",
       "_externalSource": "OODATA",
-      "_externalSourceFirstSeen": 1792251925954,
+      "_externalSourceFirstSeen": 1792270200089,
       "_discountType": "iap"
     },
     {
@@ -207,7 +295,7 @@
       "addType": "external",
       "addSource": "OODATA",
       "_externalSource": "OODATA",
-      "_externalSourceFirstSeen": 1792251925954,
+      "_externalSourceFirstSeen": 1792270200089,
       "_discountType": "iap"
     },
     {
@@ -218,7 +306,7 @@
       "addType": "external",
       "addSource": "OODATA",
       "_externalSource": "OODATA",
-      "_externalSourceFirstSeen": 1792251925954,
+      "_externalSourceFirstSeen": 1792270200089,
       "_discountType": "iap"
     },
     {
@@ -229,7 +317,7 @@
       "addType": "external",
       "addSource": "OODATA",
       "_externalSource": "OODATA",
-      "_externalSourceFirstSeen": 1792251925954,
+      "_externalSourceFirstSeen": 1792270200089,
       "_discountType": "iap"
     },
     {
@@ -240,7 +328,7 @@
       "addType": "external",
       "addSource": "OODATA",
       "_externalSource": "OODATA",
-      "_externalSourceFirstSeen": 1792251925954,
+      "_externalSourceFirstSeen": 1792270200089,
       "_discountType": "iap"
     },
     {
@@ -251,7 +339,7 @@
       "addType": "external",
       "addSource": "OODATA",
       "_externalSource": "OODATA",
-      "_externalSourceFirstSeen": 1792251925954,
+      "_externalSourceFirstSeen": 1792270200089,
       "_discountType": "iap"
     },
     {
@@ -262,7 +350,7 @@
       "addType": "external",
       "addSource": "OODATA",
       "_externalSource": "OODATA",
-      "_externalSourceFirstSeen": 1792251925954,
+      "_externalSourceFirstSeen": 1792270200089,
       "_discountType": "iap"
     },
     {
@@ -273,7 +361,7 @@
       "addType": "external",
       "addSource": "OODATA",
       "_externalSource": "OODATA",
-      "_externalSourceFirstSeen": 1792251925954,
+      "_externalSourceFirstSeen": 1792270200089,
       "_discountType": "iap"
     },
     {
@@ -285,7 +373,7 @@
       "addSource": "OODATA",
       "_shouldBePaid": true,
       "_externalSource": "OODATA",
-      "_externalSourceFirstSeen": 1792251925954,
+      "_externalSourceFirstSeen": 1792270200089,
       "_discountType": "app"
     },
     {
@@ -297,7 +385,7 @@
       "addSource": "OODATA",
       "_shouldBePaid": true,
       "_externalSource": "OODATA",
-      "_externalSourceFirstSeen": 1792251925954,
+      "_externalSourceFirstSeen": 1792270200089,
       "_discountType": "app"
     },
     {
@@ -309,7 +397,7 @@
       "addSource": "OODATA",
       "_shouldBePaid": true,
       "_externalSource": "OODATA",
-      "_externalSourceFirstSeen": 1792251925954,
+      "_externalSourceFirstSeen": 1792270200089,
       "_discountType": "app"
     },
     {
@@ -321,7 +409,7 @@
       "addSource": "OODATA",
       "_shouldBePaid": true,
       "_externalSource": "OODATA",
-      "_externalSourceFirstSeen": 1792251925954,
+      "_externalSourceFirstSeen": 1792270200089,
       "_discountType": "app"
     },
     {
@@ -7135,12 +7223,13 @@
       "name": {
         "cn": "影转工坊"
       },
-      "addType": "external",
-      "addSource": "OODATA",
+      "addType": "auto",
+      "addSource": "paid-top",
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1790969096702,
-      "_discountType": "iap",
-      "allowNotification": false
+      "_discountType": "app",
+      "allowNotification": false,
+      "_shouldBePaid": true
     },
     {
       "id": 6806190248,
