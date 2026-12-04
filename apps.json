@@ -2,6 +2,349 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 374098312,
+      "name": {
+        "cn": "Unicode Pad"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796390938887,
+      "_discountType": "app"
+    },
+    {
+      "id": 574399713,
+      "name": {
+        "cn": "口袋雷达：天气地图"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796390938948,
+      "_discountType": "app"
+    },
+    {
+      "id": 893103463,
+      "name": {
+        "cn": "PSOFT Audio Player"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796390947163,
+      "_discountType": "app"
+    },
+    {
+      "id": 1073031404,
+      "name": {
+        "cn": "超级视频增强器"
+      },
+      "addType": "external",
+      "addSource": "GoFans",
+      "_shouldBePaid": true,
+      "_externalSource": "GoFans",
+      "_externalSourceFirstSeen": 1796390995688,
+      "_discountType": "app"
+    },
+    {
+      "id": 1245148768,
+      "name": {
+        "cn": "Coordinates Pro"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796390947045,
+      "_discountType": "app"
+    },
+    {
+      "id": 1374808445,
+      "name": {
+        "cn": "AnyMP4 HEIC到JPG格式转换器"
+      },
+      "addType": "external",
+      "addSource": "GoFans",
+      "_shouldBePaid": true,
+      "_externalSource": "GoFans",
+      "_externalSourceFirstSeen": 1796390995688,
+      "_discountType": "app"
+    },
+    {
+      "id": 1501287711,
+      "name": {
+        "cn": "Drum PAD + - Real Finger Drums"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796390947163,
+      "_discountType": "app"
+    },
+    {
+      "id": 1560602847,
+      "name": {
+        "cn": "催眠球"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796390950107,
+      "_discountType": "app"
+    },
+    {
+      "id": 6828963028,
+      "name": {
+        "cn": "Action On You: 德州扑克计时器"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796390938887,
+      "_discountType": "app"
+    },
+    {
+      "id": 6824056270,
+      "name": {
+        "cn": "译口同声 - 离线中英翻译"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796390938887,
+      "_discountType": "app"
+    },
+    {
+      "id": 6760742039,
+      "name": {
+        "cn": "CleanTube - 广告拦截器"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796390938887,
+      "_discountType": "app"
+    },
+    {
+      "id": 6759715338,
+      "name": {
+        "cn": "Scrolly - 自动网页滚屏"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796390938887,
+      "_discountType": "app"
+    },
+    {
+      "id": 6787668893,
+      "name": {
+        "cn": "Alamo L92 Airport"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796390941626,
+      "_discountType": "app"
+    },
+    {
+      "id": 6801777860,
+      "name": {
+        "cn": "OC催 - 有自家OC陪伴的画师接稿排单账本"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796390944395,
+      "_discountType": "app"
+    },
+    {
+      "id": 6806084464,
+      "name": {
+        "cn": "Tackie: Visual Sticky Notes"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796390944395,
+      "_discountType": "app"
+    },
+    {
+      "id": 6833747321,
+      "name": {
+        "cn": "拾色四季"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796390943698,
+      "_discountType": "app"
+    },
+    {
+      "id": 6739734338,
+      "name": {
+        "cn": "暗夜相机"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796390943698,
+      "_discountType": "app"
+    },
+    {
+      "id": 6748384856,
+      "name": {
+        "cn": "水印相机打卡-拍照打卡"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796390943698,
+      "_discountType": "app"
+    },
+    {
+      "id": 6762130815,
+      "name": {
+        "cn": "Pinple - 拼图抠图"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796390943698,
+      "_discountType": "app"
+    },
+    {
+      "id": 6754994181,
+      "name": {
+        "cn": "Easy Pano"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796390943698,
+      "_discountType": "app"
+    },
+    {
+      "id": 6742632974,
+      "name": {
+        "cn": "muisx - AI音乐"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796390947163,
+      "_discountType": "app"
+    },
+    {
+      "id": 6830418753,
+      "name": {
+        "cn": "Super C80: Epic Synth + MPE"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796390947163,
+      "_discountType": "app"
+    },
+    {
+      "id": 6448686968,
+      "name": {
+        "cn": "S:G LiDAR - Infrared Laser Cam"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796390949724,
+      "_discountType": "app"
+    },
+    {
+      "id": 6785911873,
+      "name": {
+        "cn": "鹿音笔 - 手表录音转文字 · Ai笔记。"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796390949724,
+      "_discountType": "app"
+    },
+    {
+      "id": 6790083798,
+      "name": {
+        "cn": "四高记-血糖血压血脂尿酸健康日记记录统计趋势助手版"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796390950107,
+      "_discountType": "app"
+    },
+    {
+      "id": 6833407855,
+      "name": {
+        "cn": "百炼仙途-凡骨亦可证长生"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796390949679,
+      "_discountType": "app"
+    },
+    {
+      "id": 6829387540,
+      "name": {
+        "cn": "中草药知识"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796390952747,
+      "_discountType": "app"
+    },
+    {
+      "id": 6504250824,
+      "name": {
+        "cn": "深海记词"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796390952747,
+      "_discountType": "app"
+    },
+    {
+      "id": 6841265565,
+      "name": {
+        "cn": "拼音学习·口袋拼音课"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796390952747,
+      "_discountType": "app"
+    },
+    {
+      "id": 6828719726,
+      "name": {
+        "cn": "登登围棋"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796390952747,
+      "_discountType": "app"
+    },
+    {
+      "id": 6775072393,
+      "name": {
+        "cn": "AtomWise"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796390952747,
+      "_discountType": "app"
+    },
+    {
       "id": 289068865,
       "name": {
         "cn": "i41CX+"
@@ -56481,8 +56824,8 @@
       "name": {
         "cn": "分贝声级计 - 专业的环境噪声测量"
       },
-      "addType": "external",
-      "addSource": "OODATA",
+      "addType": "auto",
+      "addSource": "paid-top",
       "_shouldBePaid": true,
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1782528654877,
