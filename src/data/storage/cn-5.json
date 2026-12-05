@@ -1,4 +1,421 @@
 {
+  "6780174482": {
+    "name": "数控快算-车床编程助手",
+    "trackName": "数控快算-车床编程助手",
+    "maxPriceInfo": {
+      "price": 1,
+      "formattedPrice": "¥1.00",
+      "专业版 · 永久买断": "¥228.00",
+      "专业版 · 年订阅": "¥128.00",
+      "专业版 · 月订阅": "¥38.00",
+      "专业版 · 周订阅": "¥9.90"
+    },
+    "minPriceInfo": {
+      "price": 1,
+      "formattedPrice": "¥1.00",
+      "专业版 · 永久买断": "¥228.00",
+      "专业版 · 年订阅": "¥128.00",
+      "专业版 · 月订阅": "¥38.00",
+      "专业版 · 周订阅": "¥9.90"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1782330186248,
+          "price": 1,
+          "formattedPrice": "¥1.00",
+          "inAppPurchases": {
+            "专业版 · 永久买断": "¥228.00",
+            "专业版 · 年订阅": "¥128.00",
+            "专业版 · 月订阅": "¥38.00",
+            "专业版 · 周订阅": "¥9.90"
+          }
+        }
+      ]
+    ],
+    "trackViewUrl": "https://apps.apple.com/cn/app/%E6%95%B0%E6%8E%A7%E5%BF%AB%E7%AE%97-%E8%BD%A6%E5%BA%8A%E7%BC%96%E7%A8%8B%E5%8A%A9%E6%89%8B/id6780174482?uo=4",
+    "description": "站在数控车床旁边，最耗时间的往往不是切削，而是查表、手算坐标、反复改程序。数控快算把车间高频计算和参考程序生成装进手机：输入参数即得结果，并可输出 G 代码与宏程序骨架，减少翻手册和重复编程。 【为什么用车床师傅都在用的计算方式】 纯离线：无需登录，车间无网也能算；数据保存在本机 18 种切点：外圆/内孔/外形常见结构，示意图 + 公式 + 坐标 + G 代码一步输出 刀尖补偿：支持刀尖半径 R 与 Z 向偏移，贴近真实编程 机床预设：Fanuc / 广数 / 凯恩帝 / 新代程序头，切换机床更快 一键复制：算完即抄，适合机床边快速录入 【切点计算】 角度接圆弧、圆弧接角度、台阶、锥面、内孔/外圆等 18 种场景；收藏常用模板，下次直接复用。 【螺纹与切槽】 公制粗牙/细牙自动查表，G92 / G76 程序生成 梯形 Tr、管螺纹 G/R、美制 UNC/UNF/UNEF、多头螺纹 外径槽 / 内孔槽 / 端面槽 G75；锥度支持起刀、退刀与 G 代码 【宏程序库】 G75 切槽、G83 啄钻、椭圆、抛物线、蜗杆、油槽、八字油槽、网纹、异形槽、G76 螺纹、G71/G70 轮廓粗精加工；参数可保存为「我的模板」。 【15 项工具箱】 锥度、公差配合、线速度/转速进给、三角函数、解三角形、对角、材料重量、粗糙度、刀尖方位、单位换算、切削功率估算、G/M 码速查等。 【记录与设置】 自动保存计算记录，支持筛选、复制；8 种界面语言；深色模式；专业版支持数据备份/恢复。 【专业版】 免费可用基础工具与公制三角螺纹 M、管螺纹 G。订阅或永久买断解锁切点、全部宏程序、G92/G76、备份、无限收藏等。价格以 App 内显示为准；订阅自动续费，可在 Apple ID → 订阅 中取消。购买即表示同意用户协议及内购说明。 【适合谁】 数控车工、调机师傅、编程员、机加工技师、小厂工艺负责人、职业院校与培训学员。 【重要说明】 本 App 输出参考值、参考程序骨架与计算结果，不连接机床、不下发程序、不控制设备。加工前请核对图纸、工艺卡、机床参数与安全规范，试切确认后再用于生产。 隐私政策：https://cy.xyysh.top/privacy/lathecalc 用户协议：https://cy.xyysh.top/terms/lathecalc 内购说明：https://cy.xyysh.top/iap/lathecalc 使用条款（EULA）：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/ 技术支持：通过 App Store 应用页面联系我们。",
+    "fullDescription": "站在数控车床旁边，最耗时间的往往不是切削，而是查表、手算坐标、反复改程序。数控快算把车间高频计算和参考程序生成装进手机：输入参数即得结果，并可输出 G 代码与宏程序骨架，减少翻手册和重复编程。 【为什么用车床师傅都在用的计算方式】 纯离线：无需登录，车间无网也能算；数据保存在本机 18 种切点：外圆/内孔/外形常见结构，示意图 + 公式 + 坐标 + G 代码一步输出 刀尖补偿：支持刀尖半径 R 与 Z 向偏移，贴近真实编程 机床预设：Fanuc / 广数 / 凯恩帝 / 新代程序头，切换机床更快 一键复制：算完即抄，适合机床边快速录入 【切点计算】 角度接圆弧、圆弧接角度、台阶、锥面、内孔/外圆等 18 种场景；收藏常用模板，下次直接复用。 【螺纹与切槽】 公制粗牙/细牙自动查表，G92 / G76 程序生成 梯形 Tr、管螺纹 G/R、美制 UNC/UNF/UNEF、多头螺纹 外径槽 / 内孔槽 / 端面槽 G75；锥度支持起刀、退刀与 G 代码 【宏程序库】 G75 切槽、G83 啄钻、椭圆、抛物线、蜗杆、油槽、八字油槽、网纹、异形槽、G76 螺纹、G71/G70 轮廓粗精加工；参数可保存为「我的模板」。 【15 项工具箱】 锥度、公差配合、线速度/转速进给、三角函数、解三角形、对角、材料重量、粗糙度、刀尖方位、单位换算、切削功率估算、G/M 码速查等。 【记录与设置】 自动保存计算记录，支持筛选、复制；8 种界面语言；深色模式；专业版支持数据备份/恢复。 【专业版】 免费可用基础工具与公制三角螺纹 M、管螺纹 G。订阅或永久买断解锁切点、全部宏程序、G92/G76、备份、无限收藏等。价格以 App 内显示为准；订阅自动续费，可在 Apple ID → 订阅 中取消。购买即表示同意用户协议及内购说明。 【适合谁】 数控车工、调机师傅、编程员、机加工技师、小厂工艺负责人、职业院校与培训学员。 【重要说明】 本 App 输出参考值、参考程序骨架与计算结果，不连接机床、不下发程序、不控制设备。加工前请核对图纸、工艺卡、机床参数与安全规范，试切确认后再用于生产。 隐私政策：https://cy.xyysh.top/privacy/lathecalc 用户协议：https://cy.xyysh.top/terms/lathecalc 内购说明：https://cy.xyysh.top/iap/lathecalc 使用条款（EULA）：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/ 技术支持：通过 App Store 应用页面联系我们。",
+    "summaryDescription": "站在数控车床旁边，最耗时间的往往不是切削，而是查表、手算坐标、反复改程序。数控快算把车间高频计算和参考程序生成装进手机：输入参数即得结果，并可输出 G 代码与宏程序骨架，减少翻手册和重复编程。 【为什么用车床师傅都在用的计算方式】 纯离线：无需登录，车间无网也能算；数据保存在本机 18 种切点：外圆/内孔/外形常见结构，示意图 + 公式 + 坐标 + G 代码一步输出 刀尖补偿：支持刀尖半径 R 与 Z 向偏移，贴近真实编程 机床预设：Fanuc / 广数 / 凯恩帝 / 新代程序头，切换机床更快 一键复制：算完即抄，适合机床边快速录入 【切点计算】 角度接圆弧、圆弧接角度、台阶、锥面、内孔/外圆等 18 种场景；收藏常用模板，下次直接复用。 【螺纹与切槽】 公制粗牙/细牙自动查表，G92 / G76 程序生成 梯形 Tr、管螺纹 G/R、美制 UNC/UNF/UNEF、多头螺纹 外径槽 / 内孔槽 / 端面槽 G75；锥度支持起刀、退刀与 G 代码 【宏程序库】 G75 切槽、G83 啄钻、椭圆、抛物线、蜗杆、油槽、八字油槽、网纹、异形槽、G76 螺纹、G71/G70 轮廓粗精加工；参数可保存为「我的模板」。 【15 项工具箱】 锥度、公差配合、线速度/转速进给、三角函数、解三角形、对角、材料重量、粗糙度、刀尖方位、单位换算、切削功率估算、G/M 码速查等。 【记录与设置】 自动保存计算记录，支持筛选、复制；8 种界面语言；深色模式；专业版支持数据备份/恢复。 【专业版】 免费可用基础工具与公制三角螺纹 M、管螺纹 G。订阅或永久买断解锁切点、全部宏程序、G92/G76、备份、无限收藏等。价格以 App 内显示为准；订阅自动续费，可在 Apple ID → 订阅 中取消。购买即表示同意用户协议及内购说明。 【适合谁】 数控车工、调机师傅、编程员、机加工技师、小厂工艺负责人、职业院校与培训学员。 【重要说明】 本 App 输出参考值、参考程序骨架与计算结果，不连接机床、不下发程序、不控制设备。加工前请核对图纸、工艺卡、机床参数与安全规范，试切确认后再用于生产。 隐私政策：https://cy.xyysh.top/privacy/lathecalc 用户协议：https://cy.xyysh.top/terms/lathecalc 内购说明：https://cy.xyysh.top/iap/lathecalc 使用条款（EULA）：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/ 技术支持：通过 App Store 应用页面联系我们。",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/75/3b/6e/753b6e04-489f-ba87-be33-a093670598cf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/75/3b/6e/753b6e04-489f-ba87-be33-a093670598cf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "sellerName": "紫红 李",
+    "artistName": "紫红 李",
+    "screenshotUrls": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/10/2a/ca102a22-38fc-908d-fcf6-1c74e0b5f7c6/07.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/12/41/8412411f-b7b7-ff67-3767-cf828f70fee8/09.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/88/d8/7488d8bc-80e9-4660-6d95-9da1e8b84363/01.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b0/66/6c/b0666cd7-7d55-184b-1939-741b1b50c8c0/03.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/43/e0/ec/43e0ec24-de40-777d-2c9c-78ee93c839c9/08.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/f1/6e/0ff16e14-477e-f0bb-cdd1-84bb1dc3f1ef/10.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/24/7a/4b247ae8-dabb-df48-14ab-26b2af8ca907/06.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/89/f1/5c/89f15c10-292d-26b9-c2ad-36d03e323f0e/02.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0d/2c/f3/0d2cf36a-d1c4-1e9e-bcf6-838870e1305d/04.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/76/0b/71760bbf-7aa5-a4a7-71bb-4beb86e01936/05.png/320x480bb.jpg"
+    ],
+    "ipadScreenshotUrls": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/e2/d1/32e2d1fd-b6d0-7f3d-dbb8-316c6b0be2ce/03.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0f/86/a8/0f86a861-f2d0-49cf-73d6-ef610be7cdfe/05.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cb/ec/ab/cbecabc3-dc1e-0fec-6457-4579558700d8/07.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b1/4e/63/b14e638e-d148-a681-df07-2ae3c78c65a8/08.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/28/e7/d5/28e7d512-5268-cf26-7405-cab573ab7d72/09.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/98/2a/f5/982af5d2-34fe-4c1e-aa47-74e242c92c2e/10.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/28/b3/00/28b300fa-7eb7-0b87-2303-8400c4d681e5/02.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e7/46/d2/e746d2bf-1c49-9d8c-0cf0-7d6ed0a5767b/06.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/0a/2e/c10a2e3a-1012-6474-2366-3c7b05e8ac20/04.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/04/7b/73/047b73fe-1112-7a62-fb31-12ae98855496/01.png/360x480bb.jpg"
+    ],
+    "_externalSourceFirstSeen": 1782330151297
+  },
+  "6756975674": {
+    "name": "SoundSentry",
+    "trackName": "SoundSentry",
+    "maxPriceInfo": {
+      "price": 38,
+      "formattedPrice": "¥38.00"
+    },
+    "minPriceInfo": {
+      "price": 15,
+      "formattedPrice": "¥15.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1783619650181,
+          "price": 38,
+          "formattedPrice": "¥38.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
+          "timestamp": 1782336108398,
+          "price": 15,
+          "formattedPrice": "¥15.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ],
+    "trackViewUrl": "https://apps.apple.com/cn/app/soundsentry/id6756975674?uo=4",
+    "description": "专注时，让关键声音“主动找你”。 SoundSentry 会在后台监听环境音（需麦克风权限），并使用 iOS 的声音分析能力识别常见声音类别。当检测到你关心的声音（如婴儿哭声、宠物叫声、敲门声等）时，立即发送本地推送通知，帮助你在不摘耳机的情况下也能掌握家中状态。 适用场景 在家办公/学习：戴着降噪耳机也能收到提醒 婴儿看护：关注哭声、尖叫等提示 宠物看护：留意狗叫、异常动静 居家安全：敲门/警报等事件提醒 核心功能 选择你关心的声音类型：如婴儿哭声、狗叫、敲门等（具体可用类型以系统支持为准） 本地通知提醒：识别到目标声音后即时通知 隐私优先：默认在设备本地分析处理（不需要你训练模型） 权限说明 麦克风：用于监听环境音并进行声音识别 通知：用于在识别到目标声音后提醒你 （SoundSentry 不需要创建账号即可使用。） 免责声明：声音识别结果受环境噪声、距离、设备摆放等影响，建议在目标房间/区域内合理放置设备以获得更稳定效果。",
+    "fullDescription": "专注时，让关键声音“主动找你”。 SoundSentry 会在后台监听环境音（需麦克风权限），并使用 iOS 的声音分析能力识别常见声音类别。当检测到你关心的声音（如婴儿哭声、宠物叫声、敲门声等）时，立即发送本地推送通知，帮助你在不摘耳机的情况下也能掌握家中状态。 适用场景 在家办公/学习：戴着降噪耳机也能收到提醒 婴儿看护：关注哭声、尖叫等提示 宠物看护：留意狗叫、异常动静 居家安全：敲门/警报等事件提醒 核心功能 选择你关心的声音类型：如婴儿哭声、狗叫、敲门等（具体可用类型以系统支持为准） 本地通知提醒：识别到目标声音后即时通知 隐私优先：默认在设备本地分析处理（不需要你训练模型） 权限说明 麦克风：用于监听环境音并进行声音识别 通知：用于在识别到目标声音后提醒你 （SoundSentry 不需要创建账号即可使用。） 免责声明：声音识别结果受环境噪声、距离、设备摆放等影响，建议在目标房间/区域内合理放置设备以获得更稳定效果。",
+    "summaryDescription": "专注时，让关键声音“主动找你”。 SoundSentry 会在后台监听环境音（需麦克风权限），并使用 iOS 的声音分析能力识别常见声音类别。当检测到你关心的声音（如婴儿哭声、宠物叫声、敲门声等）时，立即发送本地推送通知，帮助你在不摘耳机的情况下也能掌握家中状态。 适用场景 在家办公/学习：戴着降噪耳机也能收到提醒 婴儿看护：关注哭声、尖叫等提示 宠物看护：留意狗叫、异常动静 居家安全：敲门/警报等事件提醒 核心功能 选择你关心的声音类型：如婴儿哭声、狗叫、敲门等（具体可用类型以系统支持为准） 本地通知提醒：识别到目标声音后即时通知 隐私优先：默认在设备本地分析处理（不需要你训练模型） 权限说明 麦克风：用于监听环境音并进行声音识别 通知：用于在识别到目标声音后提醒你 （SoundSentry 不需要创建账号即可使用。） 免责声明：声音识别结果受环境噪声、距离、设备摆放等影响，建议在目标房间/区域内合理放置设备以获得更稳定效果。",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/08/38/9e/08389ef8-25a1-c230-fee2-1791be0f0c9a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/08/38/9e/08389ef8-25a1-c230-fee2-1791be0f0c9a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+    "sellerName": "Kai Chen",
+    "artistName": "Kai Chen",
+    "screenshotUrls": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/0f/d7/b80fd74e-5f7b-9246-6039-74255b9a9771/IMG_9428.PNG/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/ef/dd/58efddae-1b1f-3222-91ad-e6ee4fe00c80/IMG_9429.PNG/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e9/c5/06/e9c50682-20ff-81bf-ca18-7c2d11eabb47/IMG_9AEEF33E1FAD-1.jpeg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ff/24/30/ff2430c0-4650-4058-9057-89809c9d6d4f/IMG_9430.PNG/320x480bb.jpg"
+    ],
+    "_externalSourceFirstSeen": 1782336078689
+  },
+  "6780750207": {
+    "name": "纪年速查-年号干支换算2026",
+    "trackName": "纪年速查-年号干支换算2026",
+    "maxPriceInfo": {
+      "price": 3,
+      "formattedPrice": "¥3.00"
+    },
+    "minPriceInfo": {
+      "price": 1,
+      "formattedPrice": "¥1.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1783693075085,
+          "price": 1,
+          "formattedPrice": "¥1.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
+          "timestamp": 1782342198283,
+          "price": 3,
+          "formattedPrice": "¥3.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ],
+    "trackViewUrl": "https://apps.apple.com/cn/app/%E7%BA%AA%E5%B9%B4%E9%80%9F%E6%9F%A5-%E5%B9%B4%E5%8F%B7%E5%B9%B2%E6%94%AF%E6%8D%A2%E7%AE%972026/id6780750207?uo=4",
+    "description": "纪年速查是一款面向古籍阅读、历史读书笔记和资料整理场景的离线参考工具，帮助用户快速看懂书中出现的年号、干支、朝代与公元年份。 核心功能： 1. 年号与公元互查：输入年号、皇帝、朝代或公元年份，快速定位对应年份范围。 2. 干支纪年换算：支持公元年份与干支年份互转，减少查表时间。 3. 朝代时间轴：按朝代浏览帝王、年号、起止年份，适合阅读时随手核对。 4. 阅读摘记卡：把查询结果保存为本地摘记，附书名、页码和备注。 5. 易混年份提醒：对跨年号、改元年份、同名年号进行提示，降低误记风险。 6. 本地收藏与搜索：常查条目可收藏，所有数据离线保存。 应用无需登录、无需联网、不收集个人数据，适合学生、历史读者、古籍爱好者和写作资料整理者一次性购买使用。",
+    "fullDescription": "纪年速查是一款面向古籍阅读、历史读书笔记和资料整理场景的离线参考工具，帮助用户快速看懂书中出现的年号、干支、朝代与公元年份。 核心功能： 1. 年号与公元互查：输入年号、皇帝、朝代或公元年份，快速定位对应年份范围。 2. 干支纪年换算：支持公元年份与干支年份互转，减少查表时间。 3. 朝代时间轴：按朝代浏览帝王、年号、起止年份，适合阅读时随手核对。 4. 阅读摘记卡：把查询结果保存为本地摘记，附书名、页码和备注。 5. 易混年份提醒：对跨年号、改元年份、同名年号进行提示，降低误记风险。 6. 本地收藏与搜索：常查条目可收藏，所有数据离线保存。 应用无需登录、无需联网、不收集个人数据，适合学生、历史读者、古籍爱好者和写作资料整理者一次性购买使用。",
+    "summaryDescription": "纪年速查是一款面向古籍阅读、历史读书笔记和资料整理场景的离线参考工具，帮助用户快速看懂书中出现的年号、干支、朝代与公元年份。 核心功能： 1. 年号与公元互查：输入年号、皇帝、朝代或公元年份，快速定位对应年份范围。 2. 干支纪年换算：支持公元年份与干支年份互转，减少查表时间。 3. 朝代时间轴：按朝代浏览帝王、年号、起止年份，适合阅读时随手核对。 4. 阅读摘记卡：把查询结果保存为本地摘记，附书名、页码和备注。 5. 易混年份提醒：对跨年号、改元年份、同名年号进行提示，降低误记风险。 6. 本地收藏与搜索：常查条目可收藏，所有数据离线保存。 应用无需登录、无需联网、不收集个人数据，适合学生、历史读者、古籍爱好者和写作资料整理者一次性购买使用。",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f8/94/60/f89460cb-4f9f-192c-b310-c19e1ec5d366/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f8/94/60/f89460cb-4f9f-192c-b310-c19e1ec5d366/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+    "sellerName": "Nanjing Yunxiaochuang Technology Co., Ltd",
+    "artistName": "Nanjing Yunxiaochuang Technology Co., Ltd",
+    "screenshotUrls": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ab/31/96/ab31966d-10e6-6c89-7364-c92052150b7c/marketing-first.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0a/bc/27/0abc2785-5eda-7df1-ef24-f04ca74d23af/01-home.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/25/3f/81/253f81ab-ed87-622e-aa13-2b04293a77cc/02-feature.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1b/e9/88/1be98809-87b1-dc61-b7ff-1987b19be253/03-settings.png/320x480bb.jpg"
+    ],
+    "_externalSourceFirstSeen": 1782342170874
+  },
+  "6782805105": {
+    "name": "放哪儿了？",
+    "trackName": "放哪儿了？",
+    "maxPriceInfo": {
+      "price": 1,
+      "formattedPrice": "¥1.00"
+    },
+    "minPriceInfo": {
+      "price": 1,
+      "formattedPrice": "¥1.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1782356172883,
+          "price": 1,
+          "formattedPrice": "¥1.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ],
+    "trackViewUrl": "https://apps.apple.com/cn/app/%E6%94%BE%E5%93%AA%E5%84%BF%E4%BA%86/id6782805105?uo=4",
+    "description": "总是忘记东西放在哪里？ 「放哪儿了」是一款轻量、简单的物品位置记录工具。 无论是钥匙、护照、文件、充电器，还是那些平时不常用却总在需要时找不到的东西，都可以随手记录下来。 主要功能： 快速记录物品位置 添加照片辅助查找 关键词搜索 收藏常用物品 编辑与删除记录 数据备份与恢复 多主题界面 所有数据默认保存在设备本地，不上传服务器。 放这儿，我帮你记着。",
+    "fullDescription": "总是忘记东西放在哪里？ 「放哪儿了」是一款轻量、简单的物品位置记录工具。 无论是钥匙、护照、文件、充电器，还是那些平时不常用却总在需要时找不到的东西，都可以随手记录下来。 主要功能： 快速记录物品位置 添加照片辅助查找 关键词搜索 收藏常用物品 编辑与删除记录 数据备份与恢复 多主题界面 所有数据默认保存在设备本地，不上传服务器。 放这儿，我帮你记着。",
+    "summaryDescription": "总是忘记东西放在哪里？ 「放哪儿了」是一款轻量、简单的物品位置记录工具。 无论是钥匙、护照、文件、充电器，还是那些平时不常用却总在需要时找不到的东西，都可以随手记录下来。 主要功能： 快速记录物品位置 添加照片辅助查找 关键词搜索 收藏常用物品 编辑与删除记录 数据备份与恢复 多主题界面 所有数据默认保存在设备本地，不上传服务器。 放这儿，我帮你记着。",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/0b/29/e60b2908-2509-2cc3-9793-41da2b60a61b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/0b/29/e60b2908-2509-2cc3-9793-41da2b60a61b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+    "sellerName": "天悦 汤",
+    "artistName": "天悦 汤",
+    "screenshotUrls": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a5/fd/44/a5fd441f-ccd0-8536-cbe2-207cff0774c4/Screenshot1.PNG/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ee/41/fc/ee41fced-3926-e53e-123c-36c42eb0ec23/Screenshot2.PNG/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/c9/06/b2c906ed-6d60-e96f-bc90-38929f1d8f6f/Screenshot3.PNG/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/d5/2d/4ed52d99-0d39-5991-cbe7-74d2ae535f16/Screenshot4.PNG/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/73/72/8e/73728e24-9db7-78c5-a000-544c36efb1af/Screenshot5.PNG/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2b/f0/ff/2bf0ffc5-7f60-e09a-2f8b-87da92692749/Screenshot6.PNG/320x480bb.jpg"
+    ],
+    "_externalSourceFirstSeen": 1782356142718
+  },
+  "6774956996": {
+    "name": "习惯打卡：自律计划、目标管理与专注计时器",
+    "trackName": "习惯打卡：自律计划、目标管理与专注计时器",
+    "maxPriceInfo": {
+      "price": 0,
+      "formattedPrice": "免费",
+      "Habit Tracker Premium": "¥22.00"
+    },
+    "minPriceInfo": {
+      "price": 0,
+      "formattedPrice": "免费",
+      "Habit Tracker Premium": "¥0.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1790812648261,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "Habit Tracker Premium": "¥22.00"
+          }
+        },
+        {
+          "timestamp": 1790796523053,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Habit Tracker Premium": "¥22.00"
+          }
+        }
+      ],
+      [
+        {
+          "timestamp": 1786114511103,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "Habit Tracker Premium": "¥22.00"
+          }
+        }
+      ],
+      [
+        {
+          "timestamp": 1786012785506,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "Habit Tracker Premium": "¥0.00"
+          }
+        }
+      ],
+      [
+        {
+          "timestamp": 1783693075085,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "Habit Tracker Premium": "¥22.00"
+          }
+        }
+      ],
+      [
+        {
+          "timestamp": 1783538501391,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "Habit Tracker Premium": "¥0.00"
+          }
+        }
+      ],
+      [
+        {
+          "timestamp": 1782483581379,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "Habit Tracker Premium": "¥22.00"
+          }
+        }
+      ],
+      [
+        {
+          "timestamp": 1782356172883,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "Habit Tracker Premium": "¥0.00"
+          }
+        }
+      ]
+    ],
+    "trackViewUrl": "https://apps.apple.com/cn/app/%E4%B9%A0%E6%83%AF%E6%89%93%E5%8D%A1-%E8%87%AA%E5%BE%8B%E8%AE%A1%E5%88%92-%E7%9B%AE%E6%A0%87%E7%AE%A1%E7%90%86%E4%B8%8E%E4%B8%93%E6%B3%A8%E8%AE%A1%E6%97%B6%E5%99%A8/id6774956996?uo=4",
+    "description": "用「习惯打卡」让今天有意义。这是一款简洁的每日习惯应用，帮你建立日常、达成目标、守护专注时间，并看清自己的进度。 为任何想养成或想戒掉的事情创建习惯。记录简单的打勾、次数、时长或自定义数值。按星期、分类、时段、开始日期、结束日期和自定义每周计划来安排日常。 无需翻找即可看到进度。「今天」视图在一个清爽的面板中显示每日目标、完成率、分类筛选和快速记录。在重要的完成之后添加备注，让你的历史记录不仅有打勾，还能保留结果背后的原因。 支持 Apple 健康。关联受支持的习惯，进度便会从 Apple 健康自动填入：步数、活动分钟、活动能量、睡眠、饮水、心率变异性和正念分钟。你在这里记录的数值也能写回 Apple 健康。健康数据仅在你授权后才会同步，且同步免费。 用统计、连续记录、热力图和报告把坚持变成洞察。回顾每周、每月和每年的进度，找出你状态最好的日子，比较睡眠与补水的趋势，并把心情记录与习惯完成联系起来，了解什么让你的日子更好。 在艰难的日子里守护连续记录。每完成一周就积攒一枚「连续记录护盾」，当你漏掉一天时自动使用以保住连续记录。有意休息一天也不会失去势头，或开启「假期模式」，让你离开时一切都不中断。 只在重要时提醒你。智能风险提醒会在连续记录即将中断的傍晚提示你，可选的晚间检查会列出当天尚未完成的事项。当一切都已完成时，两者都会保持安静。 用内置专注计时器保持专注。进行计时时段，自动保存深度工作的分钟数，并把专注时间关联到任何按时长记录的习惯。 用主屏幕和锁定屏幕小组件让习惯触手可及。查看进度、快速记录日常，并让每周、每月和每年的报告小组件全天可见。 为日常而打造： 养成与戒除习惯 步数、睡眠、饮水、正念等 Apple 健康同步 每日、工作日、周末和自定义计划 打勾、计数、时长和数值记录 日常、健康、健身、心智、工作等分类 步行、饮水、睡眠、冥想、阅读、锻炼、深度工作等模板 连续记录、总计、热力图和完成率 连续记录护盾、假期模式和不中断连续记录的跳过日 智能风险提醒和晚间检查 心情记录和每日奖励 自动记录的专注时段 时间和位置提醒 今天、进度和报告小组件 主题配色，Premium 提供备用应用图标 Premium 提供应用锁、导出和导入 Premium 是可选的一次性购买，解锁无限习惯、更多提醒、进阶报告、全部小组件习惯、应用锁、备份/导入和备用应用图标。 你的日常应当清晰、给人动力、易于回归。「习惯打卡」帮你看清什么有效，并一天天坚持下去。",
+    "fullDescription": "用「习惯打卡」让今天有意义。这是一款简洁的每日习惯应用，帮你建立日常、达成目标、守护专注时间，并看清自己的进度。 为任何想养成或想戒掉的事情创建习惯。记录简单的打勾、次数、时长或自定义数值。按星期、分类、时段、开始日期、结束日期和自定义每周计划来安排日常。 无需翻找即可看到进度。「今天」视图在一个清爽的面板中显示每日目标、完成率、分类筛选和快速记录。在重要的完成之后添加备注，让你的历史记录不仅有打勾，还能保留结果背后的原因。 支持 Apple 健康。关联受支持的习惯，进度便会从 Apple 健康自动填入：步数、活动分钟、活动能量、睡眠、饮水、心率变异性和正念分钟。你在这里记录的数值也能写回 Apple 健康。健康数据仅在你授权后才会同步，且同步免费。 用统计、连续记录、热力图和报告把坚持变成洞察。回顾每周、每月和每年的进度，找出你状态最好的日子，比较睡眠与补水的趋势，并把心情记录与习惯完成联系起来，了解什么让你的日子更好。 在艰难的日子里守护连续记录。每完成一周就积攒一枚「连续记录护盾」，当你漏掉一天时自动使用以保住连续记录。有意休息一天也不会失去势头，或开启「假期模式」，让你离开时一切都不中断。 只在重要时提醒你。智能风险提醒会在连续记录即将中断的傍晚提示你，可选的晚间检查会列出当天尚未完成的事项。当一切都已完成时，两者都会保持安静。 用内置专注计时器保持专注。进行计时时段，自动保存深度工作的分钟数，并把专注时间关联到任何按时长记录的习惯。 用主屏幕和锁定屏幕小组件让习惯触手可及。查看进度、快速记录日常，并让每周、每月和每年的报告小组件全天可见。 为日常而打造： 养成与戒除习惯 步数、睡眠、饮水、正念等 Apple 健康同步 每日、工作日、周末和自定义计划 打勾、计数、时长和数值记录 日常、健康、健身、心智、工作等分类 步行、饮水、睡眠、冥想、阅读、锻炼、深度工作等模板 连续记录、总计、热力图和完成率 连续记录护盾、假期模式和不中断连续记录的跳过日 智能风险提醒和晚间检查 心情记录和每日奖励 自动记录的专注时段 时间和位置提醒 今天、进度和报告小组件 主题配色，Premium 提供备用应用图标 Premium 提供应用锁、导出和导入 Premium 是可选的一次性购买，解锁无限习惯、更多提醒、进阶报告、全部小组件习惯、应用锁、备份/导入和备用应用图标。 你的日常应当清晰、给人动力、易于回归。「习惯打卡」帮你看清什么有效，并一天天坚持下去。",
+    "summaryDescription": "用「习惯打卡」让今天有意义。这是一款简洁的每日习惯应用，帮你建立日常、达成目标、守护专注时间，并看清自己的进度。 为任何想养成或想戒掉的事情创建习惯。记录简单的打勾、次数、时长或自定义数值。按星期、分类、时段、开始日期、结束日期和自定义每周计划来安排日常。 无需翻找即可看到进度。「今天」视图在一个清爽的面板中显示每日目标、完成率、分类筛选和快速记录。在重要的完成之后添加备注，让你的历史记录不仅有打勾，还能保留结果背后的原因。 支持 Apple 健康。关联受支持的习惯，进度便会从 Apple 健康自动填入：步数、活动分钟、活动能量、睡眠、饮水、心率变异性和正念分钟。你在这里记录的数值也能写回 Apple 健康。健康数据仅在你授权后才会同步，且同步免费。 用统计、连续记录、热力图和报告把坚持变成洞察。回顾每周、每月和每年的进度，找出你状态最好的日子，比较睡眠与补水的趋势，并把心情记录与习惯完成联系起来，了解什么让你的日子更好。 在艰难的日子里守护连续记录。每完成一周就积攒一枚「连续记录护盾」，当你漏掉一天时自动使用以保住连续记录。有意休息一天也不会失去势头，或开启「假期模式」，让你离开时一切都不中断。 只在重要时提醒你。智能风险提醒会在连续记录即将中断的傍晚提示你，可选的晚间检查会列出当天尚未完成的事项。当一切都已完成时，两者都会保持安静。 用内置专注计时器保持专注。进行计时时段，自动保存深度工作的分钟数，并把专注时间关联到任何按时长记录的习惯。 用主屏幕和锁定屏幕小组件让习惯触手可及。查看进度、快速记录日常，并让每周、每月和每年的报告小组件全天可见。 为日常而打造： 养成与戒除习惯 步数、睡眠、饮水、正念等 Apple 健康同步 每日、工作日、周末和自定义计划 打勾、计数、时长和数值记录 日常、健康、健身、心智、工作等分类 步行、饮水、睡眠、冥想、阅读、锻炼、深度工作等模板 连续记录、总计、热力图和完成率 连续记录护盾、假期模式和不中断连续记录的跳过日 智能风险提醒和晚间检查 心情记录和每日奖励 自动记录的专注时段 时间和位置提醒 今天、进度和报告小组件 主题配色，Premium 提供备用应用图标 Premium 提供应用锁、导出和导入 Premium 是可选的一次性购买，解锁无限习惯、更多提醒、进阶报告、全部小组件习惯、应用锁、备份/导入和备用应用图标。 你的日常应当清晰、给人动力、易于回归。「习惯打卡」帮你看清什么有效，并一天天坚持下去。",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6d/c6/74/6dc674e8-d5ce-2175-cb3a-fdaa1a853189/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6d/c6/74/6dc674e8-d5ce-2175-cb3a-fdaa1a853189/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "sellerName": "ANDREI RUSTI",
+    "artistName": "ANDREI RUSTI",
+    "screenshotUrls": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/72/2c/16/722c166a-f75a-102d-cc99-60637c46c7a0/01-today.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/5f/2a/275f2a89-940c-13c2-500e-40f10b8bae65/02-insights.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/83/80/3f838078-a857-a824-d2a3-6fe3986a97c8/03-widget-progress.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/d1/ed/c1d1eddc-6db3-0dfa-42f9-e3d1142b1ec4/04-stats.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/98/a4/d398a424-778c-6991-e2b0-566ac33a63fb/05-weekly-report.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5e/68/d3/5e68d35d-7cbf-dd56-787a-b378a9141a13/06-focus.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fa/c7/07/fac70702-2d87-7c8c-bdce-93b054c051a4/07-widget-reports.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/78/58/cd/7858cd27-220f-390b-509e-abba5451ec8a/08-mood-report.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/42/02/91/420291a4-b740-8544-9f06-1052d0d08fdf/09-sleep-hydration-report.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/3e/bd/fb3ebdbd-1266-8bf7-7e1e-6a4f5c3f0be4/10-widget-yearly.png/320x480bb.jpg"
+    ],
+    "ipadScreenshotUrls": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4c/27/1a/4c271a67-9f05-b480-22a7-3fa641d70784/01-today.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/d1/7e/0ed17ee9-b384-86ff-6104-d99daf6dc491/02-insights.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/61/f9/b3/61f9b39e-2fc9-cc0d-7843-72c11b37263f/03-widget-progress.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/be/a5/e9/bea5e998-20f7-721c-8f88-3b0d0be8e998/04-stats.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a6/ad/4e/a6ad4e3a-c6b2-f164-9292-a0aec8267c97/05-weekly-report.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ce/bc/56/cebc5660-055f-de7d-73c1-b38f258aef6b/06-focus.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/86/39/1b8639f6-2f6b-b7ab-f269-091054bfabd3/07-widget-reports.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/c8/59/36c8599f-fe8d-54c3-8995-8de95824ff45/08-mood-report.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/48/05/7f/48057ffc-9322-65b6-3f6d-bd1480538125/09-sleep-hydration-report.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/04/27/6704279e-cce9-3bb0-7e39-8078e827bb3c/10-widget-yearly.png/360x480bb.jpg"
+    ],
+    "_externalSource": "OODATA",
+    "_externalSourceFirstSeen": 1782356172815
+  },
+  "6778545735": {
+    "name": "Spokn: Expenses & Reminders",
+    "trackName": "Spokn: Expenses & Reminders",
+    "maxPriceInfo": {
+      "price": 0,
+      "formattedPrice": "免费",
+      "Spokn Yearly": "¥148.00",
+      "Spokn Monthly Pro": "¥28.00",
+      "Spokn Lifetime": "¥328.00"
+    },
+    "minPriceInfo": {
+      "price": 0,
+      "formattedPrice": "免费",
+      "Spokn Yearly": "¥148.00",
+      "Spokn Monthly Pro": "¥28.00",
+      "Spokn Lifetime": "¥0.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1790812648261,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "Spokn Lifetime": "¥328.00",
+            "Spokn Yearly": "¥148.00",
+            "Spokn Monthly Pro": "¥28.00"
+          }
+        },
+        {
+          "timestamp": 1790796523053,
+          "price": 0,
+          "formattedPrice": "Free",
+          "inAppPurchases": {
+            "Spokn Lifetime": "¥328.00",
+            "Spokn Yearly": "¥148.00",
+            "Spokn Monthly Pro": "¥28.00"
+          }
+        }
+      ],
+      [
+        {
+          "timestamp": 1782397605237,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "Spokn Lifetime": "¥328.00",
+            "Spokn Yearly": "¥148.00",
+            "Spokn Monthly Pro": "¥28.00"
+          }
+        },
+        {
+          "timestamp": 1782356172883,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "Spokn Yearly": "¥148.00",
+            "Spokn Monthly Pro": "¥28.00",
+            "Spokn Lifetime": "¥0.00"
+          }
+        }
+      ]
+    ],
+    "trackViewUrl": "https://apps.apple.com/cn/app/spokn-expenses-reminders/id6778545735?uo=4",
+    "description": "Spokn: Voice Budget Expenses & Reminders 18 Languages: English, Spanish, German, French, Japanese, Chinese, Vietnamese, Korean, Russian, Portuguese, Hindi, Arabic, Bengali, Urdu, and Indonesian. *NEW: Italian, Turkish, and Dutch. Take control of your finances and schedule hands-free with Spokn, the ultimate voice-activated budget planner and reminder assistant. Designed for speed, convenience, and complete privacy, Spokn allows you to log transactions, track monthly budgets, and set tasks simply by speaking. SMART VOICE LOGGING Say goodbye to tedious manual entries. Just tell Spokn what you spent or what you need to remember. Our on-device voice recognition instantly converts your words into structured budget expenses and reminder tasks. Say things like: \"Hey Siri, Open Spokn.... Start\" \"Spent 9 dollars on coffee\" \"Set a reminder to call mom tomorrow at 3 PM\" \"Groceries 80 dollars and remind me to prep dinner at 6 PM\" SEAMLESS CALENDAR INTEGRATION Keep your schedule perfectly aligned. Spokn allows you to manually or automatically export reminders directly to your system calendar (i.e., iCloud, Google Calendar, Outlook) and view upcoming calendar events directly inside your timeline. SECURE, 100% LOCAL DATA STORAGE Your privacy is our top priority. Spokn stores all financial logs, reminder descriptions, and personalized settings locally on your device using Apple's SwiftData framework. We do not collect, transmit, or share your data or voice transcripts with external servers. PREMIUM BUDGETING & VISUALIZATION Unlock monthly budget progress meters, dynamic color-coding, recurring expense schedulers, and detailed visual charts of your spending habits to stay on top of your financial health. Streamline your daily routines with the power of your voice. Download Spokn today! Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/ Privacy Policy: https://spokn.codetundra.com/privacy",
+    "fullDescription": "Spokn: Voice Budget Expenses & Reminders 18 Languages: English, Spanish, German, French, Japanese, Chinese, Vietnamese, Korean, Russian, Portuguese, Hindi, Arabic, Bengali, Urdu, and Indonesian. *NEW: Italian, Turkish, and Dutch. Take control of your finances and schedule hands-free with Spokn, the ultimate voice-activated budget planner and reminder assistant. Designed for speed, convenience, and complete privacy, Spokn allows you to log transactions, track monthly budgets, and set tasks simply by speaking. SMART VOICE LOGGING Say goodbye to tedious manual entries. Just tell Spokn what you spent or what you need to remember. Our on-device voice recognition instantly converts your words into structured budget expenses and reminder tasks. Say things like: \"Hey Siri, Open Spokn.... Start\" \"Spent 9 dollars on coffee\" \"Set a reminder to call mom tomorrow at 3 PM\" \"Groceries 80 dollars and remind me to prep dinner at 6 PM\" SEAMLESS CALENDAR INTEGRATION Keep your schedule perfectly aligned. Spokn allows you to manually or automatically export reminders directly to your system calendar (i.e., iCloud, Google Calendar, Outlook) and view upcoming calendar events directly inside your timeline. SECURE, 100% LOCAL DATA STORAGE Your privacy is our top priority. Spokn stores all financial logs, reminder descriptions, and personalized settings locally on your device using Apple's SwiftData framework. We do not collect, transmit, or share your data or voice transcripts with external servers. PREMIUM BUDGETING & VISUALIZATION Unlock monthly budget progress meters, dynamic color-coding, recurring expense schedulers, and detailed visual charts of your spending habits to stay on top of your financial health. Streamline your daily routines with the power of your voice. Download Spokn today! Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/ Privacy Policy: https://spokn.codetundra.com/privacy",
+    "summaryDescription": "Spokn: Voice Budget Expenses & Reminders 18 Languages: English, Spanish, German, French, Japanese, Chinese, Vietnamese, Korean, Russian, Portuguese, Hindi, Arabic, Bengali, Urdu, and Indonesian. *NEW: Italian, Turkish, and Dutch. Take control of your finances and schedule hands-free with Spokn, the ultimate voice-activated budget planner and reminder assistant. Designed for speed, convenience, and complete privacy, Spokn allows you to log transactions, track monthly budgets, and set tasks simply by speaking. SMART VOICE LOGGING Say goodbye to tedious manual entries. Just tell Spokn what you spent or what you need to remember. Our on-device voice recognition instantly converts your words into structured budget expenses and reminder tasks. Say things like: \"Hey Siri, Open Spokn.... Start\" \"Spent 9 dollars on coffee\" \"Set a reminder to call mom tomorrow at 3 PM\" \"Groceries 80 dollars and remind me to prep dinner at 6 PM\" SEAMLESS CALENDAR INTEGRATION Keep your schedule perfectly aligned. Spokn allows you to manually or automatically export reminders directly to your system calendar (i.e., iCloud, Google Calendar, Outlook) and view upcoming calendar events directly inside your timeline. SECURE, 100% LOCAL DATA STORAGE Your privacy is our top priority. Spokn stores all financial logs, reminder descriptions, and personalized settings locally on your device using Apple's SwiftData framework. We do not collect, transmit, or share your data or voice transcripts with external servers. PREMIUM BUDGETING & VISUALIZATION Unlock monthly budget progress meters, dynamic color-coding, recurring expense schedulers, and detailed visual charts of your spending habits to stay on top of your financial health. Streamline your daily routines with the power of your voice. Download Spokn today! Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/ Privacy Policy: https://spokn.codetundra.com/privacy",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/71/1c/6f/711c6f5d-b991-ca07-aa36-f801e4a7ae88/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/71/1c/6f/711c6f5d-b991-ca07-aa36-f801e4a7ae88/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "sellerName": "Code Tundra, LLC",
+    "artistName": "Code Tundra, LLC",
+    "screenshotUrls": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f6/a1/28/f6a128f8-5170-f22b-d989-b429552d9f29/1-1.2.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/6d/a7/5a6da7cb-f8c2-9592-62e7-b2ab3aa2a45c/2-1.2.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/29/1c/6c291ca2-b41b-790a-911e-72b7b60cf017/ChatGPT_Image_Jul_22_U002c_2026_at_05_47_34_PM.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e3/bc/5d/e3bc5dd5-b64c-ec22-a524-3f4fed591152/3-1.3.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/70/f3/c170f336-15ef-906c-ad98-fcf2c7a9e77e/4-1.2.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/8d/1d/2d8d1d4a-db39-a7f1-588d-8ccbcc527c19/8-1.2.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/ab/8c/a2ab8c41-4f3a-5d2f-5b75-829cff4c9916/5-1.2.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7b/2f/66/7b2f660f-d04d-23c4-fcc0-3456caad01a7/6-1.2.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2c/a6/18/2ca6183f-8bb2-079d-974d-f370102f4b72/7-1.2.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ec/66/a6/ec66a6b3-d996-9ac9-8d04-3bde63acf1c9/9-1.2.png/320x480bb.jpg"
+    ],
+    "ipadScreenshotUrls": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fa/3e/e3/fa3ee349-fe95-6acc-9774-69289e6537ef/i1-1.2.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/59/c3/72/59c372cd-f938-a5c4-b381-aceec9320054/i2.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/bc/5f/27bc5fd5-afa7-3f4d-c5e4-a1604f1f132c/i3.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e4/21/a6/e421a642-498e-db2d-c904-86178be61805/i4.png/360x480bb.jpg"
+    ],
+    "_externalSource": "OODATA",
+    "_externalSourceFirstSeen": 1782356172815
+  },
   "6749776500": {
     "name": "Private AI Note Taker: Basil",
     "trackName": "Private AI Note Taker: Basil",
@@ -12456,8 +12873,8 @@
     "description": "PicSlicer iOS 版专注于把旅行照片做成“票根式记忆卡片”，让每一次出发、抵达和城市漫游都可以被收藏成一张有仪式感的旅行档案。 你可以从照片开始制作票根，选择横版或竖版样式，编辑城市名称、拼音、国家/地区、旅行年月、票根编号、备注和主题色。App 会根据照片提取主色，让每张票根更贴合当次旅行的氛围。 主要功能： 旅行票根创作：支持横版票根、竖版照片优先、竖版标题优先等不同版式。 照片裁切与构图：从相册选择旅行照片，按票根比例裁切，保留最适合展示的画面。 主色提取：从照片中提取颜色并应用到票根，让卡片风格和照片自然统一。 城市档案信息：记录城市、国家/地区、旅行年月、票根编号和个人备注。 本地收藏册：保存已制作的旅行票根，在“票根”页浏览自己的城市记忆。 PNG 导出与分享：将票根导出为高清 PNG，保存到相册或通过系统分享发送。 桌面 Widget：把已保存的旅行票根放到桌面，随时看到旅途片段。 本地优先：无需注册登录，无广告和分析 SDK；照片处理、票根保存和导出均在设备本地完成。 PicSlicer 不是通用图片裁剪器，而是围绕旅行照片、城市信息和票根视觉建立的原创记忆册体验。",
     "fullDescription": "PicSlicer iOS 版专注于把旅行照片做成“票根式记忆卡片”，让每一次出发、抵达和城市漫游都可以被收藏成一张有仪式感的旅行档案。 你可以从照片开始制作票根，选择横版或竖版样式，编辑城市名称、拼音、国家/地区、旅行年月、票根编号、备注和主题色。App 会根据照片提取主色，让每张票根更贴合当次旅行的氛围。 主要功能： 旅行票根创作：支持横版票根、竖版照片优先、竖版标题优先等不同版式。 照片裁切与构图：从相册选择旅行照片，按票根比例裁切，保留最适合展示的画面。 主色提取：从照片中提取颜色并应用到票根，让卡片风格和照片自然统一。 城市档案信息：记录城市、国家/地区、旅行年月、票根编号和个人备注。 本地收藏册：保存已制作的旅行票根，在“票根”页浏览自己的城市记忆。 PNG 导出与分享：将票根导出为高清 PNG，保存到相册或通过系统分享发送。 桌面 Widget：把已保存的旅行票根放到桌面，随时看到旅途片段。 本地优先：无需注册登录，无广告和分析 SDK；照片处理、票根保存和导出均在设备本地完成。 PicSlicer 不是通用图片裁剪器，而是围绕旅行照片、城市信息和票根视觉建立的原创记忆册体验。",
     "summaryDescription": "PicSlicer iOS 版专注于把旅行照片做成“票根式记忆卡片”，让每一次出发、抵达和城市漫游都可以被收藏成一张有仪式感的旅行档案。 你可以从照片开始制作票根，选择横版或竖版样式，编辑城市名称、拼音、国家/地区、旅行年月、票根编号、备注和主题色。App 会根据照片提取主色，让每张票根更贴合当次旅行的氛围。 主要功能： 旅行票根创作：支持横版票根、竖版照片优先、竖版标题优先等不同版式。 照片裁切与构图：从相册选择旅行照片，按票根比例裁切，保留最适合展示的画面。 主色提取：从照片中提取颜色并应用到票根，让卡片风格和照片自然统一。 城市档案信息：记录城市、国家/地区、旅行年月、票根编号和个人备注。 本地收藏册：保存已制作的旅行票根，在“票根”页浏览自己的城市记忆。 PNG 导出与分享：将票根导出为高清 PNG，保存到相册或通过系统分享发送。 桌面 Widget：把已保存的旅行票根放到桌面，随时看到旅途片段。 本地优先：无需注册登录，无广告和分析 SDK；照片处理、票根保存和导出均在设备本地完成。 PicSlicer 不是通用图片裁剪器，而是围绕旅行照片、城市信息和票根视觉建立的原创记忆册体验。",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/7b/00/c47b0056-3822-1baf-26a1-cb3d99495cca/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/7b/00/c47b0056-3822-1baf-26a1-cb3d99495cca/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/100x100bb.jpg",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/63/b0/7b63b083-71d3-8ddc-145b-a9a900a673d3/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/63/b0/7b63b083-71d3-8ddc-145b-a9a900a673d3/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/100x100bb.jpg",
     "sellerName": "昀昊 陈",
     "artistName": "昀昊 陈",
     "screenshotUrls": [
@@ -13391,7 +13808,7 @@
     "fullDescription": "Picmori 把清理相册变成一场冒险。右滑留下照片，左滑和它说再见。和友善的小幽灵 Mori 一起走遍地图，它甚至能从你的相册里看出你是个什么样的人。 【每一关都不一样】 每一关都用你自己的照片做成：历年冬天拍的照片、红色调的照片、你最长的视频。别人玩不到和你一样的关卡。 【自由模式】 想按自己的方式整理？试试自由模式。等级越高，解锁的工具越多。 【你不点头，什么都不会删】 删除之前，手机会先问你。Picmori 从不上传你的照片。 使用条款：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
     "summaryDescription": "Picmori 把清理相册变成一场冒险。右滑留下照片，左滑和它说再见。和友善的小幽灵 Mori 一起走遍地图，它甚至能从你的相册里看出你是个什么样的人。 【每一关都不一样】 每一关都用你自己的照片做成：历年冬天拍的照片、红色调的照片、你最长的视频。别人玩不到和你一样的关卡。 【自由模式】 想按自己的方式整理？试试自由模式。等级越高，解锁的工具越多。 【你不点头，什么都不会删】 删除之前，手机会先问你。Picmori 从不上传你的照片。 使用条款：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
     "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/15/ce/fd15ceb3-580b-82bd-1d3a-dc1986b9c3ea/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/15/ce/fd15ceb3-580b-82bd-1d3a-dc1986b9c3ea/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/01/82/250182ca-d950-ad77-c037-5b8811e64930/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
     "sellerName": "Aleksandrs Voznarskis",
     "artistName": "Aleksandrs Voznarskis",
     "screenshotUrls": [
@@ -16797,8 +17214,8 @@
     "_externalSourceFirstSeen": 1783112529980
   },
   "6767502994": {
-    "name": "多彩照片-智能取色创意排版水印边框-支持Live Photo",
-    "trackName": "多彩照片-智能取色创意排版水印边框-支持Live Photo",
+    "name": "多彩照片-智能取色创意排版水印边框-新增 Chocho表情包",
+    "trackName": "多彩照片-智能取色创意排版水印边框-新增 Chocho表情包",
     "maxPriceInfo": {
       "price": 9.9,
       "formattedPrice": "¥9.90",
@@ -16876,25 +17293,25 @@
         }
       ]
     ],
-    "trackViewUrl": "https://apps.apple.com/cn/app/%E5%A4%9A%E5%BD%A9%E7%85%A7%E7%89%87-%E6%99%BA%E8%83%BD%E5%8F%96%E8%89%B2%E5%88%9B%E6%84%8F%E6%8E%92%E7%89%88%E6%B0%B4%E5%8D%B0%E8%BE%B9%E6%A1%86-%E6%94%AF%E6%8C%81live-photo/id6767502994?uo=4",
+    "trackViewUrl": "https://apps.apple.com/cn/app/%E5%A4%9A%E5%BD%A9%E7%85%A7%E7%89%87-%E6%99%BA%E8%83%BD%E5%8F%96%E8%89%B2%E5%88%9B%E6%84%8F%E6%8E%92%E7%89%88%E6%B0%B4%E5%8D%B0%E8%BE%B9%E6%A1%86-%E6%96%B0%E5%A2%9E-chocho%E8%A1%A8%E6%83%85%E5%8C%85/id6767502994?uo=4",
     "description": "多彩照片——以智能取色为核心的轻量创意图片工具。 选一张照片，自动提取主色调，用这些色彩驱动精心设计的创意模板，生成属于你的风格作品。 【智能取色】 上传任意照片，瞬间提取专属调色板。支持手势缩放细看，开启色彩联动后，调色板自动应用到所有模板。 【15 种创意模板】 灵动卡片 — 记录每一个有坐标的瞬间 琉璃色盘 — 凝萃色彩，复刻柔光 毛玻璃卡片 — 磨砂质感，打造高级感卡片 光影边框 — 光影交织，拯救废片 星星拼贴 — 两张照片，满屏星星随手摆 波点拼贴 — 斑斓的色彩学，每颗圆点可手绘增删 冰箱贴纸 — 自动抠出主体加白边，镜头下的 · 世界 气泡印章 — 卡纸质感，为此刻盖一枚印章 水印边框 — 自动识别机型与拍摄参数，一键生成专业水印照片 找单词 — 把心事藏进字母拼图 文字时钟 — 此刻几点，用文字拼出来 时钟记录 — 指针扫过，留下一整天的色彩 旅行票根 — 把风景放进票根里 一键手帐 — 四张照片拼一页，流水账的一天 照片墙 — 拍立得、邮票、无边框多种边框，图钉、胶带、回形针等趣味装饰随心搭配 全部排版模板支持导出实况照片（Live Photo），让作品动起来；文字时钟与时钟记录，连普通照片也能出会动的实况。 【拼图】 网格拼图 + 长图拼接双模式，无缝拼接、旋转与撤销，同样支持实况照片导出。 【文字卡片】 照片配文字，字距行距精细可调，EXIF 拍摄参数自动填充。 【几何特效】 波点、条纹、半调、形状四种几何画笔，多图层叠加联动，一键套用氛围预设。 【贴纸相机与素材库】 实时识别拍摄主体，一键智能抠图生成描边贴纸，涂抹画笔精细修正。素材库支持裁剪、旋转、涂鸦与收藏，静态、动态贴纸都能存，动态贴纸还能导出实况照片。 适配 iOS 26 Liquid Glass 全新视觉，原生打造，流畅丝滑。 【关于付费】 多彩照片可以免费使用：所有玩法都能体验，每天有 12 次免费导出，拼图等功能完全免费不限次。喜欢的话，按「辑」一次性买断心仪的模板辑——本辑不限次导出、去除水印，永久可用。没有订阅、没有自动扣费、也没有广告。",
     "fullDescription": "多彩照片——以智能取色为核心的轻量创意图片工具。 选一张照片，自动提取主色调，用这些色彩驱动精心设计的创意模板，生成属于你的风格作品。 【智能取色】 上传任意照片，瞬间提取专属调色板。支持手势缩放细看，开启色彩联动后，调色板自动应用到所有模板。 【15 种创意模板】 灵动卡片 — 记录每一个有坐标的瞬间 琉璃色盘 — 凝萃色彩，复刻柔光 毛玻璃卡片 — 磨砂质感，打造高级感卡片 光影边框 — 光影交织，拯救废片 星星拼贴 — 两张照片，满屏星星随手摆 波点拼贴 — 斑斓的色彩学，每颗圆点可手绘增删 冰箱贴纸 — 自动抠出主体加白边，镜头下的 · 世界 气泡印章 — 卡纸质感，为此刻盖一枚印章 水印边框 — 自动识别机型与拍摄参数，一键生成专业水印照片 找单词 — 把心事藏进字母拼图 文字时钟 — 此刻几点，用文字拼出来 时钟记录 — 指针扫过，留下一整天的色彩 旅行票根 — 把风景放进票根里 一键手帐 — 四张照片拼一页，流水账的一天 照片墙 — 拍立得、邮票、无边框多种边框，图钉、胶带、回形针等趣味装饰随心搭配 全部排版模板支持导出实况照片（Live Photo），让作品动起来；文字时钟与时钟记录，连普通照片也能出会动的实况。 【拼图】 网格拼图 + 长图拼接双模式，无缝拼接、旋转与撤销，同样支持实况照片导出。 【文字卡片】 照片配文字，字距行距精细可调，EXIF 拍摄参数自动填充。 【几何特效】 波点、条纹、半调、形状四种几何画笔，多图层叠加联动，一键套用氛围预设。 【贴纸相机与素材库】 实时识别拍摄主体，一键智能抠图生成描边贴纸，涂抹画笔精细修正。素材库支持裁剪、旋转、涂鸦与收藏，静态、动态贴纸都能存，动态贴纸还能导出实况照片。 适配 iOS 26 Liquid Glass 全新视觉，原生打造，流畅丝滑。 【关于付费】 多彩照片可以免费使用：所有玩法都能体验，每天有 12 次免费导出，拼图等功能完全免费不限次。喜欢的话，按「辑」一次性买断心仪的模板辑——本辑不限次导出、去除水印，永久可用。没有订阅、没有自动扣费、也没有广告。",
     "summaryDescription": "多彩照片——以智能取色为核心的轻量创意图片工具。 选一张照片，自动提取主色调，用这些色彩驱动精心设计的创意模板，生成属于你的风格作品。 【智能取色】 上传任意照片，瞬间提取专属调色板。支持手势缩放细看，开启色彩联动后，调色板自动应用到所有模板。 【15 种创意模板】 灵动卡片 — 记录每一个有坐标的瞬间 琉璃色盘 — 凝萃色彩，复刻柔光 毛玻璃卡片 — 磨砂质感，打造高级感卡片 光影边框 — 光影交织，拯救废片 星星拼贴 — 两张照片，满屏星星随手摆 波点拼贴 — 斑斓的色彩学，每颗圆点可手绘增删 冰箱贴纸 — 自动抠出主体加白边，镜头下的 · 世界 气泡印章 — 卡纸质感，为此刻盖一枚印章 水印边框 — 自动识别机型与拍摄参数，一键生成专业水印照片 找单词 — 把心事藏进字母拼图 文字时钟 — 此刻几点，用文字拼出来 时钟记录 — 指针扫过，留下一整天的色彩 旅行票根 — 把风景放进票根里 一键手帐 — 四张照片拼一页，流水账的一天 照片墙 — 拍立得、邮票、无边框多种边框，图钉、胶带、回形针等趣味装饰随心搭配 全部排版模板支持导出实况照片（Live Photo），让作品动起来；文字时钟与时钟记录，连普通照片也能出会动的实况。 【拼图】 网格拼图 + 长图拼接双模式，无缝拼接、旋转与撤销，同样支持实况照片导出。 【文字卡片】 照片配文字，字距行距精细可调，EXIF 拍摄参数自动填充。 【几何特效】 波点、条纹、半调、形状四种几何画笔，多图层叠加联动，一键套用氛围预设。 【贴纸相机与素材库】 实时识别拍摄主体，一键智能抠图生成描边贴纸，涂抹画笔精细修正。素材库支持裁剪、旋转、涂鸦与收藏，静态、动态贴纸都能存，动态贴纸还能导出实况照片。 适配 iOS 26 Liquid Glass 全新视觉，原生打造，流畅丝滑。 【关于付费】 多彩照片可以免费使用：所有玩法都能体验，每天有 12 次免费导出，拼图等功能完全免费不限次。喜欢的话，按「辑」一次性买断心仪的模板辑——本辑不限次导出、去除水印，永久可用。没有订阅、没有自动扣费、也没有广告。",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/5d/65/755d65a6-8994-42c0-1a03-35cec35fcce9/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/5d/65/755d65a6-8994-42c0-1a03-35cec35fcce9/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/100x100bb.jpg",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/77/86/34/778634fe-cdbb-8dd8-bb94-531682bcb43d/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/77/86/34/778634fe-cdbb-8dd8-bb94-531682bcb43d/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/100x100bb.jpg",
     "sellerName": "Shenzhen Yiyuanju Network Technology Co.,Ltd.",
     "artistName": "深圳市义缘聚网络科技有限公司",
     "screenshotUrls": [
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/df/94/43/df944333-a220-0057-c63b-7cc03f360bd2/IMG_7349_1.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dc/e4/d5/dce4d5a2-6f28-b7ea-94f6-84ca456f076d/IMG_7351_1.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/a7/5f/caa75f22-e429-aa95-4c5f-775b1e4f15ee/IMG_8162_1.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/17/01/6a1701ce-2971-9685-4079-39732190573d/_U627e_U5355_U8bcd_U622a_U56fe.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/43/cb/ad/43cbad9b-39db-453e-7847-b5e474c70fff/IMG_8697_1.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/a3/e7/71a3e76c-e661-1c68-8939-e1226dc6d69f/IMG_8699_1.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/12/c4/8912c410-bc22-73f2-5181-7217134c2e49/IMG_8695_1.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a1/96/df/a196dfdb-b7f1-d2f7-d936-c1e9995186db/IMG_8698_1.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/d9/6c/27d96c91-550a-5776-40be-a00901c4bcd0/IMG_7341_1.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0c/ff/dd/0cffdda0-80f9-dace-079c-83f7050e38d4/IMG_7959_1.png/320x480bb.jpg"
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/4c/33/1c4c33fb-bf0a-3550-88fd-17da63ab5738/IMG_0847.jpg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2f/38/85/2f388596-37e8-fdb3-7d6f-e157a213b398/IMG_8697_1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/28/4e/87/284e8757-f9cf-89f9-1fd2-1245678f97db/IMG_7349_1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/f6/55/19f65502-592e-1452-b358-3a8e2b4811db/IMG_7351_1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/83/ad/5d/83ad5d58-949a-e2d8-5836-08b6ea403cd8/IMG_8162_1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e2/eb/be/e2ebbec1-c998-98ab-c70c-bdec3b451624/_U627e_U5355_U8bcd_U622a_U56fe.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/a8/ac/3ea8ac8c-63c6-e91a-9d41-9de17539e900/IMG_8699_1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d7/e0/1d/d7e01d85-80a5-678e-989a-3d8527cb7cb4/IMG_8698_1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/04/24/83/04248361-5124-7da6-2842-f197b59570d7/IMG_8695_1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/85/6e/14/856e1452-1634-6ce6-539e-603ccc1564cf/IMG_7959_1.png/320x480bb.jpg"
     ],
     "_externalSourceFirstSeen": 1783119574489
   },
@@ -28688,6 +29105,14 @@
       "formattedPrice": "¥8.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796421791468,
+          "price": 38,
+          "formattedPrice": "¥38.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796341922662,
@@ -40489,8 +40914,8 @@
     "description": "精确计时追踪多项活动，停止时自动保存记录。用一键标签整理锻炼、学习和工作时间，即时查看生产力模式。 主要功能： 精确到0.1秒的计时 停止时自动保存，永不丢失记录 智能标签：锻炼、学习、工作、爱好 按日期自动分组：今天、昨天、以前 支持39种语言，标签自动翻译 浅色/深色/跟随系统主题 适合人群： 使用番茄工作法的学生 追踪锻炼时长的运动爱好者 监控工作时间的自由职业者 3步开始： 1. 打开应用（自动显示您的语言） 2. 点击开始 3. 点击停止 - 自动保存 隐私优先： 所有数据保存在您的设备上，不上传任何服务器。",
     "fullDescription": "精确计时追踪多项活动，停止时自动保存记录。用一键标签整理锻炼、学习和工作时间，即时查看生产力模式。 主要功能： 精确到0.1秒的计时 停止时自动保存，永不丢失记录 智能标签：锻炼、学习、工作、爱好 按日期自动分组：今天、昨天、以前 支持39种语言，标签自动翻译 浅色/深色/跟随系统主题 适合人群： 使用番茄工作法的学生 追踪锻炼时长的运动爱好者 监控工作时间的自由职业者 3步开始： 1. 打开应用（自动显示您的语言） 2. 点击开始 3. 点击停止 - 自动保存 隐私优先： 所有数据保存在您的设备上，不上传任何服务器。",
     "summaryDescription": "精确计时追踪多项活动，停止时自动保存记录。用一键标签整理锻炼、学习和工作时间，即时查看生产力模式。 主要功能： 精确到0.1秒的计时 停止时自动保存，永不丢失记录 智能标签：锻炼、学习、工作、爱好 按日期自动分组：今天、昨天、以前 支持39种语言，标签自动翻译 浅色/深色/跟随系统主题 适合人群： 使用番茄工作法的学生 追踪锻炼时长的运动爱好者 监控工作时间的自由职业者 3步开始： 1. 打开应用（自动显示您的语言） 2. 点击开始 3. 点击停止 - 自动保存 隐私优先： 所有数据保存在您的设备上，不上传任何服务器。",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/ae/72/04ae72fe-30b1-ab70-da51-bb34189af9f3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/ae/72/04ae72fe-30b1-ab70-da51-bb34189af9f3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/48/e1/bb/48e1bb70-1dbf-3424-2964-5ed31ea11b75/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/48/e1/bb/48e1bb70-1dbf-3424-2964-5ed31ea11b75/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "sellerName": "seiya kawano",
     "artistName": "Seiya.k",
     "screenshotUrls": [
@@ -47676,8 +48101,8 @@
     "description": "有些话，不想发朋友圈，也不想解释给别人听，只想轻轻记下来。 每日记忆是一个写给自己的地方。想到什么，就记什么。一句话、一张照片、一个心情，或者今天发生的小事，都可以轻轻留下。 应用会按时间轴整理每天的内容，也支持通过日历、搜索和自由回溯慢慢翻回来。今天看似普通的一天，过一阵子再回头，也许就成了值得记住的回忆。 你的内容优先保存在本地设备，并可通过 iCloud 在你的设备之间自动同步。没有公开主页，没有点赞评论，也没有别人能看到你写下的内容。 适合这些时候： 想随手记一句今天的感受 想把照片和文字留在同一天 不想发给别人，但想给自己留个痕迹 想偶尔回头看看，那些被留下的时刻",
     "fullDescription": "有些话，不想发朋友圈，也不想解释给别人听，只想轻轻记下来。 每日记忆是一个写给自己的地方。想到什么，就记什么。一句话、一张照片、一个心情，或者今天发生的小事，都可以轻轻留下。 应用会按时间轴整理每天的内容，也支持通过日历、搜索和自由回溯慢慢翻回来。今天看似普通的一天，过一阵子再回头，也许就成了值得记住的回忆。 你的内容优先保存在本地设备，并可通过 iCloud 在你的设备之间自动同步。没有公开主页，没有点赞评论，也没有别人能看到你写下的内容。 适合这些时候： 想随手记一句今天的感受 想把照片和文字留在同一天 不想发给别人，但想给自己留个痕迹 想偶尔回头看看，那些被留下的时刻",
     "summaryDescription": "有些话，不想发朋友圈，也不想解释给别人听，只想轻轻记下来。 每日记忆是一个写给自己的地方。想到什么，就记什么。一句话、一张照片、一个心情，或者今天发生的小事，都可以轻轻留下。 应用会按时间轴整理每天的内容，也支持通过日历、搜索和自由回溯慢慢翻回来。今天看似普通的一天，过一阵子再回头，也许就成了值得记住的回忆。 你的内容优先保存在本地设备，并可通过 iCloud 在你的设备之间自动同步。没有公开主页，没有点赞评论，也没有别人能看到你写下的内容。 适合这些时候： 想随手记一句今天的感受 想把照片和文字留在同一天 不想发给别人，但想给自己留个痕迹 想偶尔回头看看，那些被留下的时刻",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1a/fa/ff/1afaff57-df47-ce1e-6888-227b7d1b9973/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1a/fa/ff/1afaff57-df47-ce1e-6888-227b7d1b9973/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/95/e8/9b95e823-8868-798f-0861-dd99ce321355/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/95/e8/9b95e823-8868-798f-0861-dd99ce321355/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
     "sellerName": "成翩 喻",
     "artistName": "成翩 喻",
     "screenshotUrls": [
@@ -50367,8 +50792,8 @@
     "description": "复习卡片 · 记忆 · 考试准备 · PDF 笔记 — 一站式完成。 使用 RecallNote 更高效地学习，让所学内容记得更久。 RecallNote 是一款集学习、复习和笔记于一体的应用，帮助你记录所学内容、反复复习并为考试做好准备。 基于遗忘曲线的间隔重复 在忘记之前及时复习所学内容，通过间隔重复强化长期记忆。 随着学习的进行，你可以查看记忆保持率、复习次数和达成率。 复习卡片 · 记忆卡片 使用键入文字或手写内容创建复习卡片。 可用于词汇学习和记忆，即使不输入科目名称或标题，也能快速保存。 考试准备模式 在考试前快速复习重要内容。 你还可以与朋友分享考试准备卡片。 PDF 笔记 · 手写 · 备忘录 使用 PDF 学习，并添加手写或键入的笔记。 只需截取并保存，即可立即创建复习卡片和考试准备卡片。 复习通知 通过预定复习提醒，帮助你按计划坚持复习。 iPhone · iPad · Mac 同步 在 iPhone、iPad 和 Mac 之间同步复习卡片和 PDF 笔记，并可在任何设备上继续学习。 支持 50 多种语言 （英语、西班牙语、法语、德语、中文、日语、韩语、葡萄牙语、意大利语、印地语、阿拉伯语、乌尔都语、孟加拉语、俄语等） RecallNote 适用于资格认证考试、公务员考试、学校考试、语言学习、词汇学习以及日常学习。 RecallNote 不只是一款笔记或手写应用，它将学习、复习、记忆、间隔重复和考试准备整合在一个应用中。 RecallNote — 记录。复习。记住。 ※ 有关详细使用说明和最新更新，请查看应用内手册中的 TIP。 Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
     "fullDescription": "复习卡片 · 记忆 · 考试准备 · PDF 笔记 — 一站式完成。 使用 RecallNote 更高效地学习，让所学内容记得更久。 RecallNote 是一款集学习、复习和笔记于一体的应用，帮助你记录所学内容、反复复习并为考试做好准备。 基于遗忘曲线的间隔重复 在忘记之前及时复习所学内容，通过间隔重复强化长期记忆。 随着学习的进行，你可以查看记忆保持率、复习次数和达成率。 复习卡片 · 记忆卡片 使用键入文字或手写内容创建复习卡片。 可用于词汇学习和记忆，即使不输入科目名称或标题，也能快速保存。 考试准备模式 在考试前快速复习重要内容。 你还可以与朋友分享考试准备卡片。 PDF 笔记 · 手写 · 备忘录 使用 PDF 学习，并添加手写或键入的笔记。 只需截取并保存，即可立即创建复习卡片和考试准备卡片。 复习通知 通过预定复习提醒，帮助你按计划坚持复习。 iPhone · iPad · Mac 同步 在 iPhone、iPad 和 Mac 之间同步复习卡片和 PDF 笔记，并可在任何设备上继续学习。 支持 50 多种语言 （英语、西班牙语、法语、德语、中文、日语、韩语、葡萄牙语、意大利语、印地语、阿拉伯语、乌尔都语、孟加拉语、俄语等） RecallNote 适用于资格认证考试、公务员考试、学校考试、语言学习、词汇学习以及日常学习。 RecallNote 不只是一款笔记或手写应用，它将学习、复习、记忆、间隔重复和考试准备整合在一个应用中。 RecallNote — 记录。复习。记住。 ※ 有关详细使用说明和最新更新，请查看应用内手册中的 TIP。 Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
     "summaryDescription": "复习卡片 · 记忆 · 考试准备 · PDF 笔记 — 一站式完成。 使用 RecallNote 更高效地学习，让所学内容记得更久。 RecallNote 是一款集学习、复习和笔记于一体的应用，帮助你记录所学内容、反复复习并为考试做好准备。 基于遗忘曲线的间隔重复 在忘记之前及时复习所学内容，通过间隔重复强化长期记忆。 随着学习的进行，你可以查看记忆保持率、复习次数和达成率。 复习卡片 · 记忆卡片 使用键入文字或手写内容创建复习卡片。 可用于词汇学习和记忆，即使不输入科目名称或标题，也能快速保存。 考试准备模式 在考试前快速复习重要内容。 你还可以与朋友分享考试准备卡片。 PDF 笔记 · 手写 · 备忘录 使用 PDF 学习，并添加手写或键入的笔记。 只需截取并保存，即可立即创建复习卡片和考试准备卡片。 复习通知 通过预定复习提醒，帮助你按计划坚持复习。 iPhone · iPad · Mac 同步 在 iPhone、iPad 和 Mac 之间同步复习卡片和 PDF 笔记，并可在任何设备上继续学习。 支持 50 多种语言 （英语、西班牙语、法语、德语、中文、日语、韩语、葡萄牙语、意大利语、印地语、阿拉伯语、乌尔都语、孟加拉语、俄语等） RecallNote 适用于资格认证考试、公务员考试、学校考试、语言学习、词汇学习以及日常学习。 RecallNote 不只是一款笔记或手写应用，它将学习、复习、记忆、间隔重复和考试准备整合在一个应用中。 RecallNote — 记录。复习。记住。 ※ 有关详细使用说明和最新更新，请查看应用内手册中的 TIP。 Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0c/bd/15/0cbd159f-a6b8-257d-ed0f-e101aa37a3bf/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0c/bd/15/0cbd159f-a6b8-257d-ed0f-e101aa37a3bf/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/20/0f/79200f27-0588-e04c-683c-e3b2de1bb1f0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/20/0f/79200f27-0588-e04c-683c-e3b2de1bb1f0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
     "sellerName": "JAESIK YOUN",
     "artistName": "JAESIK YOUN",
     "screenshotUrls": [
@@ -52992,6 +53417,14 @@
       "formattedPrice": "免费"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796421791468,
+          "price": 6,
+          "formattedPrice": "¥6.00",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796341922662,
@@ -60298,6 +60731,14 @@
     "history": [
       [
         {
+          "timestamp": 1796421791468,
+          "price": 88,
+          "formattedPrice": "¥88.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1796341922662,
           "price": 48,
           "formattedPrice": "¥48.00",
@@ -60314,9 +60755,9 @@
       ]
     ],
     "trackViewUrl": "https://apps.apple.com/cn/app/woodverberator/id6670183766?uo=4",
-    "description": "WoodVerberator 是一种基于卷积的混响，具有一些额外的功能：混响时间可以设置为 0 到 10 秒或 IR 文件的原始长度。具有调节混响（阻尼、分布）的控件。可以通过使用立体声 IR 文件或对单声道文件去相关或同时使用两者来创建立体声。具有HPF、LPF和饱和器，仅作用于混响后期部分（尾部），可以设置早期-晚期边界。幅度和相位调制仅作用于混响后期部分，可以设置早后期边界。具有也可由侧链驱动的门控。有闪避可以",
-    "fullDescription": "WoodVerberator 是一种基于卷积的混响，具有一些额外的功能：混响时间可以设置为 0 到 10 秒或 IR 文件的原始长度。具有调节混响（阻尼、分布）的控件。可以通过使用立体声 IR 文件或对单声道文件去相关或同时使用两者来创建立体声。具有HPF、LPF和饱和器，仅作用于混响后期部分（尾部），可以设置早期-晚期边界。幅度和相位调制仅作用于混响后期部分，可以设置早后期边界。具有也可由侧链驱动的门控。有闪避可以",
-    "summaryDescription": "WoodVerberator 是一种基于卷积的混响，具有一些额外的功能：混响时间可以设置为 0 到 10 秒或 IR 文件的原始长度。具有调节混响（阻尼、分布）的控件。可以通过使用立体声 IR 文件或对单声道文件去相关或同时使用两者来创建立体声。具有HPF、LPF和饱和器，仅作用于混响后期部分（尾部），可以设置早期-晚期边界。幅度和相位调制仅作用于混响后期部分，可以设置早后期边界。具有也可由侧链驱动的门控。有闪避可以",
+    "description": "WoodVerberator is a convolution based reverb with some extra features : Reverb time can be set from 0 to 10s or to the IR file native length. Has controls to adjust the reverb (damping, distribution). Stereo can be created by either using a stereo IR file or by de-correlating a mono file or both. Has an HPF, LPF and saturator which work on the reverb late part (Tail) only, the early-late boundary can be set. Had Amplitude and Phase modulation which work on the reverb late part only, the early-late boundary can be set. Has Gating which can also be driven by the side chain. Has Ducking which can also be driven by the side chain. Has an extra Delay which works on the reverb late part only, the early-late boundary can be set. Has general HPF, LPF and De-Essing filters. Has a quality control to balance the CPU load. Has the standard Mix and Pre-Delay controls. User IR files can be tried and added to the WoodVerberator IR folder so they appear in the IR dropdown. Has Input and Output level meters. Has a graph displaying the IR.",
+    "fullDescription": "WoodVerberator is a convolution based reverb with some extra features : Reverb time can be set from 0 to 10s or to the IR file native length. Has controls to adjust the reverb (damping, distribution). Stereo can be created by either using a stereo IR file or by de-correlating a mono file or both. Has an HPF, LPF and saturator which work on the reverb late part (Tail) only, the early-late boundary can be set. Had Amplitude and Phase modulation which work on the reverb late part only, the early-late boundary can be set. Has Gating which can also be driven by the side chain. Has Ducking which can also be driven by the side chain. Has an extra Delay which works on the reverb late part only, the early-late boundary can be set. Has general HPF, LPF and De-Essing filters. Has a quality control to balance the CPU load. Has the standard Mix and Pre-Delay controls. User IR files can be tried and added to the WoodVerberator IR folder so they appear in the IR dropdown. Has Input and Output level meters. Has a graph displaying the IR.",
+    "summaryDescription": "WoodVerberator is a convolution based reverb with some extra features : Reverb time can be set from 0 to 10s or to the IR file native length. Has controls to adjust the reverb (damping, distribution). Stereo can be created by either using a stereo IR file or by de-correlating a mono file or both. Has an HPF, LPF and saturator which work on the reverb late part (Tail) only, the early-late boundary can be set. Had Amplitude and Phase modulation which work on the reverb late part only, the early-late boundary can be set. Has Gating which can also be driven by the side chain. Has Ducking which can also be driven by the side chain. Has an extra Delay which works on the reverb late part only, the early-late boundary can be set. Has general HPF, LPF and De-Essing filters. Has a quality control to balance the CPU load. Has the standard Mix and Pre-Delay controls. User IR files can be tried and added to the WoodVerberator IR folder so they appear in the IR dropdown. Has Input and Output level meters. Has a graph displaying the IR.",
     "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/96/db/f0/96dbf040-bd62-5c14-fe1e-bcfe875bf441/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
     "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/96/db/f0/96dbf040-bd62-5c14-fe1e-bcfe875bf441/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
     "sellerName": "Woodman's Immaculate Maple Syrup Studio",
@@ -82578,8 +83019,8 @@
     "description": "每周读书 3 次，运动 2 次。Lunbi 帮你按自己的节奏设定习惯目标，轻点一下记录完成情况。每一次小小的坚持，都让属于你的世界慢慢成长。 目标由你定，生活有余地 每周、每月，或每两个月，为不同习惯选择合适的周期和次数。每周目标可以在方便的日子完成。偶尔忙到漏了一天，这一周已经完成的努力也不会清零。 轻点一下，看见自己的进度 完成习惯后，轻点即可打卡。做了几次、离目标还差多少，一眼就能看清。把阅读、运动、学习和想培养的日常习惯，放进一份简洁的列表。 把小小坚持，变成自己的世界 每次打卡，都会在岛屿、星星与微光组成的世界里留下足迹。和小伙伴一起探索，看世界逐渐丰富，也能回看往期记录，发现自己一路积累的努力。 创建和编辑自己的习惯 按每周、每月或每两个月设定目标 轻点打卡，查看完成次数与目标进度 回顾过去每一周的记录 探索随着坚持逐渐成长的个人世界 记录与 iCloud 无需注册单独的 Lunbi 账号。习惯和打卡保存在设备上。iCloud 可用时，习惯、打卡、世界进度和部分设置也会通过你的私有 iCloud 数据库，在自己的设备之间同步。 方案与免费试用 完成新手引导后，继续使用需要有效订阅或一次购买的终身方案。符合条件的 Apple 账户可在 App Store 确认年度订阅，开始 14 天免费试用。如未取消，试用结束后将收取年度费用，订阅也会自动续订。请至少在试用或当前订阅期结束前 24 小时，于 Apple 账户设置中取消。购买前可以查看可用方案、当地价格和试用资格。 使用条款（Apple 标准 EULA）： https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
     "fullDescription": "每周读书 3 次，运动 2 次。Lunbi 帮你按自己的节奏设定习惯目标，轻点一下记录完成情况。每一次小小的坚持，都让属于你的世界慢慢成长。 目标由你定，生活有余地 每周、每月，或每两个月，为不同习惯选择合适的周期和次数。每周目标可以在方便的日子完成。偶尔忙到漏了一天，这一周已经完成的努力也不会清零。 轻点一下，看见自己的进度 完成习惯后，轻点即可打卡。做了几次、离目标还差多少，一眼就能看清。把阅读、运动、学习和想培养的日常习惯，放进一份简洁的列表。 把小小坚持，变成自己的世界 每次打卡，都会在岛屿、星星与微光组成的世界里留下足迹。和小伙伴一起探索，看世界逐渐丰富，也能回看往期记录，发现自己一路积累的努力。 创建和编辑自己的习惯 按每周、每月或每两个月设定目标 轻点打卡，查看完成次数与目标进度 回顾过去每一周的记录 探索随着坚持逐渐成长的个人世界 记录与 iCloud 无需注册单独的 Lunbi 账号。习惯和打卡保存在设备上。iCloud 可用时，习惯、打卡、世界进度和部分设置也会通过你的私有 iCloud 数据库，在自己的设备之间同步。 方案与免费试用 完成新手引导后，继续使用需要有效订阅或一次购买的终身方案。符合条件的 Apple 账户可在 App Store 确认年度订阅，开始 14 天免费试用。如未取消，试用结束后将收取年度费用，订阅也会自动续订。请至少在试用或当前订阅期结束前 24 小时，于 Apple 账户设置中取消。购买前可以查看可用方案、当地价格和试用资格。 使用条款（Apple 标准 EULA）： https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
     "summaryDescription": "每周读书 3 次，运动 2 次。Lunbi 帮你按自己的节奏设定习惯目标，轻点一下记录完成情况。每一次小小的坚持，都让属于你的世界慢慢成长。 目标由你定，生活有余地 每周、每月，或每两个月，为不同习惯选择合适的周期和次数。每周目标可以在方便的日子完成。偶尔忙到漏了一天，这一周已经完成的努力也不会清零。 轻点一下，看见自己的进度 完成习惯后，轻点即可打卡。做了几次、离目标还差多少，一眼就能看清。把阅读、运动、学习和想培养的日常习惯，放进一份简洁的列表。 把小小坚持，变成自己的世界 每次打卡，都会在岛屿、星星与微光组成的世界里留下足迹。和小伙伴一起探索，看世界逐渐丰富，也能回看往期记录，发现自己一路积累的努力。 创建和编辑自己的习惯 按每周、每月或每两个月设定目标 轻点打卡，查看完成次数与目标进度 回顾过去每一周的记录 探索随着坚持逐渐成长的个人世界 记录与 iCloud 无需注册单独的 Lunbi 账号。习惯和打卡保存在设备上。iCloud 可用时，习惯、打卡、世界进度和部分设置也会通过你的私有 iCloud 数据库，在自己的设备之间同步。 方案与免费试用 完成新手引导后，继续使用需要有效订阅或一次购买的终身方案。符合条件的 Apple 账户可在 App Store 确认年度订阅，开始 14 天免费试用。如未取消，试用结束后将收取年度费用，订阅也会自动续订。请至少在试用或当前订阅期结束前 24 小时，于 Apple 账户设置中取消。购买前可以查看可用方案、当地价格和试用资格。 使用条款（Apple 标准 EULA）： https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/75/c5/b075c52f-901d-78ee-1967-6950ee296ef5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/75/c5/b075c52f-901d-78ee-1967-6950ee296ef5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/24/3c/ac/243cac2b-a312-a659-6994-7cfc4ab7fdc4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/24/3c/ac/243cac2b-a312-a659-6994-7cfc4ab7fdc4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
     "sellerName": "hyeukJin kim",
     "artistName": "hyeukJin kim",
     "screenshotUrls": [
@@ -94455,6 +94896,14 @@
     "history": [
       [
         {
+          "timestamp": 1796421791468,
+          "price": 8,
+          "formattedPrice": "¥8.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1796341922662,
           "price": 22,
           "formattedPrice": "¥22.00",
@@ -95345,8 +95794,8 @@
     "description": "出国在外，默默为你照应一切的 App——汇率、天气、语言，无需网络信号，也无需订阅。 Currency++ AI — 你的全能旅行伴侣 出国旅行，不必再忙着切换各种 App——货币换算、天气预报、翻译、安全指南(需谷歌)。Currency++ AI 以实时汇率与 AI 本地资讯为核心，将旅行所需整合成一把口袋里的“瑞士军刀”。 无订阅、无广告、无隐藏费用。 一次购买，终身使用。 AI 本地安全报告(需谷歌) 搭载 Google Gemini，Currency++ 根据你的精确位置，即时生成 AI 安全分析。无论身在世界何处，都能掌握周边环境、当地风险与旅行必备建议。 小组件（新功能） “附近安全”可放在锁定屏幕与主屏幕：五个彩色圆点显示你所在区域的安全程度，旅行时会自动更新。另有“安全与景点”、“汇率”与“当地与家乡时间”小组件。 全面了解你所在的地方 轻点地图上的图钉，或搜索任何城市，即可立即查看： 你所在位置的完整街道地址、城市与国家 当地紧急电话号码与国际电话区号 涵盖 150 多个国家的游客与居民安全排名 24 小时天气预报——逐小时气温、风况、湿度与日出／日落时间 实时紫外线指数（含高峰时段）与空气质量指数（AQI），守护你的健康 指南针方位、海拔、速度与精确的度分秒坐标 显示家乡时间的悬浮时钟，并标明与家乡的距离及时差 货币换算与交互式图表 77 种货币的实时汇率 在任一货币上滑动，即可查看走势图：1 天、5 天、1 个月、3 个月、6 个月、年初至今、1 年、5 年及全部历史 离线时仍可使用最近一次同步的汇率进行换算 下拉即可快速刷新，掌握最新汇率 旅行运势与农历 旅行运势：根据你的生肖与农历，提供每日出行运势——吉时与建除十二神宜忌，一目了然 完整农历，涵盖春节、中秋节、端午节等各大节日 月相追踪，附满月与蓝月提醒 随时随地，与人自在沟通 翻译短语：以自然人声朗读，可选男声或女声；缓存至设备后，即使完全没有信号也能使用 相机文字扫描：将镜头对准菜单或标牌，即可立即获取翻译文字 降落前先准备好常用短语，需要时即可离线使用 为现代旅行者打造 智能旅行笔记：记录旅途回忆，支持 iCloud 自动备份与恢复 小费计算器：以任何货币计算小费、分摊账单 健康集成：通过 Apple“健康”追踪每日步数 明信片模式：将自己的照片制作成明信片，保存至照片图库 每日励志语录，为旅程注入前进的动力 用你熟悉的语言 完整支持英语、中文（繁体与简体）、西班牙语、法语、日语、意大利语、韩语、葡萄牙语及荷兰语。 旅行者为何选择 Currency++ 多数旅行 App 提供汇率，却每个月向你收费。Currency++ 将整趟旅程所需——安全、天气、汇率、翻译与出行时机——全都放进一个 App，一次购买，永久使用。 旅行更智慧，出行更安心。立即下载 Currency++ AI。",
     "fullDescription": "出国在外，默默为你照应一切的 App——汇率、天气、语言，无需网络信号，也无需订阅。 Currency++ AI — 你的全能旅行伴侣 出国旅行，不必再忙着切换各种 App——货币换算、天气预报、翻译、安全指南(需谷歌)。Currency++ AI 以实时汇率与 AI 本地资讯为核心，将旅行所需整合成一把口袋里的“瑞士军刀”。 无订阅、无广告、无隐藏费用。 一次购买，终身使用。 AI 本地安全报告(需谷歌) 搭载 Google Gemini，Currency++ 根据你的精确位置，即时生成 AI 安全分析。无论身在世界何处，都能掌握周边环境、当地风险与旅行必备建议。 小组件（新功能） “附近安全”可放在锁定屏幕与主屏幕：五个彩色圆点显示你所在区域的安全程度，旅行时会自动更新。另有“安全与景点”、“汇率”与“当地与家乡时间”小组件。 全面了解你所在的地方 轻点地图上的图钉，或搜索任何城市，即可立即查看： 你所在位置的完整街道地址、城市与国家 当地紧急电话号码与国际电话区号 涵盖 150 多个国家的游客与居民安全排名 24 小时天气预报——逐小时气温、风况、湿度与日出／日落时间 实时紫外线指数（含高峰时段）与空气质量指数（AQI），守护你的健康 指南针方位、海拔、速度与精确的度分秒坐标 显示家乡时间的悬浮时钟，并标明与家乡的距离及时差 货币换算与交互式图表 77 种货币的实时汇率 在任一货币上滑动，即可查看走势图：1 天、5 天、1 个月、3 个月、6 个月、年初至今、1 年、5 年及全部历史 离线时仍可使用最近一次同步的汇率进行换算 下拉即可快速刷新，掌握最新汇率 旅行运势与农历 旅行运势：根据你的生肖与农历，提供每日出行运势——吉时与建除十二神宜忌，一目了然 完整农历，涵盖春节、中秋节、端午节等各大节日 月相追踪，附满月与蓝月提醒 随时随地，与人自在沟通 翻译短语：以自然人声朗读，可选男声或女声；缓存至设备后，即使完全没有信号也能使用 相机文字扫描：将镜头对准菜单或标牌，即可立即获取翻译文字 降落前先准备好常用短语，需要时即可离线使用 为现代旅行者打造 智能旅行笔记：记录旅途回忆，支持 iCloud 自动备份与恢复 小费计算器：以任何货币计算小费、分摊账单 健康集成：通过 Apple“健康”追踪每日步数 明信片模式：将自己的照片制作成明信片，保存至照片图库 每日励志语录，为旅程注入前进的动力 用你熟悉的语言 完整支持英语、中文（繁体与简体）、西班牙语、法语、日语、意大利语、韩语、葡萄牙语及荷兰语。 旅行者为何选择 Currency++ 多数旅行 App 提供汇率，却每个月向你收费。Currency++ 将整趟旅程所需——安全、天气、汇率、翻译与出行时机——全都放进一个 App，一次购买，永久使用。 旅行更智慧，出行更安心。立即下载 Currency++ AI。",
     "summaryDescription": "出国在外，默默为你照应一切的 App——汇率、天气、语言，无需网络信号，也无需订阅。 Currency++ AI — 你的全能旅行伴侣 出国旅行，不必再忙着切换各种 App——货币换算、天气预报、翻译、安全指南(需谷歌)。Currency++ AI 以实时汇率与 AI 本地资讯为核心，将旅行所需整合成一把口袋里的“瑞士军刀”。 无订阅、无广告、无隐藏费用。 一次购买，终身使用。 AI 本地安全报告(需谷歌) 搭载 Google Gemini，Currency++ 根据你的精确位置，即时生成 AI 安全分析。无论身在世界何处，都能掌握周边环境、当地风险与旅行必备建议。 小组件（新功能） “附近安全”可放在锁定屏幕与主屏幕：五个彩色圆点显示你所在区域的安全程度，旅行时会自动更新。另有“安全与景点”、“汇率”与“当地与家乡时间”小组件。 全面了解你所在的地方 轻点地图上的图钉，或搜索任何城市，即可立即查看： 你所在位置的完整街道地址、城市与国家 当地紧急电话号码与国际电话区号 涵盖 150 多个国家的游客与居民安全排名 24 小时天气预报——逐小时气温、风况、湿度与日出／日落时间 实时紫外线指数（含高峰时段）与空气质量指数（AQI），守护你的健康 指南针方位、海拔、速度与精确的度分秒坐标 显示家乡时间的悬浮时钟，并标明与家乡的距离及时差 货币换算与交互式图表 77 种货币的实时汇率 在任一货币上滑动，即可查看走势图：1 天、5 天、1 个月、3 个月、6 个月、年初至今、1 年、5 年及全部历史 离线时仍可使用最近一次同步的汇率进行换算 下拉即可快速刷新，掌握最新汇率 旅行运势与农历 旅行运势：根据你的生肖与农历，提供每日出行运势——吉时与建除十二神宜忌，一目了然 完整农历，涵盖春节、中秋节、端午节等各大节日 月相追踪，附满月与蓝月提醒 随时随地，与人自在沟通 翻译短语：以自然人声朗读，可选男声或女声；缓存至设备后，即使完全没有信号也能使用 相机文字扫描：将镜头对准菜单或标牌，即可立即获取翻译文字 降落前先准备好常用短语，需要时即可离线使用 为现代旅行者打造 智能旅行笔记：记录旅途回忆，支持 iCloud 自动备份与恢复 小费计算器：以任何货币计算小费、分摊账单 健康集成：通过 Apple“健康”追踪每日步数 明信片模式：将自己的照片制作成明信片，保存至照片图库 每日励志语录，为旅程注入前进的动力 用你熟悉的语言 完整支持英语、中文（繁体与简体）、西班牙语、法语、日语、意大利语、韩语、葡萄牙语及荷兰语。 旅行者为何选择 Currency++ 多数旅行 App 提供汇率，却每个月向你收费。Currency++ 将整趟旅程所需——安全、天气、汇率、翻译与出行时机——全都放进一个 App，一次购买，永久使用。 旅行更智慧，出行更安心。立即下载 Currency++ AI。",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/66/ab/ef/66abef54-fe39-c1c1-a479-7ec0663bc17d/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/66/ab/ef/66abef54-fe39-c1c1-a479-7ec0663bc17d/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.jpg",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f4/7a/7e/f47a7e55-196d-761c-f4b8-1a30ae93980d/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f4/7a/7e/f47a7e55-196d-761c-f4b8-1a30ae93980d/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.jpg",
     "sellerName": "James Chang",
     "artistName": "James Chang",
     "screenshotUrls": [
@@ -108194,12 +108643,25 @@
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "免费",
-      "PDF Editor & Converter Access": "¥298.00",
+      "PDF Editor & Converter Access": "¥59.00",
       "PDF Converter yearly plan": "¥148.00",
-      "Edit, Convert & Scan PDF - Weekly": "¥22.00",
-      "eSign & PDF Maker Plan Yearly": "¥198.00"
+      "Edit, Convert & Scan PDF - Weekly": "¥19.00",
+      "eSign & PDF Maker Plan Yearly": "¥29.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796421791468,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "eSign & PDF Maker Plan Yearly": "¥29.00",
+            "PDF Editor & Converter Access": "¥59.00",
+            "PDF Converter yearly plan": "¥148.00",
+            "Edit, Convert & Scan PDF - Weekly": "¥19.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1790812648261,
@@ -109230,8 +109692,8 @@
     "description": "AshPlayer 是一款为个人媒体库设计的播放器。连接你的 Emby、Jellyfin 或兼容媒体服务器，在 iPhone 和 iPad 上浏览影片与剧集，继续观看并管理字幕和音轨。 浏览首页、媒体库和剧集详情 支持多版本、续播与播放进度同步 支持字幕和音轨选择 实际播放效果取决于片源、网络和设备能力。",
     "fullDescription": "AshPlayer 是一款为个人媒体库设计的播放器。连接你的 Emby、Jellyfin 或兼容媒体服务器，在 iPhone 和 iPad 上浏览影片与剧集，继续观看并管理字幕和音轨。 浏览首页、媒体库和剧集详情 支持多版本、续播与播放进度同步 支持字幕和音轨选择 实际播放效果取决于片源、网络和设备能力。",
     "summaryDescription": "AshPlayer 是一款为个人媒体库设计的播放器。连接你的 Emby、Jellyfin 或兼容媒体服务器，在 iPhone 和 iPad 上浏览影片与剧集，继续观看并管理字幕和音轨。 浏览首页、媒体库和剧集详情 支持多版本、续播与播放进度同步 支持字幕和音轨选择 实际播放效果取决于片源、网络和设备能力。",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/ed/38/d1ed3882-a5fe-50f2-2caf-cf58c2be62c9/AshPlayerIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/ed/38/d1ed3882-a5fe-50f2-2caf-cf58c2be62c9/AshPlayerIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/08/da/fc08da7d-90a1-e9a9-bc9c-be14ed9545ec/AshPlayerIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/08/da/fc08da7d-90a1-e9a9-bc9c-be14ed9545ec/AshPlayerIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
     "sellerName": "前庭 杨",
     "artistName": "前庭 杨",
     "screenshotUrls": [
@@ -112813,6 +113275,14 @@
       "formattedPrice": "免费"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796421791468,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {}
+        }
+      ],
       [
         {
           "timestamp": 1796341922662,
@@ -122363,8 +122833,8 @@
     "description": "Listen to your drawings! play_music_theory is a visual instrument designed to help us explore the relationship between sound and shape. Created by artist Tala Rae Schlossberg. Share what you make @play_music_theory",
     "fullDescription": "Listen to your drawings! play_music_theory is a visual instrument designed to help us explore the relationship between sound and shape. Created by artist Tala Rae Schlossberg. Share what you make @play_music_theory",
     "summaryDescription": "Listen to your drawings! play_music_theory is a visual instrument designed to help us explore the relationship between sound and shape. Created by artist Tala Rae Schlossberg. Share what you make @play_music_theory",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8e/50/dc/8e50dc17-ddf1-acb1-51c5-edf8027c13fd/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8e/50/dc/8e50dc17-ddf1-acb1-51c5-edf8027c13fd/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ba/df/f1/badff19d-f2e2-507a-1e94-3c7245da29ea/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ba/df/f1/badff19d-f2e2-507a-1e94-3c7245da29ea/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
     "sellerName": "TALA RAE SCHLOSSBERG",
     "artistName": "TALA RAE SCHLOSSBERG",
     "screenshotUrls": [
@@ -123833,8 +124303,8 @@
     "description": "SP Neuron 是一款清爽、灵敏的思维导图与大纲工具，为你真实的思考方式而生。把灵感洒在无限画布上，连接起来，让想法自己归位。 主要功能： 无限画布——自由平移缩放，导图再大也不受限。 节点卡片——每张承载你的想法，拖动重排、双指缩放。 智能连线——关联节点，关系一目了然。 内置大纲侧栏——点任意节点，轻触即平滑飞抵。 iCloud 同步——iPhone 与 iPad 间持续同步，支持离线编辑，联网即恢复。 七语言内置说明书——英、德、法、日、韩、简体、繁体中文，首次打开即用。 Liquid Glass 设计——为 iOS 26 打造，原生流畅。 深色模式——昼夜间都舒适护眼。 命令面板——一键直达高频操作。 无论是规划项目、学习复习，还是捕捉灵感乍现，SP Neuron 都让一切安放于同一片宁静而美好的空间。 隐私：SP Neuron 不收集任何个人数据。你的导图仅存储于本机与你自己的 iCloud 容器。无第三方追踪或广告，你可随时删除数据或停止同步。",
     "fullDescription": "SP Neuron 是一款清爽、灵敏的思维导图与大纲工具，为你真实的思考方式而生。把灵感洒在无限画布上，连接起来，让想法自己归位。 主要功能： 无限画布——自由平移缩放，导图再大也不受限。 节点卡片——每张承载你的想法，拖动重排、双指缩放。 智能连线——关联节点，关系一目了然。 内置大纲侧栏——点任意节点，轻触即平滑飞抵。 iCloud 同步——iPhone 与 iPad 间持续同步，支持离线编辑，联网即恢复。 七语言内置说明书——英、德、法、日、韩、简体、繁体中文，首次打开即用。 Liquid Glass 设计——为 iOS 26 打造，原生流畅。 深色模式——昼夜间都舒适护眼。 命令面板——一键直达高频操作。 无论是规划项目、学习复习，还是捕捉灵感乍现，SP Neuron 都让一切安放于同一片宁静而美好的空间。 隐私：SP Neuron 不收集任何个人数据。你的导图仅存储于本机与你自己的 iCloud 容器。无第三方追踪或广告，你可随时删除数据或停止同步。",
     "summaryDescription": "SP Neuron 是一款清爽、灵敏的思维导图与大纲工具，为你真实的思考方式而生。把灵感洒在无限画布上，连接起来，让想法自己归位。 主要功能： 无限画布——自由平移缩放，导图再大也不受限。 节点卡片——每张承载你的想法，拖动重排、双指缩放。 智能连线——关联节点，关系一目了然。 内置大纲侧栏——点任意节点，轻触即平滑飞抵。 iCloud 同步——iPhone 与 iPad 间持续同步，支持离线编辑，联网即恢复。 七语言内置说明书——英、德、法、日、韩、简体、繁体中文，首次打开即用。 Liquid Glass 设计——为 iOS 26 打造，原生流畅。 深色模式——昼夜间都舒适护眼。 命令面板——一键直达高频操作。 无论是规划项目、学习复习，还是捕捉灵感乍现，SP Neuron 都让一切安放于同一片宁静而美好的空间。 隐私：SP Neuron 不收集任何个人数据。你的导图仅存储于本机与你自己的 iCloud 容器。无第三方追踪或广告，你可随时删除数据或停止同步。",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/00/5d/f3005d1c-dca1-0e11-5979-8ff679c50b1f/Neuron-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/00/5d/f3005d1c-dca1-0e11-5979-8ff679c50b1f/Neuron-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/32/32/95323250-25b5-bf1e-298c-3e0b0f2e1c55/Neuron-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/32/32/95323250-25b5-bf1e-298c-3e0b0f2e1c55/Neuron-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
     "sellerName": "余 杨",
     "artistName": "余 杨",
     "screenshotUrls": [
@@ -129518,13 +129988,25 @@
       "Pro 专业版（永久买断）": "¥198.00"
     },
     "minPriceInfo": {
-      "price": 1,
-      "formattedPrice": "¥1.00",
+      "price": 0,
+      "formattedPrice": "免费",
       "Pro 专业版（按月）": "¥8.00",
       "Pro 专业版（按年）": "¥68.00",
       "Pro 专业版（永久买断）": "¥198.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796421791468,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "Pro 专业版（按月）": "¥8.00",
+            "Pro 专业版（按年）": "¥68.00",
+            "Pro 专业版（永久买断）": "¥198.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796390995791,
@@ -129573,7 +130055,7 @@
     "fullDescription": "FloatWatch — 实时行情浮于任何应用之上。 无论你在聊天、办公还是看剧，悬浮窗始终显示自选股价格，一眼即达；锁屏与灵动岛常驻同一份盯盘列表。价格异动时自动声音与闪烁提醒，不再错过任何行情。 下载需支付 1 元（各地区价格以 App Store 显示为准）。基础功能下载即用，标注「Pro」的功能可通过月付/年付订阅或一次买断解锁；无广告、无账号。 【悬浮窗盯盘】 PiP 悬浮窗浮于所有应用上方，可随手拖动或关闭，深色/浅色模式自动适配，跨应用持续看盘。时钟与买卖盘显示免费，毫秒精度为 Pro。悬浮窗运行时语音录制与通话不会被提示音打断，挂断后自动恢复。第二行可显示「分时缩略图」，随行情每分钟刷新，一眼看清日内走势（Pro）。 【灵动岛与锁屏】 锁屏与灵动岛显示同一份盯盘列表，由服务器直接推送更新：退到后台、甚至退出 App 后仍会刷新。紧凑视图可切换涨跌百分比与当前股价。展开态与紧凑态可显示「灵动岛分时图」，由服务器推送刷新，可在设置中单独关闭（Pro）。抬腕也看得到：同一张卡片会出现在 Apple Watch 智能叠放（Smart Stack）中，并按表盘高度自动适配行数（需 iOS 18 及以上，在 iPhone 的 Watch App 里添加）。 【盯盘列表】 悬浮窗与锁屏/灵动岛共用一份列表：免费 1 只，Pro 最多 10 只。在自选股列表上右滑或长按即可加入。",
     "summaryDescription": "FloatWatch — 实时行情浮于任何应用之上。 无论你在聊天、办公还是看剧，悬浮窗始终显示自选股价格，一眼即达；锁屏与灵动岛常驻同一份盯盘列表。价格异动时自动声音与闪烁提醒，不再错过任何行情。 下载需支付 1 元（各地区价格以 App Store 显示为准）。基础功能下载即用，标注「Pro」的功能可通过月付/年付订阅或一次买断解锁；无广告、无账号。 【悬浮窗盯盘】 PiP 悬浮窗浮于所有应用上方，可随手拖动或关闭，深色/浅色模式自动适配，跨应用持续看盘。时钟与买卖盘显示免费，毫秒精度为 Pro。悬浮窗运行时语音录制与通话不会被提示音打断，挂断后自动恢复。第二行可显示「分时缩略图」，随行情每分钟刷新，一眼看清日内走势（Pro）。 【灵动岛与锁屏】 锁屏与灵动岛显示同一份盯盘列表，由服务器直接推送更新：退到后台、甚至退出 App 后仍会刷新。紧凑视图可切换涨跌百分比与当前股价。展开态与紧凑态可显示「灵动岛分时图」，由服务器推送刷新，可在设置中单独关闭（Pro）。抬腕也看得到：同一张卡片会出现在 Apple Watch 智能叠放（Smart Stack）中，并按表盘高度自动适配行数（需 iOS 18 及以上，在 iPhone 的 Watch App 里添加）。 【盯盘列表】 悬浮窗与锁屏/灵动岛共用一份列表：免费 1 只，Pro 最多 10 只。在自选股列表上右滑或长按即可加入。",
     "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/77/d6/b077d658-3270-cef1-4c79-a5c1448c32ac/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/77/d6/b077d658-3270-cef1-4c79-a5c1448c32ac/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/b8/44/46b844c1-78d3-06c2-2ff0-6da4706a45e4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
     "sellerName": "玮 王",
     "artistName": "玮 王",
     "screenshotUrls": [
@@ -136595,14 +137077,27 @@
     "maxPriceInfo": {
       "price": 28,
       "formattedPrice": "¥28.00",
-      "Unlock All Features": "¥38.00"
+      "Unlock All Features": "¥38.00",
+      "Unlimited Workouts": "¥48.00"
     },
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "免费",
-      "Unlock All Features": "¥38.00"
+      "Unlock All Features": "¥28.00",
+      "Unlimited Workouts": "¥48.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796421791468,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "Unlimited Workouts": "¥48.00",
+            "Unlock All Features": "¥28.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1791585891339,
@@ -138297,8 +138792,8 @@
     "description": "At Loquacious, we aim to empower individuals to articulate ideas, emotions, and knowledge precisely and clearly, unlocking their full potential through enhanced language skills, creative thinking, and impactful communication.",
     "fullDescription": "At Loquacious, we aim to empower individuals to articulate ideas, emotions, and knowledge precisely and clearly, unlocking their full potential through enhanced language skills, creative thinking, and impactful communication.",
     "summaryDescription": "At Loquacious, we aim to empower individuals to articulate ideas, emotions, and knowledge precisely and clearly, unlocking their full potential through enhanced language skills, creative thinking, and impactful communication.",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/92/f0/9592f0d3-3ec1-bf96-bdd6-354f3da9b430/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/92/f0/9592f0d3-3ec1-bf96-bdd6-354f3da9b430/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b7/13/d6/b713d642-4880-8a4d-c790-2ec7537a875c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b7/13/d6/b713d642-4880-8a4d-c790-2ec7537a875c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
     "sellerName": "Azmi Abusam",
     "artistName": "Azmi Abusam",
     "screenshotUrls": [
@@ -143115,6 +143610,14 @@
     "history": [
       [
         {
+          "timestamp": 1796421791468,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1789779609811,
           "price": 0,
           "formattedPrice": "免费",
@@ -143178,9 +143681,19 @@
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "免费",
-      "Remove Ads": "¥38.00"
+      "Remove Ads": "¥28.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796421791468,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "Remove Ads": "¥28.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1789603170031,
@@ -149634,7 +150147,7 @@
     "maxPriceInfo": {
       "price": 0,
       "formattedPrice": "免费",
-      "DoneSnap Pro": "¥198.00",
+      "DoneSnap Pro": "¥298.00",
       "DoneSnap Yearly": "¥148.00",
       "DoneSnap Monthly": "¥22.00"
     },
@@ -149646,6 +150159,18 @@
       "DoneSnap Monthly": "¥22.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796421791468,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "DoneSnap Pro": "¥298.00",
+            "DoneSnap Yearly": "¥148.00",
+            "DoneSnap Monthly": "¥22.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1789769828721,
@@ -149700,11 +150225,23 @@
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "免费",
-      "Quit It Lifetime Premium": "¥298.00",
+      "Quit It Lifetime Premium": "¥198.00",
       "Quit It Yearly Premium": "¥148.00",
       "Quit It Monthly Premium": "¥22.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796421791468,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "Quit It Lifetime Premium": "¥198.00",
+            "Quit It Yearly Premium": "¥148.00",
+            "Quit It Monthly Premium": "¥22.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1789769828721,
@@ -149745,14 +150282,30 @@
     "maxPriceInfo": {
       "price": 0,
       "formattedPrice": "免费",
-      "Dayshift Pro": "¥22.00"
+      "Dayshift Pro": "¥38.00",
+      "Dayshift Pro Monthly": "¥8.00",
+      "Dayshift Pro Yearly": "¥15.00"
     },
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "免费",
-      "Dayshift Pro": "¥0.00"
+      "Dayshift Pro": "¥0.00",
+      "Dayshift Pro Monthly": "¥8.00",
+      "Dayshift Pro Yearly": "¥15.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796421791468,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "Dayshift Pro": "¥38.00",
+            "Dayshift Pro Monthly": "¥8.00",
+            "Dayshift Pro Yearly": "¥15.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1790518041748,
@@ -149819,14 +150372,30 @@
     "maxPriceInfo": {
       "price": 0,
       "formattedPrice": "免费",
-      "Pro (Lifetime)": "¥15.00"
+      "Pro (Lifetime)": "¥38.00",
+      "Little Wins Pro Yearly": "¥22.00",
+      "Little Wins Pro Monthly": "¥8.00"
     },
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "免费",
-      "Pro (Lifetime)": "¥0.00"
+      "Pro (Lifetime)": "¥0.00",
+      "Little Wins Pro Yearly": "¥22.00",
+      "Little Wins Pro Monthly": "¥8.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796421791468,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "Pro (Lifetime)": "¥38.00",
+            "Little Wins Pro Yearly": "¥22.00",
+            "Little Wins Pro Monthly": "¥8.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1790518041748,
@@ -149951,7 +150520,9 @@
       "Summon Pro (Lifetime)": "¥68.00",
       "Summon PRO Upgrade": "¥22.00",
       "Summon PRO for Mac": "¥48.00",
-      "Summon PRO for iPhone & iPad": "¥48.00"
+      "Summon PRO for iPhone & iPad": "¥48.00",
+      "Summon Pro (Monthly)": "¥8.00",
+      "Summon Pro (Yearly)": "¥38.00"
     },
     "minPriceInfo": {
       "price": 0,
@@ -149959,9 +150530,23 @@
       "Summon Pro (Lifetime)": "¥0.00",
       "Summon PRO Upgrade": "¥22.00",
       "Summon PRO for Mac": "¥48.00",
-      "Summon PRO for iPhone & iPad": "¥48.00"
+      "Summon PRO for iPhone & iPad": "¥48.00",
+      "Summon Pro (Monthly)": "¥8.00",
+      "Summon Pro (Yearly)": "¥38.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796421791468,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "Summon Pro (Lifetime)": "¥68.00",
+            "Summon Pro (Monthly)": "¥8.00",
+            "Summon Pro (Yearly)": "¥38.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1790518041748,
@@ -150103,14 +150688,30 @@
     "maxPriceInfo": {
       "price": 0,
       "formattedPrice": "免费",
-      "Even Pro (Lifetime)": "¥48.00"
+      "Even Pro (Lifetime)": "¥48.00",
+      "Even Pro Monthly": "¥8.00",
+      "Even Pro Yearly": "¥28.00"
     },
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "免费",
-      "Even Pro (Lifetime)": "¥0.00"
+      "Even Pro (Lifetime)": "¥0.00",
+      "Even Pro Monthly": "¥8.00",
+      "Even Pro Yearly": "¥28.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796421791468,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "Even Pro (Lifetime)": "¥48.00",
+            "Even Pro Monthly": "¥8.00",
+            "Even Pro Yearly": "¥28.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1790365664256,
@@ -150164,14 +150765,30 @@
     "maxPriceInfo": {
       "price": 0,
       "formattedPrice": "免费",
-      "Pro (Lifetime)": "¥88.00"
+      "Pro (Lifetime)": "¥88.00",
+      "Pro (Monthly)": "¥8.00",
+      "Pro (Yearly)": "¥48.00"
     },
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "免费",
-      "Pro (Lifetime)": "¥0.00"
+      "Pro (Lifetime)": "¥0.00",
+      "Pro (Monthly)": "¥8.00",
+      "Pro (Yearly)": "¥48.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796421791468,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "Pro (Lifetime)": "¥88.00",
+            "Pro (Monthly)": "¥8.00",
+            "Pro (Yearly)": "¥48.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1790518041748,
@@ -156296,11 +156913,23 @@
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "免费",
-      "TimeSince Pro Lifetime": "¥148.00",
+      "TimeSince Pro Lifetime": "¥98.00",
       "TimeSince Pro Yearly": "¥68.00",
       "TimeSince Pro Monthly": "¥15.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796421791468,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "TimeSince Pro Lifetime": "¥98.00",
+            "TimeSince Pro Yearly": "¥68.00",
+            "TimeSince Pro Monthly": "¥15.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1792019948647,
@@ -156618,7 +157247,7 @@
     "fullDescription": "Droppp 是一款适用于 iPhone 和 iPad 的简洁本地文件传输应用，支持 Wi-Fi 和个人热点。 当隔空投送不可用、使用数据线不方便，或不想将文件上传至云端时，都可以使用 Droppp。将两台设备连接到同一 Wi-Fi 网络，或将另一台设备连接到 iPhone 或 iPad 的个人热点，即可通过浏览器传输文件，无需在电脑上安装额外软件。 在 Droppp 中开启本地服务器，然后在另一台设备的浏览器中打开应用显示的地址。也可以扫描二维码，或自行修改服务器端口。传输期间，请保持 Droppp 在前台打开，并保持设备屏幕亮起。 将照片、视频、文档、ZIP 压缩包等拖放到网页上，或选择文件进行上传。收到的文件保存在 Droppp 本地，可查看、分享、删除或发送到其他应用。也可以选择多个文件，一起拖入支持拖放操作的应用。 创建命名文件夹和子文件夹，将文件或文件夹拖到所需位置，轻松整理内容。文件夹内容可在 Droppp 中分享或删除，也可通过本地网页查看和下载。 Droppp 的 Files 文件夹可在 Apple「文件」应用中打开，并支持与 Droppp 内部存储互相复制文件。还可以连接「文件」应用中的其他文件夹，包括 iCloud 云盘文件夹。对已连接文件夹内文件的更改会直接反映到原始文件夹。通过网页同样可以查看文件、上传新文件和下载文件。 Droppp 无需注册账号或登录。",
     "summaryDescription": "Droppp 是一款适用于 iPhone 和 iPad 的简洁本地文件传输应用，支持 Wi-Fi 和个人热点。 当隔空投送不可用、使用数据线不方便，或不想将文件上传至云端时，都可以使用 Droppp。将两台设备连接到同一 Wi-Fi 网络，或将另一台设备连接到 iPhone 或 iPad 的个人热点，即可通过浏览器传输文件，无需在电脑上安装额外软件。 在 Droppp 中开启本地服务器，然后在另一台设备的浏览器中打开应用显示的地址。也可以扫描二维码，或自行修改服务器端口。传输期间，请保持 Droppp 在前台打开，并保持设备屏幕亮起。 将照片、视频、文档、ZIP 压缩包等拖放到网页上，或选择文件进行上传。收到的文件保存在 Droppp 本地，可查看、分享、删除或发送到其他应用。也可以选择多个文件，一起拖入支持拖放操作的应用。 创建命名文件夹和子文件夹，将文件或文件夹拖到所需位置，轻松整理内容。文件夹内容可在 Droppp 中分享或删除，也可通过本地网页查看和下载。 Droppp 的 Files 文件夹可在 Apple「文件」应用中打开，并支持与 Droppp 内部存储互相复制文件。还可以连接「文件」应用中的其他文件夹，包括 iCloud 云盘文件夹。对已连接文件夹内文件的更改会直接反映到原始文件夹。通过网页同样可以查看文件、上传新文件和下载文件。 Droppp 无需注册账号或登录。",
     "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/bd/57/9abd5751-a39d-e83b-9763-2ccf5af8418b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/bd/57/9abd5751-a39d-e83b-9763-2ccf5af8418b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/31/e3/34/31e3342c-2df0-724d-1543-80015a685af8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
     "sellerName": "PixelBrick",
     "artistName": "PixelBrick",
     "screenshotUrls": [
@@ -159641,26 +160270,28 @@
     "description": "EON 帮你把所有订阅集中管起来，再也不会被忘记取消的试用、悄悄涨价的会员、莫名其妙的扣费打个措手不及。 完全免费，没有功能墙，付费功能只是打赏。 【一眼看清开销】 首页直接告诉你这个月、这个季、这一年要花多少订阅费。月均、累计已付一目了然，钱花在哪心里有数。 【扣费前提醒，不再被自动续费】 为每个订阅单独设置提前几天提醒。免费试用快到期、年费即将续费，提前收到通知，决定权握在自己手里。 【多币种 · 每日自动汇率】 美元、日元、欧元……不同币种的订阅自动换算成你的主货币，汇率每天自动更新，出国订阅也算得清。 【扣费日历】 一整月哪天扣哪笔，日历上看得清清楚楚，配合订阅图标一眼认出是谁。 【漂亮的订阅卡片】 搜索 App 自动抓取官方图标，或从相册自选图片。彩色卡片按图标主色浸染，订阅列表赏心悦目。 【主屏 / 锁屏小组件】 不打开 App 也能看到下次扣费、本月总额。 【iCloud 同步】 换设备、多设备，订阅数据通过你自己的 iCloud 自动同步，无需注册任何账号。 【隐私至上】 没有账号、没有服务器、没有追踪。你的订阅数据只存在本机和你自己的 iCloud 里，开发者看不到任何数据。 如果它帮你省下了几顿外卖钱，欢迎请开发者喝杯咖啡 —— 纯属自愿，不解锁任何功能。",
     "fullDescription": "EON 帮你把所有订阅集中管起来，再也不会被忘记取消的试用、悄悄涨价的会员、莫名其妙的扣费打个措手不及。 完全免费，没有功能墙，付费功能只是打赏。 【一眼看清开销】 首页直接告诉你这个月、这个季、这一年要花多少订阅费。月均、累计已付一目了然，钱花在哪心里有数。 【扣费前提醒，不再被自动续费】 为每个订阅单独设置提前几天提醒。免费试用快到期、年费即将续费，提前收到通知，决定权握在自己手里。 【多币种 · 每日自动汇率】 美元、日元、欧元……不同币种的订阅自动换算成你的主货币，汇率每天自动更新，出国订阅也算得清。 【扣费日历】 一整月哪天扣哪笔，日历上看得清清楚楚，配合订阅图标一眼认出是谁。 【漂亮的订阅卡片】 搜索 App 自动抓取官方图标，或从相册自选图片。彩色卡片按图标主色浸染，订阅列表赏心悦目。 【主屏 / 锁屏小组件】 不打开 App 也能看到下次扣费、本月总额。 【iCloud 同步】 换设备、多设备，订阅数据通过你自己的 iCloud 自动同步，无需注册任何账号。 【隐私至上】 没有账号、没有服务器、没有追踪。你的订阅数据只存在本机和你自己的 iCloud 里，开发者看不到任何数据。 如果它帮你省下了几顿外卖钱，欢迎请开发者喝杯咖啡 —— 纯属自愿，不解锁任何功能。",
     "summaryDescription": "EON 帮你把所有订阅集中管起来，再也不会被忘记取消的试用、悄悄涨价的会员、莫名其妙的扣费打个措手不及。 完全免费，没有功能墙，付费功能只是打赏。 【一眼看清开销】 首页直接告诉你这个月、这个季、这一年要花多少订阅费。月均、累计已付一目了然，钱花在哪心里有数。 【扣费前提醒，不再被自动续费】 为每个订阅单独设置提前几天提醒。免费试用快到期、年费即将续费，提前收到通知，决定权握在自己手里。 【多币种 · 每日自动汇率】 美元、日元、欧元……不同币种的订阅自动换算成你的主货币，汇率每天自动更新，出国订阅也算得清。 【扣费日历】 一整月哪天扣哪笔，日历上看得清清楚楚，配合订阅图标一眼认出是谁。 【漂亮的订阅卡片】 搜索 App 自动抓取官方图标，或从相册自选图片。彩色卡片按图标主色浸染，订阅列表赏心悦目。 【主屏 / 锁屏小组件】 不打开 App 也能看到下次扣费、本月总额。 【iCloud 同步】 换设备、多设备，订阅数据通过你自己的 iCloud 自动同步，无需注册任何账号。 【隐私至上】 没有账号、没有服务器、没有追踪。你的订阅数据只存在本机和你自己的 iCloud 里，开发者看不到任何数据。 如果它帮你省下了几顿外卖钱，欢迎请开发者喝杯咖啡 —— 纯属自愿，不解锁任何功能。",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dc/0a/3d/dc0a3d70-ae36-6663-11d3-32c69d8c7d14/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dc/0a/3d/dc0a3d70-ae36-6663-11d3-32c69d8c7d14/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.jpg",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1c/fb/eb/1cfbebf9-2820-a4cb-740d-e636e2c97a0b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1c/fb/eb/1cfbebf9-2820-a4cb-740d-e636e2c97a0b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.jpg",
     "sellerName": "磊 郭",
     "artistName": "磊 郭",
     "screenshotUrls": [
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e5/6d/72/e56d72dc-8a2e-c0c6-79e3-9e92bd0e2caf/01.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/cc/a4/7ecca40e-368a-f7a9-0fb1-4fec4f8620ad/02.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b3/b8/65/b3b8655b-d691-1c77-884d-18a9a7203363/03.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/31/51/51/31515187-89f8-132c-bc31-3cf215f2c2bd/04.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b9/5e/16/b95e16df-ccab-c1fd-b6a9-6f871e09ab1c/05.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/ea/1b/3aea1b67-9126-2719-363c-94afce477b0f/06.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/31/68/8e316892-de6d-b5e2-ee28-f04b0c0c71e8/07.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/51/20/0c51208a-d38a-265d-0d03-246615e3f0c0/08.png/320x480bb.jpg"
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1d/03/2d/1d032dca-b895-7e6a-d347-94aa68cbdf21/iPhone6.9_U82f1_U5bf8-01.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/80/18/3d/80183d13-3b94-349f-f907-4b67c5e342ee/iPhone6.9_U82f1_U5bf8-02.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/03/df/9e/03df9eaf-6262-e207-4f16-7cde10a333a9/iPhone6.9_U82f1_U5bf8-03.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/bd/05/5ebd05d7-c7cc-8f96-8d48-f80655f8bc81/iPhone6.9_U82f1_U5bf8-04.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0d/1a/6d/0d1a6d41-b5e5-ba8b-7725-6be3aeb68d28/iPhone6.9_U82f1_U5bf8-05.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/f4/97/d3f4973c-e2a4-1d06-db3c-529416b9ae30/iPhone6.9_U82f1_U5bf8-06.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/3b/aa/7e3baa5b-8535-75f6-4809-418364326cd7/iPhone6.9_U82f1_U5bf8-07.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/31/31/aa/3131aa6e-bb96-adfe-323c-c8ab66310976/iPhone6.9_U82f1_U5bf8-08.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/31/9b/7a319b48-3a7e-725b-7cf5-1c4bd6a1149f/iPhone6.9_U82f1_U5bf8-09.png/320x480bb.jpg"
     ],
     "ipadScreenshotUrls": [
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/76/c0/79/76c07900-a59a-4e44-f919-710bfae8cafa/01.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/54/43/36/54433692-b593-7625-0a9e-59f71252dcaa/02.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ca/5c/88/ca5c886f-d310-59a4-1aaa-c965f20e1a60/03.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/05/44/58/05445846-241f-8485-9fdb-5c96f9abaa62/04.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/81/6f/46816f06-1d12-7a0a-e741-03ee9dc2fef5/05.png/360x480bb.jpg"
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ce/f7/f1/cef7f174-59c3-4657-eb21-a61155cd5038/iPad13_U82f1_U5bf8-01.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b9/bc/75/b9bc75ff-4458-ee93-eb44-08dcce895e46/iPad13_U82f1_U5bf8-02.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/b9/d0/13b9d07f-2412-16b4-1e0b-c4d353cbc1e8/iPad13_U82f1_U5bf8-03.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e9/45/0b/e9450b8a-95a8-b567-eb6c-52df1de3218a/iPad13_U82f1_U5bf8-04.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/13/d4/c113d4cf-c0db-7765-b89f-2d2743dbed96/iPad13_U82f1_U5bf8-05.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/73/a4/ac/73a4ac13-8e16-2662-03bb-a21ec780a1e5/iPad13_U82f1_U5bf8-06.png/360x480bb.jpg"
     ],
     "_externalSource": "OODATA",
     "_externalSourceFirstSeen": 1790149888245
@@ -160751,477 +161382,5 @@
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1e/77/45/1e774528-3376-1f64-66e4-da5f1d44489e/Screenshot_iPad_Air_13-inch__U0028M4_U0029_2026-09-20_at_12.00.07.png/360x480bb.jpg"
     ],
     "_externalSourceFirstSeen": 1790204460387
-  },
-  "6764767449": {
-    "name": "Retromulator",
-    "trackName": "Retromulator",
-    "maxPriceInfo": {
-      "price": 328,
-      "formattedPrice": "¥328.00"
-    },
-    "minPriceInfo": {
-      "price": 68,
-      "formattedPrice": "¥68.00"
-    },
-    "history": [
-      [
-        {
-          "timestamp": 1796341922662,
-          "price": 328,
-          "formattedPrice": "¥328.00",
-          "inAppPurchases": {}
-        }
-      ],
-      [
-        {
-          "timestamp": 1790250932565,
-          "price": 148,
-          "formattedPrice": "¥148.00",
-          "inAppPurchases": {}
-        },
-        {
-          "timestamp": 1790204495317,
-          "price": 68,
-          "formattedPrice": "¥68.00",
-          "inAppPurchases": {}
-        }
-      ]
-    ],
-    "trackViewUrl": "https://apps.apple.com/cn/app/retromulator/id6764767449?uo=4",
-    "description": "Retromulator is a multi-core retro hardware emulation app and AUv3 plug-in that brings legendary synthesizer, sampler, and keyboard cores back to life through authentic low-level emulation. Each core runs its original firmware, a clean-room controller, a physical model or sample data, covering the hardware that defined electronic music from the early 80s through the 2000s. — EMULATED CORES — VIRTUAL ANALOG SYNTHS Nordic — virtual analog synth after the Nord Lead 1 by discoDSP, with its own panel, factory banks, Nord Lead SysEx import and its own AUv3 Nordic 2 — Nord Lead 2 recreation by discoDSP, clean-room coded with no firmware, 64 voices, Performance mode with four slots, Nord Lead 2 and N2X bank loading and its own AUv3 Firmware-level chip emulation, enabled with the 56k cores option (requires M1 iPad or iPhone 15 Pro or newer): Access Virus A, B and C — Motorola DSP 56300 recreation Access Virus TI / TI2 / Snow — Motorola DSP 56300 recreation Waldorf microQ — Motorola DSP 56300 recreation Waldorf Microwave XT — Motorola DSP 56300 recreation Roland JP-8000 and JP-8080 — JE-8086 core by Giulio Zausa MODULAR Modubox — Nord Modular G2 and G1 patch player by discoDSP on native DSP, .pch2 and .pch import, automatable patch knobs and variations, 2x, 4x and 8x oversampling and its own AUv3 ANALOG SYNTHS Matrix-1000 — clean-room controller, no firmware needed, driving six CEM3396 voice models, with a MIDI CC for each of the 96 patch parameters and LFO sync to the host tempo or MIDI clock MiniD — discoDSP's analog core in the layout of the classic three-oscillator monosynth, voiced from measurements of analog hardware, with a ladder filter, Poly, Unison and Double voicing, 49 factory presets and its own AUv3 OB-Xd 2 — discoDSP's polyphonic analog synth with its own panel, 24 factory banks and its own AUv3 FM SYNTHESIS Yamaha DX7 — clean-room controller, no firmware needed, driving the original EGS and OPS chip models from VDX7 by Charles Chiaccona Yamaha OPL3 — Nuked OPL3 cycle-accurate FM by Nuke.YKT GM / GS SOUND MODULES 88emu — Roland SC-88, SC-88VL, SC-88Pro, SC-8850 and SC-55mkII boards, emulation by Giulio Zausa, 16-part multitimbral, program and drum kit names from the board ROM, and a Standard MIDI File player with offline rendering to WAV or AAC. CHIPTUNE Commodore 64 SID 6581/8580 — based on reSID, with GoatTracker .sng / .ins banks, .sid file import (PSID/RSID) and MIDI control of cutoff, resonance, pulse width and vibrato. Ayumi (AY-3-8910 / YM2149) — the PSG behind the ZX Spectrum, Amstrad CPC, Atari ST and MSX. Ayumi by Peter Sovietov, switchable AY / YM engine, .ay patches. ORGAN Hammond B3 with Leslie speaker — OpenB3, based on the setBfree engine by Michele Perrone. Upper, lower and pedal drawbars, percussion, vibrato, chorus, overdrive, three Leslie cabinets and .fxp presets ELECTRIC PIANO AND SAMPLER Wurlitzer 200A — OpenWurli physical modelling by hal0zer0 (C++ port by discoDSP) Akai S1000 — SFZero sample engine by Steve Folta and Bliss resampling by discoDSP (SF2 / SFZ / ZBP / ZBB) — KEY FEATURES — Native AUv3 plug-in for AUM, Cubasis, GarageBand, Logic Pro and more Standalone app for iPhone and iPad Racks: up to 8 cores in one instance, each with gain, pan, mute, solo, octave and key split FX chain: AUv3 and Apple effects on the master output Macros: 8 host automatable macros, each moving up to 8 core, rack or effect parameters Freeze: renders a rack with its splits and effects to a Bliss .zbp and plays it back to free the CPU (standalone app) Full MIDI control: CC, mod wheel, expression, pitch bend ROM firmware loading from original hardware Background audio, iCloud and Files app integration Boards: hardware-style control panels for 14 cores, with host parameter linking and NRPN input MIDI out to the host or to a MIDI device, and an Editor Only mode that runs a board without the sound engine or firmware, to edit the original hardware",
-    "fullDescription": "Retromulator is a multi-core retro hardware emulation app and AUv3 plug-in that brings legendary synthesizer, sampler, and keyboard cores back to life through authentic low-level emulation. Each core runs its original firmware, a clean-room controller, a physical model or sample data, covering the hardware that defined electronic music from the early 80s through the 2000s. — EMULATED CORES — VIRTUAL ANALOG SYNTHS Nordic — virtual analog synth after the Nord Lead 1 by discoDSP, with its own panel, factory banks, Nord Lead SysEx import and its own AUv3 Nordic 2 — Nord Lead 2 recreation by discoDSP, clean-room coded with no firmware, 64 voices, Performance mode with four slots, Nord Lead 2 and N2X bank loading and its own AUv3 Firmware-level chip emulation, enabled with the 56k cores option (requires M1 iPad or iPhone 15 Pro or newer): Access Virus A, B and C — Motorola DSP 56300 recreation Access Virus TI / TI2 / Snow — Motorola DSP 56300 recreation Waldorf microQ — Motorola DSP 56300 recreation Waldorf Microwave XT — Motorola DSP 56300 recreation Roland JP-8000 and JP-8080 — JE-8086 core by Giulio Zausa MODULAR Modubox — Nord Modular G2 and G1 patch player by discoDSP on native DSP, .pch2 and .pch import, automatable patch knobs and variations, 2x, 4x and 8x oversampling and its own AUv3 ANALOG SYNTHS Matrix-1000 — clean-room controller, no firmware needed, driving six CEM3396 voice models, with a MIDI CC for each of the 96 patch parameters and LFO sync to the host tempo or MIDI clock MiniD — discoDSP's analog core in the layout of the classic three-oscillator monosynth, voiced from measurements of analog hardware, with a ladder filter, Poly, Unison and Double voicing, 49 factory presets and its own AUv3 OB-Xd 2 — discoDSP's polyphonic analog synth with its own panel, 24 factory banks and its own AUv3 FM SYNTHESIS Yamaha DX7 — clean-room controller, no firmware needed, driving the original EGS and OPS chip models from VDX7 by Charles Chiaccona Yamaha OPL3 — Nuked OPL3 cycle-accurate FM by Nuke.YKT GM / GS SOUND MODULES 88emu — Roland SC-88, SC-88VL, SC-88Pro, SC-8850 and SC-55mkII boards, emulation by Giulio Zausa, 16-part multitimbral, program and drum kit names from the board ROM, and a Standard MIDI File player with offline rendering to WAV or AAC. CHIPTUNE Commodore 64 SID 6581/8580 — based on reSID, with GoatTracker .sng / .ins banks, .sid file import (PSID/RSID) and MIDI control of cutoff, resonance, pulse width and vibrato. Ayumi (AY-3-8910 / YM2149) — the PSG behind the ZX Spectrum, Amstrad CPC, Atari ST and MSX. Ayumi by Peter Sovietov, switchable AY / YM engine, .ay patches. ORGAN Hammond B3 with Leslie speaker — OpenB3, based on the setBfree engine by Michele Perrone. Upper, lower and pedal drawbars, percussion, vibrato, chorus, overdrive, three Leslie cabinets and .fxp presets ELECTRIC PIANO AND SAMPLER Wurlitzer 200A — OpenWurli physical modelling by hal0zer0 (C++ port by discoDSP) Akai S1000 — SFZero sample engine by Steve Folta and Bliss resampling by discoDSP (SF2 / SFZ / ZBP / ZBB) — KEY FEATURES — Native AUv3 plug-in for AUM, Cubasis, GarageBand, Logic Pro and more Standalone app for iPhone and iPad Racks: up to 8 cores in one instance, each with gain, pan, mute, solo, octave and key split FX chain: AUv3 and Apple effects on the master output Macros: 8 host automatable macros, each moving up to 8 core, rack or effect parameters Freeze: renders a rack with its splits and effects to a Bliss .zbp and plays it back to free the CPU (standalone app) Full MIDI control: CC, mod wheel, expression, pitch bend ROM firmware loading from original hardware Background audio, iCloud and Files app integration Boards: hardware-style control panels for 14 cores, with host parameter linking and NRPN input MIDI out to the host or to a MIDI device, and an Editor Only mode that runs a board without the sound engine or firmware, to edit the original hardware",
-    "summaryDescription": "Retromulator is a multi-core retro hardware emulation app and AUv3 plug-in that brings legendary synthesizer, sampler, and keyboard cores back to life through authentic low-level emulation. Each core runs its original firmware, a clean-room controller, a physical model or sample data, covering the hardware that defined electronic music from the early 80s through the 2000s. — EMULATED CORES — VIRTUAL ANALOG SYNTHS Nordic — virtual analog synth after the Nord Lead 1 by discoDSP, with its own panel, factory banks, Nord Lead SysEx import and its own AUv3 Nordic 2 — Nord Lead 2 recreation by discoDSP, clean-room coded with no firmware, 64 voices, Performance mode with four slots, Nord Lead 2 and N2X bank loading and its own AUv3 Firmware-level chip emulation, enabled with the 56k cores option (requires M1 iPad or iPhone 15 Pro or newer): Access Virus A, B and C — Motorola DSP 56300 recreation Access Virus TI / TI2 / Snow — Motorola DSP 56300 recreation Waldorf microQ — Motorola DSP 56300 recreation Waldorf Microwave XT — Motorola DSP 56300 recreation Roland JP-8000 and JP-8080 — JE-8086 core by Giulio Zausa MODULAR Modubox — Nord Modular G2 and G1 patch player by discoDSP on native DSP, .pch2 and .pch import, automatable patch knobs and variations, 2x, 4x and 8x oversampling and its own AUv3 ANALOG SYNTHS Matrix-1000 — clean-room controller, no firmware needed, driving six CEM3396 voice models, with a MIDI CC for each of the 96 patch parameters and LFO sync to the host tempo or MIDI clock MiniD — discoDSP's analog core in the layout of the classic three-oscillator monosynth, voiced from measurements of analog hardware, with a ladder filter, Poly, Unison and Double voicing, 49 factory presets and its own AUv3 OB-Xd 2 — discoDSP's polyphonic analog synth with its own panel, 24 factory banks and its own AUv3 FM SYNTHESIS Yamaha DX7 — clean-room controller, no firmware needed, driving the original EGS and OPS chip models from VDX7 by Charles Chiaccona Yamaha OPL3 — Nuked OPL3 cycle-accurate FM by Nuke.YKT GM / GS SOUND MODULES 88emu — Roland SC-88, SC-88VL, SC-88Pro, SC-8850 and SC-55mkII boards, emulation by Giulio Zausa, 16-part multitimbral, program and drum kit names from the board ROM, and a Standard MIDI File player with offline rendering to WAV or AAC. CHIPTUNE Commodore 64 SID 6581/8580 — based on reSID, with GoatTracker .sng / .ins banks, .sid file import (PSID/RSID) and MIDI control of cutoff, resonance, pulse width and vibrato. Ayumi (AY-3-8910 / YM2149) — the PSG behind the ZX Spectrum, Amstrad CPC, Atari ST and MSX. Ayumi by Peter Sovietov, switchable AY / YM engine, .ay patches. ORGAN Hammond B3 with Leslie speaker — OpenB3, based on the setBfree engine by Michele Perrone. Upper, lower and pedal drawbars, percussion, vibrato, chorus, overdrive, three Leslie cabinets and .fxp presets ELECTRIC PIANO AND SAMPLER Wurlitzer 200A — OpenWurli physical modelling by hal0zer0 (C++ port by discoDSP) Akai S1000 — SFZero sample engine by Steve Folta and Bliss resampling by discoDSP (SF2 / SFZ / ZBP / ZBB) — KEY FEATURES — Native AUv3 plug-in for AUM, Cubasis, GarageBand, Logic Pro and more Standalone app for iPhone and iPad Racks: up to 8 cores in one instance, each with gain, pan, mute, solo, octave and key split FX chain: AUv3 and Apple effects on the master output Macros: 8 host automatable macros, each moving up to 8 core, rack or effect parameters Freeze: renders a rack with its splits and effects to a Bliss .zbp and plays it back to free the CPU (standalone app) Full MIDI control: CC, mod wheel, expression, pitch bend ROM firmware loading from original hardware Background audio, iCloud and Files app integration Boards: hardware-style control panels for 14 cores, with host parameter linking and NRPN input MIDI out to the host or to a MIDI device, and an Editor Only mode that runs a board without the sound engine or firmware, to edit the original hardware",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/49/06/3f4906e3-d47b-b869-ca55-e070ad171860/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/49/06/3f4906e3-d47b-b869-ca55-e070ad171860/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-    "sellerName": "DiscoDSP LLC",
-    "artistName": "DiscoDSP LLC",
-    "screenshotUrls": [
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/af/ae/7c/afae7cb0-fc4e-a719-79f5-8dc5fa705880/Screenshot_iPhone_18_Pro_11-11-2026_at_11.42.32_U202fAM.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/13/ac/25/13ac25f8-22ca-124f-4fbe-e47189d911ed/Screenshot_iPhone_18_Pro_11-04-2026_at_11.05.23_U202fPM.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d2/48/5d/d2485d5b-c933-6c83-ffbf-16a23b9c9b38/Screenshot_iPhone_18_Pro_11-11-2026_at_11.42.57_U202fAM.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/13/b2/69/13b269c0-f497-e250-b763-600dd701202c/Screenshot_iPhone_18_Pro_10-31-2026_at_10.06.41_U202fAM.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/99/c7/8f/99c78fad-ea51-367d-4945-6aad761c20e0/Screenshot_iPhone_18_Pro_10-31-2026_at_10.07.54_U202fAM.png/320x480bb.jpg"
-    ],
-    "ipadScreenshotUrls": [
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/9d/39/f29d3926-c7d0-e2bf-1afe-b9b57147ca26/Screenshot_iPad_Pro_13-inch__U0028M5_U0029_11-11-2026_at_11.43.06_U202fAM.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/cd/e7/7acde78a-f740-ed34-d8f0-cd2ecfc57383/Screenshot_iPad_Pro_13-inch__U0028M5_U0029_11-04-2026_at_11.03.49_U202fPM.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/de/8d/cb/de8dcb88-0d84-57fb-43f0-26c857d9ff28/Screenshot_iPad_Pro_13-inch__U0028M5_U0029_11-11-2026_at_11.45.41_U202fAM.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/54/48/c7544828-5c0c-98f2-ba6c-ababe2286aa9/Screenshot_iPad_Pro_13-inch__U0028M5_U0029_10-31-2026_at_10.04.13_U202fAM.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d7/00/19/d7001957-53fd-28f6-7115-eb00c735e544/Retromulator-iPad-04.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1d/95/62/1d9562f8-4a22-7c89-d6c4-bb28bb9c3403/Retromulator-iPad-01.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fa/bf/c8/fabfc856-a72d-ebaf-5d2a-4cdee8591aff/Retromulator-iPad-03.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/f5/d5/f6f5d5c6-e901-6896-2e43-a7f8b3a08c88/Retromulator-iPad-01.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6e/44/67/6e446710-82d9-55b4-d032-315608216263/Retromulator-iPad-01.png/360x480bb.jpg"
-    ],
-    "_externalSourceFirstSeen": 1790204463212
-  },
-  "6759588036": {
-    "name": "LyricsFlow Pro",
-    "trackName": "LyricsFlow Pro",
-    "maxPriceInfo": {
-      "price": 28,
-      "formattedPrice": "¥28.00"
-    },
-    "minPriceInfo": {
-      "price": 28,
-      "formattedPrice": "¥28.00"
-    },
-    "history": [
-      [
-        {
-          "timestamp": 1790204495317,
-          "price": 28,
-          "formattedPrice": "¥28.00",
-          "inAppPurchases": {}
-        }
-      ]
-    ],
-    "trackViewUrl": "https://apps.apple.com/cn/app/lyricsflow-pro/id6759588036?uo=4",
-    "description": "Transform your phone or tablet into the ultimate rehearsal and stage companion. LyricsFlow Pro is the professional digital songbook and teleprompter/scroller designed specifically for singers, guitarists, bass players, keyboard players, bands, and worship leaders. Say goodbye to heavy 3-ring binders, and the anxiety of forgetting lyrics. Whether you are rehearsing in the garage or performing at a sold-out venue, LyricsFlow Pro puts your entire repertoire at your fingertips. Designed by musicians for musicians, this app combines powerful ChordPro rendering with a sleek, distraction-free interface that ensures you never miss a beat or a lyric. THE ULTIMATE PERFORMANCE TOOL: LyricsFlow Pro’s Auto-Scroll engine acts as your personal teleprompter. Variable Speed Control: Set the perfect scroll speed for each individual song. The app remembers your settings for every track. Touch-to-Pause: Tap pause, manually scroll up and down or use the nudge buttons. Stage Countdown: A visual countdown timer displays at the beginning and end of each song to give you time. PROFESSIONAL SONG MANAGEMENT Importing your library is seamless. LyricsFlow Pro supports the industry-standard ChordPro format, making it compatible with thousands of songs available online. Smart Import: Automatically extracts Title, Artist, Lyrics and Chords from directives in .cho, .crd, .chopro, .chordpro, and .txt files. ChordPro Support: Full support for standard directives like {title:}, {artist:}, and {subtitle:}. Visual Chords: The app identifies chords e.g. [Am7] and displays them in a custom colour of your choice, distinct from the lyrics. Perfect for guitarists, bassists and keyboard players who need harmonic cues at a glance. SONG SECTIONS: Use Quick Insert to add the sections such as Verse 1, Chorus, Bridge etc in bold and in the colour set in settings. GIG-READY SET LISTS: Set up set lists for all your gigs. The player will scroll and advance the songs automatically in the order you set. DRAG AND DROP: Easily re-order songs in seconds to adapt to the crowd's energy. COLOUR SCHEMES FOR ANY VENUE: Poor lighting can ruin a performance. LyricsFlow Pro ensures readability in any environment. 15 Pro Themes: Choose from 11 diverse colour schemes and background themes. DARK MODE: Switch the apps user interface to dark mode to save eye strain. Lighting Optimisation: Select high-contrast \"Dark Mode\" themes for dark clubs to prevent screen glare, or high-visibility light themes for outdoor daytime festivals. Total Font Control: Adjust font sizes for each song. Make your lyrics massive for easy reading from a distance, or smaller to fit more lines on the screen. BACKUP & RESTORE (NEW!) Your repertoire is your life's work. Keep it safe. Secure Export: The comprehensive Backup & Restore feature allows you to export your entire database—including songs, setlists, and custom settings—to a single file. Data Portability: Save your backup to your device or upload it to cloud storage. Easy Restoration: Seamlessly restore your library if you switch devices or need to sync setups with a bandmate. WHY LYRICSFLOW PRO? For Singers: The teleprompter-style scroll ensures you never forget a line. For Musicians: Clear chord rendering and key transposition. For Bands: Use the countdown and setlists to keep everyone on the same page. Stop fumbling with paper. Upgrade to the digital songbook that works as hard as you do. Download LyricsFlow Pro today and take command of your stage! Visit: https://lyricsflowpro.co.uk for more information and to use our free ChordPro Wizard to create your songs. DISCLAIMER: This app contains no demo data or copyrighted material. It is the user's responsibility to ensure that they have relevant permissions to use any songs or lyrics.",
-    "fullDescription": "Transform your phone or tablet into the ultimate rehearsal and stage companion. LyricsFlow Pro is the professional digital songbook and teleprompter/scroller designed specifically for singers, guitarists, bass players, keyboard players, bands, and worship leaders. Say goodbye to heavy 3-ring binders, and the anxiety of forgetting lyrics. Whether you are rehearsing in the garage or performing at a sold-out venue, LyricsFlow Pro puts your entire repertoire at your fingertips. Designed by musicians for musicians, this app combines powerful ChordPro rendering with a sleek, distraction-free interface that ensures you never miss a beat or a lyric. THE ULTIMATE PERFORMANCE TOOL: LyricsFlow Pro’s Auto-Scroll engine acts as your personal teleprompter. Variable Speed Control: Set the perfect scroll speed for each individual song. The app remembers your settings for every track. Touch-to-Pause: Tap pause, manually scroll up and down or use the nudge buttons. Stage Countdown: A visual countdown timer displays at the beginning and end of each song to give you time. PROFESSIONAL SONG MANAGEMENT Importing your library is seamless. LyricsFlow Pro supports the industry-standard ChordPro format, making it compatible with thousands of songs available online. Smart Import: Automatically extracts Title, Artist, Lyrics and Chords from directives in .cho, .crd, .chopro, .chordpro, and .txt files. ChordPro Support: Full support for standard directives like {title:}, {artist:}, and {subtitle:}. Visual Chords: The app identifies chords e.g. [Am7] and displays them in a custom colour of your choice, distinct from the lyrics. Perfect for guitarists, bassists and keyboard players who need harmonic cues at a glance. SONG SECTIONS: Use Quick Insert to add the sections such as Verse 1, Chorus, Bridge etc in bold and in the colour set in settings. GIG-READY SET LISTS: Set up set lists for all your gigs. The player will scroll and advance the songs automatically in the order you set. DRAG AND DROP: Easily re-order songs in seconds to adapt to the crowd's energy. COLOUR SCHEMES FOR ANY VENUE: Poor lighting can ruin a performance. LyricsFlow Pro ensures readability in any environment. 15 Pro Themes: Choose from 11 diverse colour schemes and background themes. DARK MODE: Switch the apps user interface to dark mode to save eye strain. Lighting Optimisation: Select high-contrast \"Dark Mode\" themes for dark clubs to prevent screen glare, or high-visibility light themes for outdoor daytime festivals. Total Font Control: Adjust font sizes for each song. Make your lyrics massive for easy reading from a distance, or smaller to fit more lines on the screen. BACKUP & RESTORE (NEW!) Your repertoire is your life's work. Keep it safe. Secure Export: The comprehensive Backup & Restore feature allows you to export your entire database—including songs, setlists, and custom settings—to a single file. Data Portability: Save your backup to your device or upload it to cloud storage. Easy Restoration: Seamlessly restore your library if you switch devices or need to sync setups with a bandmate. WHY LYRICSFLOW PRO? For Singers: The teleprompter-style scroll ensures you never forget a line. For Musicians: Clear chord rendering and key transposition. For Bands: Use the countdown and setlists to keep everyone on the same page. Stop fumbling with paper. Upgrade to the digital songbook that works as hard as you do. Download LyricsFlow Pro today and take command of your stage! Visit: https://lyricsflowpro.co.uk for more information and to use our free ChordPro Wizard to create your songs. DISCLAIMER: This app contains no demo data or copyrighted material. It is the user's responsibility to ensure that they have relevant permissions to use any songs or lyrics.",
-    "summaryDescription": "Transform your phone or tablet into the ultimate rehearsal and stage companion. LyricsFlow Pro is the professional digital songbook and teleprompter/scroller designed specifically for singers, guitarists, bass players, keyboard players, bands, and worship leaders. Say goodbye to heavy 3-ring binders, and the anxiety of forgetting lyrics. Whether you are rehearsing in the garage or performing at a sold-out venue, LyricsFlow Pro puts your entire repertoire at your fingertips. Designed by musicians for musicians, this app combines powerful ChordPro rendering with a sleek, distraction-free interface that ensures you never miss a beat or a lyric. THE ULTIMATE PERFORMANCE TOOL: LyricsFlow Pro’s Auto-Scroll engine acts as your personal teleprompter. Variable Speed Control: Set the perfect scroll speed for each individual song. The app remembers your settings for every track. Touch-to-Pause: Tap pause, manually scroll up and down or use the nudge buttons. Stage Countdown: A visual countdown timer displays at the beginning and end of each song to give you time. PROFESSIONAL SONG MANAGEMENT Importing your library is seamless. LyricsFlow Pro supports the industry-standard ChordPro format, making it compatible with thousands of songs available online. Smart Import: Automatically extracts Title, Artist, Lyrics and Chords from directives in .cho, .crd, .chopro, .chordpro, and .txt files. ChordPro Support: Full support for standard directives like {title:}, {artist:}, and {subtitle:}. Visual Chords: The app identifies chords e.g. [Am7] and displays them in a custom colour of your choice, distinct from the lyrics. Perfect for guitarists, bassists and keyboard players who need harmonic cues at a glance. SONG SECTIONS: Use Quick Insert to add the sections such as Verse 1, Chorus, Bridge etc in bold and in the colour set in settings. GIG-READY SET LISTS: Set up set lists for all your gigs. The player will scroll and advance the songs automatically in the order you set. DRAG AND DROP: Easily re-order songs in seconds to adapt to the crowd's energy. COLOUR SCHEMES FOR ANY VENUE: Poor lighting can ruin a performance. LyricsFlow Pro ensures readability in any environment. 15 Pro Themes: Choose from 11 diverse colour schemes and background themes. DARK MODE: Switch the apps user interface to dark mode to save eye strain. Lighting Optimisation: Select high-contrast \"Dark Mode\" themes for dark clubs to prevent screen glare, or high-visibility light themes for outdoor daytime festivals. Total Font Control: Adjust font sizes for each song. Make your lyrics massive for easy reading from a distance, or smaller to fit more lines on the screen. BACKUP & RESTORE (NEW!) Your repertoire is your life's work. Keep it safe. Secure Export: The comprehensive Backup & Restore feature allows you to export your entire database—including songs, setlists, and custom settings—to a single file. Data Portability: Save your backup to your device or upload it to cloud storage. Easy Restoration: Seamlessly restore your library if you switch devices or need to sync setups with a bandmate. WHY LYRICSFLOW PRO? For Singers: The teleprompter-style scroll ensures you never forget a line. For Musicians: Clear chord rendering and key transposition. For Bands: Use the countdown and setlists to keep everyone on the same page. Stop fumbling with paper. Upgrade to the digital songbook that works as hard as you do. Download LyricsFlow Pro today and take command of your stage! Visit: https://lyricsflowpro.co.uk for more information and to use our free ChordPro Wizard to create your songs. DISCLAIMER: This app contains no demo data or copyrighted material. It is the user's responsibility to ensure that they have relevant permissions to use any songs or lyrics.",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/35/2f/67/352f67f5-13c5-57e9-1dd7-c5793c6f2af4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/35/2f/67/352f67f5-13c5-57e9-1dd7-c5793c6f2af4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-    "sellerName": "Enterprize Web Design & Print Ltd",
-    "artistName": "Enterprize Web Design & Print Ltd",
-    "screenshotUrls": [
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6f/fc/dc/6ffcdc9c-551a-4d15-b602-a810267b4546/3_AddLyrics.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a1/c4/a8/a1c4a8fb-3d23-12ad-a4e2-66b7f327337d/7_BackupAndRestore.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/44/1e/92/441e92a5-e5a3-9257-14ea-0426410c133b/2_Create_Song.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/50/de/c7/50dec780-d199-7243-0e03-f52801e52baa/1_HomeScreen.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/31/c1/fb/31c1fb6e-4c5e-5ef9-fc72-8b27d612075b/4_Create_Setlist.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f0/8d/fa/f08dfa25-fbb2-a658-30b6-78d30879f8de/6_Settings.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/3a/99/7d3a992e-21ff-38d5-fdfe-ac34b49c015f/5_Play_Setlist.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f0/f4/63/f0f46357-143d-4938-6241-665930279cc3/8_Help.png/320x480bb.jpg"
-    ],
-    "ipadScreenshotUrls": [
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/db/45/3e/db453ef8-24f3-0224-4e3b-bacdbaae9647/1_Home-tablet.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/34/05/fb3405eb-7128-d27e-e5dc-4514abe654ba/2_CreateSong-tablet.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/99/26/b5/9926b57b-5be8-f821-bf7d-47b0ddde1b47/3_AddLyrics-tablet.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4c/98/39/4c98393c-3842-7d56-6ef7-e4dd1b76a49e/4_CreateSetlist-tablet.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/03/09/c4/0309c441-2d71-5196-e2d9-0be827163baf/5_PlaySetlist-tablet.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f3/45/5e/f3455e7b-b6ba-10f1-84b7-f61a2e5cf23d/6_Settings-tablet.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3c/9d/6c/3c9d6c6d-aaaa-f2f1-ea0e-b27063e9def2/7_BackupAndRestore-tablet.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/22/67/37/22673772-d48f-2c86-4afb-2642a6c6891f/8_Help-tablet.png/360x480bb.jpg"
-    ],
-    "_externalSourceFirstSeen": 1790204463212
-  },
-  "6808917801": {
-    "name": "验索-AI搜题与答案验证",
-    "trackName": "验索-AI搜题与答案验证",
-    "maxPriceInfo": {
-      "price": 6,
-      "formattedPrice": "¥6.00"
-    },
-    "minPriceInfo": {
-      "price": 6,
-      "formattedPrice": "¥6.00"
-    },
-    "history": [
-      [
-        {
-          "timestamp": 1790204495317,
-          "price": 6,
-          "formattedPrice": "¥6.00",
-          "inAppPurchases": {}
-        }
-      ]
-    ],
-    "trackViewUrl": "https://apps.apple.com/cn/app/%E9%AA%8C%E7%B4%A2-ai%E6%90%9C%E9%A2%98%E4%B8%8E%E7%AD%94%E6%A1%88%E9%AA%8C%E8%AF%81/id6808917801?uo=4",
-    "description": "验索是一款面向数学、算法和编程学习的 AI 题目分析工具。 拍摄题目、从相册选择图片或输入文字后，验索会将你确认的内容直接发送到你自行配置的多模态 AI Provider。应用不提供平台模型额度，也不会把 API Key 发送给验索服务器。 主要功能： 相机优先的题目采集与图片确认 自行配置 OpenAI Responses、Chat Completions、Anthropic Messages、Gemini 或兼容接口 API Key 保存在本机 Keychain 按题型展示结构化解答、代码和复杂度 完整展示并允许编辑模型生成的 Python 验证代码 只有在你点击运行后，代码才会进入独立的系统隔离扩展 保存题面、答案、验证范围和运行证据，支持离线查看与重新运行 验证结果会明确区分“仅样例通过”和“尚未验证”。本地脚本执行成功不等同于形式化证明或在线评测系统判定。 使用模型服务可能产生第三方 Provider 费用。验索不代售模型额度，不提供站外购买入口。",
-    "fullDescription": "验索是一款面向数学、算法和编程学习的 AI 题目分析工具。 拍摄题目、从相册选择图片或输入文字后，验索会将你确认的内容直接发送到你自行配置的多模态 AI Provider。应用不提供平台模型额度，也不会把 API Key 发送给验索服务器。 主要功能： 相机优先的题目采集与图片确认 自行配置 OpenAI Responses、Chat Completions、Anthropic Messages、Gemini 或兼容接口 API Key 保存在本机 Keychain 按题型展示结构化解答、代码和复杂度 完整展示并允许编辑模型生成的 Python 验证代码 只有在你点击运行后，代码才会进入独立的系统隔离扩展 保存题面、答案、验证范围和运行证据，支持离线查看与重新运行 验证结果会明确区分“仅样例通过”和“尚未验证”。本地脚本执行成功不等同于形式化证明或在线评测系统判定。 使用模型服务可能产生第三方 Provider 费用。验索不代售模型额度，不提供站外购买入口。",
-    "summaryDescription": "验索是一款面向数学、算法和编程学习的 AI 题目分析工具。 拍摄题目、从相册选择图片或输入文字后，验索会将你确认的内容直接发送到你自行配置的多模态 AI Provider。应用不提供平台模型额度，也不会把 API Key 发送给验索服务器。 主要功能： 相机优先的题目采集与图片确认 自行配置 OpenAI Responses、Chat Completions、Anthropic Messages、Gemini 或兼容接口 API Key 保存在本机 Keychain 按题型展示结构化解答、代码和复杂度 完整展示并允许编辑模型生成的 Python 验证代码 只有在你点击运行后，代码才会进入独立的系统隔离扩展 保存题面、答案、验证范围和运行证据，支持离线查看与重新运行 验证结果会明确区分“仅样例通过”和“尚未验证”。本地脚本执行成功不等同于形式化证明或在线评测系统判定。 使用模型服务可能产生第三方 Provider 费用。验索不代售模型额度，不提供站外购买入口。",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/e5/9d/2ce59d39-f4e7-bff5-4fdf-2b71eff9f462/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/e5/9d/2ce59d39-f4e7-bff5-4fdf-2b71eff9f462/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-    "sellerName": "熙 冉",
-    "artistName": "熙 冉",
-    "screenshotUrls": [
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/e4/ae/53e4ae8f-2006-6c64-3a97-9a3dc1b98d3e/01-camera-home.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e3/0b/bc/e30bbc6d-00b2-006f-3ea9-d6b30f0e1b72/03-structured-answer.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5a/46/3b/5a463b4a-8c79-c8ea-9320-1295587676be/02-provider-consent.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/f3/95/f8f39595-37d6-5437-8cd0-5258a52ce5d5/04-editable-verifier.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/14/33/c1/1433c106-61fb-9af3-7a82-69ce49822bf6/05-timeout-evidence.png/320x480bb.jpg"
-    ],
-    "ipadScreenshotUrls": [
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/05/40/96/05409688-0cf8-8989-cb52-85bd1c5b6fcd/04-editable-verifier.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ea/a3/b1/eaa3b1fc-5d7d-5e73-b81d-31ff1a7f5524/02-provider-consent.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/db/d0/86dbd05b-5c92-53e5-40a1-0480d79d9531/01-camera-home.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/3e/a3/443ea36d-aed7-d08b-3b89-25565270b6c7/03-structured-answer.png/360x480bb.jpg"
-    ],
-    "_externalSourceFirstSeen": 1790204468729
-  },
-  "6444181090": {
-    "name": "sinusedo",
-    "trackName": "sinusedo",
-    "maxPriceInfo": {
-      "price": 28,
-      "formattedPrice": "¥28.00"
-    },
-    "minPriceInfo": {
-      "price": 28,
-      "formattedPrice": "¥28.00"
-    },
-    "history": [
-      [
-        {
-          "timestamp": 1790226029250,
-          "price": 28,
-          "formattedPrice": "¥28.00",
-          "inAppPurchases": {}
-        }
-      ]
-    ],
-    "trackViewUrl": "https://apps.apple.com/cn/app/sinusedo/id6444181090?uo=4",
-    "description": "'sinusedo' is a sinewave synthesizer in standalone and AUv3 formats. It features two independent keyboards with: 4 – 72 keys (voices, steps) per octave, each with its own ring modulator maximum polyphony equal to the number of voices; max polyphony is 144 voices 1 – 4 octave range, covering the frequency range of about 8 – 4200 Hz display with note number (from C), note name, frequency (in Hz), and deviation from 12-TET (in cents) two sections per keyboard: upper for non-sustained notes, gliding, and velocity; lower for sustained notes and modulation rate mute button to stop/start all sound delete/panic button to erase all notes glide button for smooth sweeps across keyboard frequency range modulation on/off button slider to set initial velocity and modulation levels slider to change velocity and modulation rates for all notes on the keyboard proportionally and to show current velocity and mod rate levels button to toggle keyboard visibility. sinusedo supports MIDI input from external sources to control each keyboard independently. Supported devices: iPad, iPhone",
-    "fullDescription": "'sinusedo' is a sinewave synthesizer in standalone and AUv3 formats. It features two independent keyboards with: 4 – 72 keys (voices, steps) per octave, each with its own ring modulator maximum polyphony equal to the number of voices; max polyphony is 144 voices 1 – 4 octave range, covering the frequency range of about 8 – 4200 Hz display with note number (from C), note name, frequency (in Hz), and deviation from 12-TET (in cents) two sections per keyboard: upper for non-sustained notes, gliding, and velocity; lower for sustained notes and modulation rate mute button to stop/start all sound delete/panic button to erase all notes glide button for smooth sweeps across keyboard frequency range modulation on/off button slider to set initial velocity and modulation levels slider to change velocity and modulation rates for all notes on the keyboard proportionally and to show current velocity and mod rate levels button to toggle keyboard visibility. sinusedo supports MIDI input from external sources to control each keyboard independently. Supported devices: iPad, iPhone",
-    "summaryDescription": "'sinusedo' is a sinewave synthesizer in standalone and AUv3 formats. It features two independent keyboards with: 4 – 72 keys (voices, steps) per octave, each with its own ring modulator maximum polyphony equal to the number of voices; max polyphony is 144 voices 1 – 4 octave range, covering the frequency range of about 8 – 4200 Hz display with note number (from C), note name, frequency (in Hz), and deviation from 12-TET (in cents) two sections per keyboard: upper for non-sustained notes, gliding, and velocity; lower for sustained notes and modulation rate mute button to stop/start all sound delete/panic button to erase all notes glide button for smooth sweeps across keyboard frequency range modulation on/off button slider to set initial velocity and modulation levels slider to change velocity and modulation rates for all notes on the keyboard proportionally and to show current velocity and mod rate levels button to toggle keyboard visibility. sinusedo supports MIDI input from external sources to control each keyboard independently. Supported devices: iPad, iPhone",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/b7/4f/dbb74fe9-961d-b293-2629-28e552435b32/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/b7/4f/dbb74fe9-961d-b293-2629-28e552435b32/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-    "sellerName": "Alexey Nadzharov",
-    "artistName": "Alexey Nadzharov",
-    "screenshotUrls": [
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/03/c0/d5/03c0d582-e617-7278-1f01-a6c706909524/f3c222e1-84dd-4e30-ad0e-a6fda815deaf_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2022-11-19_at_12.41.36.png/406x228bb.png",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/b9/72/0b/b9720b41-0e47-e30f-d54d-a586c215a7ad/0321abd9-2b23-4b74-92d9-b4ef5a1a4ef0_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2022-11-19_at_12.42.46.png/406x228bb.png",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/64/bd/b0/64bdb071-c42c-00c3-c757-2ea281802aae/1acbe2b4-70ef-4aab-996e-d411d89c173f_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2022-11-19_at_12.42.58.png/406x228bb.png"
-    ],
-    "ipadScreenshotUrls": [
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/9a/e0/32/9ae0329d-0bc5-ec13-029b-cfe3def2363a/25e96c4c-73ce-4bb2-b87b-72c652842c9d_Simulator_Screen_Shot_-_iPad_Pro__U002812.9-inch_U0029__U00284th_generation_U0029_-_2022-11-19_at_12.34.07.png/552x414bb.png",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/70/45/d6/7045d6fa-ed1e-dbe7-e90e-8de70bc00b28/15b31a7d-be46-4246-9baf-0339b465b950_Simulator_Screen_Shot_-_iPad_Pro__U002812.9-inch_U0029__U00284th_generation_U0029_-_2022-11-19_at_12.35.09.png/552x414bb.png",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/53/2e/84/532e843b-0350-59ea-a5af-14d6af474836/b9d04904-85dd-4055-aae8-16f0f9583e18_Simulator_Screen_Shot_-_iPad_Pro__U002812.9-inch_U0029__U00284th_generation_U0029_-_2022-11-19_at_12.35.21.png/552x414bb.png"
-    ],
-    "_externalSourceFirstSeen": 1790225979750
-  },
-  "6806170571": {
-    "name": "写完就散会",
-    "trackName": "写完就散会",
-    "maxPriceInfo": {
-      "price": 1,
-      "formattedPrice": "¥1.00"
-    },
-    "minPriceInfo": {
-      "price": 1,
-      "formattedPrice": "¥1.00"
-    },
-    "history": [
-      [
-        {
-          "timestamp": 1790226029250,
-          "price": 1,
-          "formattedPrice": "¥1.00",
-          "inAppPurchases": {}
-        }
-      ]
-    ],
-    "trackViewUrl": "https://apps.apple.com/cn/app/%E5%86%99%E5%AE%8C%E5%B0%B1%E6%95%A3%E4%BC%9A/id6806170571?uo=4",
-    "description": "有些话不适合留在心里，也不必成为日记。 写完就散会（英文品牌：LumaSea）是一个面向成年用户的私人情绪释放空间。你可以写下此刻的情绪，选择一种感受，跟随 8 秒呼吸引导，再把纸团投入海中，让它化成光点离开。 一次完整的释放包括： 写下最多 300 字，只表达此刻 选择生气、委屈、难过、焦虑等情绪 跟随一次 4 秒吸气、4 秒呼气 完成纸张、海面与金色光点的释放仪式 收到一条与当前情绪匹配的人工安慰语 无痕是 LumaSea 的核心： 不需要账号、手机号或登录 不保存情绪原文和历史记录 不包含广告、用户画像或跨应用追踪 核心流程可以离线使用 你还可以关闭声音、触觉或复杂动画，并使用 VoiceOver 与动态字号完成整个流程。 LumaSea 不是医疗、心理治疗、心理咨询或紧急救援服务。如果你或他人正面临立即的人身危险，请优先联系身边可信任的人，并根据实际情况拨打 110 或 120。",
-    "fullDescription": "有些话不适合留在心里，也不必成为日记。 写完就散会（英文品牌：LumaSea）是一个面向成年用户的私人情绪释放空间。你可以写下此刻的情绪，选择一种感受，跟随 8 秒呼吸引导，再把纸团投入海中，让它化成光点离开。 一次完整的释放包括： 写下最多 300 字，只表达此刻 选择生气、委屈、难过、焦虑等情绪 跟随一次 4 秒吸气、4 秒呼气 完成纸张、海面与金色光点的释放仪式 收到一条与当前情绪匹配的人工安慰语 无痕是 LumaSea 的核心： 不需要账号、手机号或登录 不保存情绪原文和历史记录 不包含广告、用户画像或跨应用追踪 核心流程可以离线使用 你还可以关闭声音、触觉或复杂动画，并使用 VoiceOver 与动态字号完成整个流程。 LumaSea 不是医疗、心理治疗、心理咨询或紧急救援服务。如果你或他人正面临立即的人身危险，请优先联系身边可信任的人，并根据实际情况拨打 110 或 120。",
-    "summaryDescription": "有些话不适合留在心里，也不必成为日记。 写完就散会（英文品牌：LumaSea）是一个面向成年用户的私人情绪释放空间。你可以写下此刻的情绪，选择一种感受，跟随 8 秒呼吸引导，再把纸团投入海中，让它化成光点离开。 一次完整的释放包括： 写下最多 300 字，只表达此刻 选择生气、委屈、难过、焦虑等情绪 跟随一次 4 秒吸气、4 秒呼气 完成纸张、海面与金色光点的释放仪式 收到一条与当前情绪匹配的人工安慰语 无痕是 LumaSea 的核心： 不需要账号、手机号或登录 不保存情绪原文和历史记录 不包含广告、用户画像或跨应用追踪 核心流程可以离线使用 你还可以关闭声音、触觉或复杂动画，并使用 VoiceOver 与动态字号完成整个流程。 LumaSea 不是医疗、心理治疗、心理咨询或紧急救援服务。如果你或他人正面临立即的人身危险，请优先联系身边可信任的人，并根据实际情况拨打 110 或 120。",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/14/44/dc/1444dc56-a488-9763-fda2-6430000cd1b1/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/14/44/dc/1444dc56-a488-9763-fda2-6430000cd1b1/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-    "sellerName": "洋 杨",
-    "artistName": "洋 杨",
-    "screenshotUrls": [
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/dd/ac/36ddac9f-4f85-3435-1663-ee9960f48347/01-home.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6b/88/c4/6b88c4ca-8e17-a679-2c27-d394b722a9de/02-write.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/2a/4a/f42a4ab7-2f61-eb44-b2b0-89f42a2d6378/03-breathe.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d5/2c/a8/d52ca8bf-166d-6e62-ce6b-287a2b73fc13/04-release.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/ea/04/7cea04eb-1751-0067-2e22-d4ca1f9cac5d/05-comfort.png/320x480bb.jpg"
-    ],
-    "_externalSourceFirstSeen": 1790225982361
-  },
-  "6803503392": {
-    "name": "照片回信 - 相册清理&随机回顾",
-    "trackName": "照片回信 - 相册清理&随机回顾",
-    "maxPriceInfo": {
-      "price": 0,
-      "formattedPrice": "免费",
-      "永久会员": "¥48.00",
-      "订阅会员": "¥38.00"
-    },
-    "minPriceInfo": {
-      "price": 0,
-      "formattedPrice": "免费",
-      "永久会员": "¥38.00",
-      "订阅会员": "¥38.00"
-    },
-    "history": [
-      [
-        {
-          "timestamp": 1791819475304,
-          "price": 0,
-          "formattedPrice": "免费",
-          "inAppPurchases": {
-            "永久会员": "¥38.00",
-            "订阅会员": "¥38.00"
-          }
-        }
-      ],
-      [
-        {
-          "timestamp": 1790812648261,
-          "price": 0,
-          "formattedPrice": "免费",
-          "inAppPurchases": {
-            "永久会员": "¥48.00",
-            "订阅会员": "¥38.00"
-          }
-        },
-        {
-          "timestamp": 1790796523053,
-          "price": 0,
-          "formattedPrice": "Free",
-          "inAppPurchases": {
-            "永久会员": "¥48.00",
-            "订阅会员": "¥38.00"
-          }
-        }
-      ],
-      [
-        {
-          "timestamp": 1790226029250,
-          "price": 0,
-          "formattedPrice": "免费",
-          "inAppPurchases": {
-            "永久会员": "¥48.00",
-            "订阅会员": "¥38.00"
-          }
-        }
-      ]
-    ],
-    "trackViewUrl": "https://apps.apple.com/cn/app/%E7%85%A7%E7%89%87%E5%9B%9E%E4%BF%A1-%E7%9B%B8%E5%86%8C%E6%B8%85%E7%90%86-%E9%9A%8F%E6%9C%BA%E5%9B%9E%E9%A1%BE/id6803503392?uo=4",
-    "description": "照片回信 MyPhoto，是一款像刷内容一样轻松的相册清理与回忆工具。 随机浏览旧照片和视频，在保留与删除之间做出选择，让照片清理不再是一件枯燥的事。 你还可以为珍贵的照片和视频写下评论。未来再次遇见这些回忆时，读到过去留下的文字，再继续写下此刻的感受。 MyPhoto 不只是清理相册，也希望帮你重新看见那些差点被忘记的瞬间。 清理相册，也是在重新认识过去的自己。 订阅与购买说明 MyPhoto Pro 提供一次性购买、月度订阅和年度订阅。一次性购买不会自动续订。 订阅费用将在确认购买时通过你的 Apple 账户支付。除非在当前订阅周期结束前至少 24 小时取消，否则订阅将自动续订。续订费用将在订阅到期前 24 小时内收取。 你可以在系统设置中管理或取消订阅： 设置 → Apple 账户 → 订阅 取消后，Pro 权益将在当前付费周期结束时失效。退款申请及处理结果以 Apple 的相关规则为准。 用户协议： https://app.notion.com/p/timekeep/RePhoto-User-Agreement-3c35858d47868072a932ca4d2b50c0df?source=copy_link 隐私政策： https://app.notion.com/p/timekeep/RePhoto-Privacy-Policy-3c35858d47868022acbee0f0753c6202?source=copy_link 意见反馈： 3578027083@qq.com",
-    "fullDescription": "照片回信 MyPhoto，是一款像刷内容一样轻松的相册清理与回忆工具。 随机浏览旧照片和视频，在保留与删除之间做出选择，让照片清理不再是一件枯燥的事。 你还可以为珍贵的照片和视频写下评论。未来再次遇见这些回忆时，读到过去留下的文字，再继续写下此刻的感受。 MyPhoto 不只是清理相册，也希望帮你重新看见那些差点被忘记的瞬间。 清理相册，也是在重新认识过去的自己。 订阅与购买说明 MyPhoto Pro 提供一次性购买、月度订阅和年度订阅。一次性购买不会自动续订。 订阅费用将在确认购买时通过你的 Apple 账户支付。除非在当前订阅周期结束前至少 24 小时取消，否则订阅将自动续订。续订费用将在订阅到期前 24 小时内收取。 你可以在系统设置中管理或取消订阅： 设置 → Apple 账户 → 订阅 取消后，Pro 权益将在当前付费周期结束时失效。退款申请及处理结果以 Apple 的相关规则为准。 用户协议： https://app.notion.com/p/timekeep/RePhoto-User-Agreement-3c35858d47868072a932ca4d2b50c0df?source=copy_link 隐私政策： https://app.notion.com/p/timekeep/RePhoto-Privacy-Policy-3c35858d47868022acbee0f0753c6202?source=copy_link 意见反馈： 3578027083@qq.com",
-    "summaryDescription": "照片回信 MyPhoto，是一款像刷内容一样轻松的相册清理与回忆工具。 随机浏览旧照片和视频，在保留与删除之间做出选择，让照片清理不再是一件枯燥的事。 你还可以为珍贵的照片和视频写下评论。未来再次遇见这些回忆时，读到过去留下的文字，再继续写下此刻的感受。 MyPhoto 不只是清理相册，也希望帮你重新看见那些差点被忘记的瞬间。 清理相册，也是在重新认识过去的自己。 订阅与购买说明 MyPhoto Pro 提供一次性购买、月度订阅和年度订阅。一次性购买不会自动续订。 订阅费用将在确认购买时通过你的 Apple 账户支付。除非在当前订阅周期结束前至少 24 小时取消，否则订阅将自动续订。续订费用将在订阅到期前 24 小时内收取。 你可以在系统设置中管理或取消订阅： 设置 → Apple 账户 → 订阅 取消后，Pro 权益将在当前付费周期结束时失效。退款申请及处理结果以 Apple 的相关规则为准。 用户协议： https://app.notion.com/p/timekeep/RePhoto-User-Agreement-3c35858d47868072a932ca4d2b50c0df?source=copy_link 隐私政策： https://app.notion.com/p/timekeep/RePhoto-Privacy-Policy-3c35858d47868022acbee0f0753c6202?source=copy_link 意见反馈： 3578027083@qq.com",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c5/c6/45/c5c64522-fddf-4a38-b507-ffef27f741eb/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c5/c6/45/c5c64522-fddf-4a38-b507-ffef27f741eb/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
-    "sellerName": "帆 邱",
-    "artistName": "帆 邱",
-    "screenshotUrls": [
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2c/7d/66/2c7d6689-df7c-9ad1-f782-79bdc60af97a/_U4e2d_U65871.jpg/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b6/f7/a0/b6f7a08f-def5-3fae-dce4-375d0aad1efa/_U4e2d_U65872.jpg/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/df/22/f2df22d9-b2af-188f-5de4-62aa1623627f/_U4e2d_U65873.jpg/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a9/dc/c9/a9dcc965-1a45-431b-fe20-ead3b0617a51/_U4e2d_U65874.jpg/320x480bb.jpg"
-    ],
-    "ipadScreenshotUrls": [
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/02/d7/74/02d77455-804f-96d6-f8a3-df720f758f71/_U4e2d_U65871.jpg/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/25/42/602542cd-1098-5b4f-a696-3d42784ea85b/_U4e2d_U65872.jpg/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/72/e0/d2/72e0d255-663d-f4da-4183-a03c83a7c085/_U4e2d_U65873.jpg/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c5/eb/84/c5eb84c6-a2a0-0d72-692a-23c1675798d5/_U4e2d_U65874.jpg/360x480bb.jpg"
-    ],
-    "_externalSource": "OODATA",
-    "_externalSourceFirstSeen": 1790226029157
-  },
-  "6812317705": {
-    "name": "Sonlo：白噪音与睡眠声音",
-    "trackName": "Sonlo：白噪音与睡眠声音",
-    "maxPriceInfo": {
-      "price": 0,
-      "formattedPrice": "免费",
-      "Pro 终身": "¥98.00",
-      "Pro 年度": "¥58.00",
-      "Pro 月度": "¥12.00"
-    },
-    "minPriceInfo": {
-      "price": 0,
-      "formattedPrice": "免费",
-      "Pro 终身": "¥0.00",
-      "Pro 年度": "¥58.00",
-      "Pro 月度": "¥12.00"
-    },
-    "history": [
-      [
-        {
-          "timestamp": 1790812648261,
-          "price": 0,
-          "formattedPrice": "免费",
-          "inAppPurchases": {
-            "Pro 终身": "¥98.00",
-            "Pro 年度": "¥58.00",
-            "Pro 月度": "¥12.00"
-          }
-        },
-        {
-          "timestamp": 1790796523053,
-          "price": 0,
-          "formattedPrice": "Free",
-          "inAppPurchases": {
-            "Pro 终身": "¥98.00",
-            "Pro 年度": "¥58.00",
-            "Pro 月度": "¥12.00"
-          }
-        }
-      ],
-      [
-        {
-          "timestamp": 1790289235645,
-          "price": 0,
-          "formattedPrice": "免费",
-          "inAppPurchases": {
-            "Pro 终身": "¥98.00",
-            "Pro 年度": "¥58.00",
-            "Pro 月度": "¥12.00"
-          }
-        }
-      ],
-      [
-        {
-          "timestamp": 1790226029250,
-          "price": 0,
-          "formattedPrice": "免费",
-          "inAppPurchases": {
-            "Pro 终身": "¥0.00",
-            "Pro 年度": "¥58.00",
-            "Pro 月度": "¥12.00"
-          }
-        }
-      ]
-    ],
-    "trackViewUrl": "https://apps.apple.com/cn/app/sonlo-%E7%99%BD%E5%99%AA%E9%9F%B3%E4%B8%8E%E7%9D%A1%E7%9C%A0%E5%A3%B0%E9%9F%B3/id6812317705?uo=4",
-    "description": "睡眠、专注、放松。 Sonlo 收录了140多种高品质声音，帮助你营造适合睡眠、专注和放松的声音空间。 从白噪音、棕噪音和粉噪音，到雨声、海浪、河流、森林、篝火、风扇、城市环境音和动物声音，总有一种声音适合此刻的你。 自由创造你的声音空间 选择精心搭配的推荐混音，或者自由组合多种声音。每一种声音都可以单独调节音量：让雨声轻一点，让海浪近一点，再加入恰到好处的棕噪音，屏蔽周围干扰。 主要功能 140多种噪音、自然音、环境音、机械声和动物声音 为睡眠、专注和放松准备的推荐混音 自由组合并保存自己的混音 单独调节每一种声音的音量 统一控制整体音量 睡眠定时与结束渐弱 支持后台和锁屏播放 无需网络即可播放 无需注册账号 简洁、沉浸且没有干扰的界面 适合不同的时刻 无论是睡前放松、屏蔽环境噪音、工作学习、冥想片刻，还是想让自己暂时安静下来，都可以打开 Sonlo，找到适合当下的声音。 部分声音和功能需要 Sonlo Pro。 Sonlo Pro 提供按月或按年自动续订方案，也可以一次性购买终身访问。确认购买后，费用将从你的 Apple ID 账户扣除。除非在当前订阅周期结束前至少24小时取消，否则订阅将自动续订。你可以在 Apple ID 设置中管理或取消订阅。 隐私政策： https://sonlo.app/privacy 服务条款： https://sonlo.app/terms",
-    "fullDescription": "睡眠、专注、放松。 Sonlo 收录了140多种高品质声音，帮助你营造适合睡眠、专注和放松的声音空间。 从白噪音、棕噪音和粉噪音，到雨声、海浪、河流、森林、篝火、风扇、城市环境音和动物声音，总有一种声音适合此刻的你。 自由创造你的声音空间 选择精心搭配的推荐混音，或者自由组合多种声音。每一种声音都可以单独调节音量：让雨声轻一点，让海浪近一点，再加入恰到好处的棕噪音，屏蔽周围干扰。 主要功能 140多种噪音、自然音、环境音、机械声和动物声音 为睡眠、专注和放松准备的推荐混音 自由组合并保存自己的混音 单独调节每一种声音的音量 统一控制整体音量 睡眠定时与结束渐弱 支持后台和锁屏播放 无需网络即可播放 无需注册账号 简洁、沉浸且没有干扰的界面 适合不同的时刻 无论是睡前放松、屏蔽环境噪音、工作学习、冥想片刻，还是想让自己暂时安静下来，都可以打开 Sonlo，找到适合当下的声音。 部分声音和功能需要 Sonlo Pro。 Sonlo Pro 提供按月或按年自动续订方案，也可以一次性购买终身访问。确认购买后，费用将从你的 Apple ID 账户扣除。除非在当前订阅周期结束前至少24小时取消，否则订阅将自动续订。你可以在 Apple ID 设置中管理或取消订阅。 隐私政策： https://sonlo.app/privacy 服务条款： https://sonlo.app/terms",
-    "summaryDescription": "睡眠、专注、放松。 Sonlo 收录了140多种高品质声音，帮助你营造适合睡眠、专注和放松的声音空间。 从白噪音、棕噪音和粉噪音，到雨声、海浪、河流、森林、篝火、风扇、城市环境音和动物声音，总有一种声音适合此刻的你。 自由创造你的声音空间 选择精心搭配的推荐混音，或者自由组合多种声音。每一种声音都可以单独调节音量：让雨声轻一点，让海浪近一点，再加入恰到好处的棕噪音，屏蔽周围干扰。 主要功能 140多种噪音、自然音、环境音、机械声和动物声音 为睡眠、专注和放松准备的推荐混音 自由组合并保存自己的混音 单独调节每一种声音的音量 统一控制整体音量 睡眠定时与结束渐弱 支持后台和锁屏播放 无需网络即可播放 无需注册账号 简洁、沉浸且没有干扰的界面 适合不同的时刻 无论是睡前放松、屏蔽环境噪音、工作学习、冥想片刻，还是想让自己暂时安静下来，都可以打开 Sonlo，找到适合当下的声音。 部分声音和功能需要 Sonlo Pro。 Sonlo Pro 提供按月或按年自动续订方案，也可以一次性购买终身访问。确认购买后，费用将从你的 Apple ID 账户扣除。除非在当前订阅周期结束前至少24小时取消，否则订阅将自动续订。你可以在 Apple ID 设置中管理或取消订阅。 隐私政策： https://sonlo.app/privacy 服务条款： https://sonlo.app/terms",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/b0/c0/dab0c0dd-9f79-ac55-b4c9-e9660d9429ca/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/b0/c0/dab0c0dd-9f79-ac55-b4c9-e9660d9429ca/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
-    "sellerName": "亚 蒋",
-    "artistName": "亚 蒋",
-    "screenshotUrls": [
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f9/4d/e6/f94de673-2df0-b6e5-d2c3-e14597e7229a/1.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/92/ef/8692ef38-7441-32c9-3fd4-8350d4aa88d4/2.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/72/48/26/7248269e-f64f-ddf6-c97b-0d86beea09cb/3.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b1/5a/91/b15a918d-4a10-9b42-f3fd-ec3df451dc6d/4.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6f/8a/01/6f8a0136-191f-87af-b61d-f8351d3267a8/5.png/320x480bb.jpg"
-    ],
-    "_externalSource": "OODATA",
-    "_externalSourceFirstSeen": 1790226029157
-  },
-  "6799012417": {
-    "name": "映记-记录好心情",
-    "trackName": "映记-记录好心情",
-    "maxPriceInfo": {
-      "price": 0,
-      "formattedPrice": "免费",
-      "升级高级会员": "¥4.80"
-    },
-    "minPriceInfo": {
-      "price": 0,
-      "formattedPrice": "免费",
-      "升级高级会员": "¥0.00"
-    },
-    "history": [
-      [
-        {
-          "timestamp": 1790883470239,
-          "price": 0,
-          "formattedPrice": "免费",
-          "inAppPurchases": {
-            "升级高级会员": "¥4.80"
-          }
-        }
-      ],
-      [
-        {
-          "timestamp": 1790812648261,
-          "price": 0,
-          "formattedPrice": "免费",
-          "inAppPurchases": {
-            "升级高级会员": "¥0.00"
-          }
-        },
-        {
-          "timestamp": 1790796523053,
-          "price": 0,
-          "formattedPrice": "Free",
-          "inAppPurchases": {
-            "升级高级会员": "¥0.00"
-          }
-        }
-      ],
-      [
-        {
-          "timestamp": 1790226029250,
-          "price": 0,
-          "formattedPrice": "免费",
-          "inAppPurchases": {
-            "升级高级会员": "¥0.00"
-          }
-        }
-      ]
-    ],
-    "trackViewUrl": "https://apps.apple.com/cn/app/%E6%98%A0%E8%AE%B0-%E8%AE%B0%E5%BD%95%E5%A5%BD%E5%BF%83%E6%83%85/id6799012417?uo=4",
-    "description": "映记帮你轻松捕捉生活中值得被记住的瞬间让每一天都留下痕迹 写得下说得出拍得住 支持手写日记语音速记对话记和拍一刻短视频多种记录方式想记的时候立刻能记下 AI帮你写得更好 接入智能润色轻中深三档可选还能自动起标题选标签和心情表情少打字也能写出完整一篇 照片与短视频日记 一篇可附多张照片也能拍一到五秒短视频把当下画面直接留进日记 心情标签与足迹 为每篇日记打上心情和标签记录地理位置在足迹地图里回看走过的路 虚拟小伙伴陪伴 六种人设可选一位或两位小伙伴会根据你的日记给出温暖回复让记录不只是独白 回顾与整理 月度大事记单日回顾贴纸墙帮你看见这段时间的高光时刻也能导出日记妥善保存 适合想坚持写日记却总觉得麻烦的人 也适合喜欢用照片视频和语音留住生活的人 打开映记从今天起让每一天都留下痕迹",
-    "fullDescription": "映记帮你轻松捕捉生活中值得被记住的瞬间让每一天都留下痕迹 写得下说得出拍得住 支持手写日记语音速记对话记和拍一刻短视频多种记录方式想记的时候立刻能记下 AI帮你写得更好 接入智能润色轻中深三档可选还能自动起标题选标签和心情表情少打字也能写出完整一篇 照片与短视频日记 一篇可附多张照片也能拍一到五秒短视频把当下画面直接留进日记 心情标签与足迹 为每篇日记打上心情和标签记录地理位置在足迹地图里回看走过的路 虚拟小伙伴陪伴 六种人设可选一位或两位小伙伴会根据你的日记给出温暖回复让记录不只是独白 回顾与整理 月度大事记单日回顾贴纸墙帮你看见这段时间的高光时刻也能导出日记妥善保存 适合想坚持写日记却总觉得麻烦的人 也适合喜欢用照片视频和语音留住生活的人 打开映记从今天起让每一天都留下痕迹",
-    "summaryDescription": "映记帮你轻松捕捉生活中值得被记住的瞬间让每一天都留下痕迹 写得下说得出拍得住 支持手写日记语音速记对话记和拍一刻短视频多种记录方式想记的时候立刻能记下 AI帮你写得更好 接入智能润色轻中深三档可选还能自动起标题选标签和心情表情少打字也能写出完整一篇 照片与短视频日记 一篇可附多张照片也能拍一到五秒短视频把当下画面直接留进日记 心情标签与足迹 为每篇日记打上心情和标签记录地理位置在足迹地图里回看走过的路 虚拟小伙伴陪伴 六种人设可选一位或两位小伙伴会根据你的日记给出温暖回复让记录不只是独白 回顾与整理 月度大事记单日回顾贴纸墙帮你看见这段时间的高光时刻也能导出日记妥善保存 适合想坚持写日记却总觉得麻烦的人 也适合喜欢用照片视频和语音留住生活的人 打开映记从今天起让每一天都留下痕迹",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/c3/86/5cc38668-6320-65d0-894b-ede00230b19e/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/c3/86/5cc38668-6320-65d0-894b-ede00230b19e/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg",
-    "sellerName": "友健 高",
-    "artistName": "友健 高",
-    "screenshotUrls": [
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/d2/51/c0d251b1-cfb2-8a53-8ce1-6951f4e7ab70/_U6620_U8bb0_01_screen-1.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1a/69/d7/1a69d791-a2a5-ec52-63db-de34f05f92ee/_U6620_U8bb0_03_screen-3.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dc/ad/72/dcad7208-97b1-ce26-e89d-8a970ea55412/_U6620_U8bb0_02_screen-2.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/32/06/1d/32061d28-a5c5-d1cb-fa62-5497406de0a9/_U6620_U8bb0_04_screen-4.png/320x480bb.jpg"
-    ],
-    "_externalSource": "OODATA",
-    "_externalSourceFirstSeen": 1790226029157
   }
 }

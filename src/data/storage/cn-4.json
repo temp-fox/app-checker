@@ -1,4 +1,310 @@
 {
+  "6760776478": {
+    "name": "CW Runner QT",
+    "trackName": "CW Runner QT",
+    "maxPriceInfo": {
+      "price": 6,
+      "formattedPrice": "¥6.00"
+    },
+    "minPriceInfo": {
+      "price": 6,
+      "formattedPrice": "¥6.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1774708266714,
+          "price": 6,
+          "formattedPrice": "¥6.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ],
+    "trackViewUrl": "https://apps.apple.com/cn/app/cw-runner-qt/id6760776478?uo=4",
+    "description": "为真实 CW 竞赛场景打造的摩尔斯电码抄收与操作训练应用。 CW Runner QT 是一款面向业余无线电操作员的 CW 竞赛训练应用。通过贴近实际竞赛操作流程的训练方式，帮助用户提升呼号抄收、交换信息处理、竞赛流水号抄收、应答速度、操作节奏与整体准确度，并逐步提高在复杂接收条件下的实际操作能力。 应用提供 Pile-Up、Single Calls、WPX 与 HST 四种训练模式，并结合来自真实 CW 竞赛日志的呼号数据、可调节的电台参数、信号传播与干扰效果、竞赛流水号变化、训练记录及统计功能，构建完整、系统的 CW 竞赛训练环境。 【功能特点】 ● 多种 CW 竞赛训练模式 Pile-Up：训练多个电台同时呼叫时的呼号识别、抄收、应答与连续通联能力。 Single Calls：采用单个电台依次呼叫的方式进行训练，适合强化呼号抄收、交换信息处理以及稳定的竞赛操作节奏。 WPX：在专用 WPX 竞赛训练环境中，按照相应的操作规则与计分方式进行训练。 HST：用于强化高速电报条件下的 CW 抄收与应答能力。 ● 8,000+ 来自真实竞赛日志的呼号 内置超过 8,000 个来自真实 CW 竞赛日志的业余无线电呼号，用于呼号抄收及竞赛操作训练。基于实际竞赛日志构建的呼号数据，可提供更加丰富的前缀、后缀及呼号组合，使训练内容更接近实际 CW 竞赛中可能遇到的呼号环境。 ● 十二种界面语言 支持英语、简体中文、繁体中文、日语、德语、法语、意大利语、西班牙语、韩语、俄语、泰语和葡萄牙语，共十二种界面语言。 所选语言将应用于操作界面、辅助说明、训练记录、排行榜、系统状态及相关提示信息。本地化过程中尽可能按照各语言的业余无线电与 CW 操作习惯处理专业术语，以确保技术含义准确、清晰。 ● 辅助说明模式 提供可开启或关闭的辅助说明系统，可对训练模式、电台设置、操作控制、信号效果、报文功能及相关按键行为提供对应解释，帮助用户准确理解各项功能。 ● Auto CQ 自动呼叫 支持自动发送 CQ，并可调整自动呼叫间隔，用于模拟竞赛中主叫台持续呼叫并等待其他电台应答的操作过程，帮助训练稳定的 CQ 节奏与连续通联能力。 ● 自定义 CW 与接收参数 支持调整 CW 速度、音调、接收带宽、RIT、QSK、台站活动度及其他受支持参数，可根据训练目标和接收条件进行配置。 ● 信号与干扰效果 支持 QRN、QRM、QSB、Flutter 与 LIDS 等效果，用于模拟不同传播条件与接收环境，训练在噪声、干扰、信号衰落及不稳定信号条件下继续准确抄收与完成通联的能力。 ● Nr Chaos Nr Chaos 可用于 Pile-Up 与 Single Calls 模式。启用后，对方电台发送的竞赛流水号将更加难以预测。除常见的三位流水号外，还可能偶尔出现两位或四位流水号，从而减少固定格式带来的预判，提高数字与竞赛流水号抄收训练的难度和变化性。 ● 最低来台速度 在 Pile-Up 与 Single Calls 模式中，新生成的来台速度会在可调节的最低速度与 CW 速度之间随机生成。两者设置为相同数值时，来台将以固定速度生成；已经在场的来台不会因调整设置而突然变速。WPX 与 HST 的来台速度规则保持不变。iPad 仅在详细设置页面显示此选项，主页不显示，也不会影响主页布局。 ● 竞赛报文与操作控制 应用提供常用竞赛交换信息的专用操作按键，并支持通过 iPad 外接键盘控制相应功能，使训练过程更接近使用实体键盘进行竞赛操作的方式。 ● QSO 记录与复盘 可记录已完成的 QSO，并查看训练历史、抄收结果、错误情况与准确度，帮助发现需要进一步加强的内容。 ● 统计数据与 QSO Rate 可查看累计统计、个人最佳成绩及 QSO Rate 图表，用于评估通联效率、连续操作稳定性及训练过程中的节奏变化。 ● iCloud 云端同步 受支持的训练记录与相关数据可通过 iCloud 在使用同一 Apple 账户的受支持设备之间同步。 ● 排行榜、Game Center 与成就系统 符合相应条件的成绩可显示在应用内排行榜中；受支持的成绩可与 Game Center 同步。成就系统可记录持续训练过程中达成的阶段性成果。 【为什么选择 CW Runner QT】 CW Runner QT 不只是用于练习单个摩尔斯电码字符的基础工具，而是一款围绕实际 CW 竞赛操作流程设计的训练应用。 实际 CW 竞赛需要同时处理呼号、交换信息、竞赛流水号、信号干扰、操作节奏及连续 QSO 等多项任务。CW Runner QT 将这些要素整合到不同训练模式中，使用户能够在更接近实际竞赛操作逻辑的环境下进行有针对性的系统训练。 无论是准备首次参加 CW 竞赛，还是希望进一步提高现有竞赛操作水平，CW Runner QT 都可作为长期、系统的 CW 竞赛训练工具。 【开源许可】 本应用包含基于 Mozilla Public License 2.0（MPL-2.0）发布的部分代码。 本应用所使用的 MPL 授权相关文件源代码可在以下地址获取： https://github.com/WGGao/CWRunner-MPL",
+    "fullDescription": "为真实 CW 竞赛场景打造的摩尔斯电码抄收与操作训练应用。 CW Runner QT 是一款面向业余无线电操作员的 CW 竞赛训练应用。通过贴近实际竞赛操作流程的训练方式，帮助用户提升呼号抄收、交换信息处理、竞赛流水号抄收、应答速度、操作节奏与整体准确度，并逐步提高在复杂接收条件下的实际操作能力。 应用提供 Pile-Up、Single Calls、WPX 与 HST 四种训练模式，并结合来自真实 CW 竞赛日志的呼号数据、可调节的电台参数、信号传播与干扰效果、竞赛流水号变化、训练记录及统计功能，构建完整、系统的 CW 竞赛训练环境。 【功能特点】 ● 多种 CW 竞赛训练模式 Pile-Up：训练多个电台同时呼叫时的呼号识别、抄收、应答与连续通联能力。 Single Calls：采用单个电台依次呼叫的方式进行训练，适合强化呼号抄收、交换信息处理以及稳定的竞赛操作节奏。 WPX：在专用 WPX 竞赛训练环境中，按照相应的操作规则与计分方式进行训练。 HST：用于强化高速电报条件下的 CW 抄收与应答能力。 ● 8,000+ 来自真实竞赛日志的呼号 内置超过 8,000 个来自真实 CW 竞赛日志的业余无线电呼号，用于呼号抄收及竞赛操作训练。基于实际竞赛日志构建的呼号数据，可提供更加丰富的前缀、后缀及呼号组合，使训练内容更接近实际 CW 竞赛中可能遇到的呼号环境。 ● 十二种界面语言 支持英语、简体中文、繁体中文、日语、德语、法语、意大利语、西班牙语、韩语、俄语、泰语和葡萄牙语，共十二种界面语言。 所选语言将应用于操作界面、辅助说明、训练记录、排行榜、系统状态及相关提示信息。本地化过程中尽可能按照各语言的业余无线电与 CW 操作习惯处理专业术语，以确保技术含义准确、清晰。 ● 辅助说明模式 提供可开启或关闭的辅助说明系统，可对训练模式、电台设置、操作控制、信号效果、报文功能及相关按键行为提供对应解释，帮助用户准确理解各项功能。 ● Auto CQ 自动呼叫 支持自动发送 CQ，并可调整自动呼叫间隔，用于模拟竞赛中主叫台持续呼叫并等待其他电台应答的操作过程，帮助训练稳定的 CQ 节奏与连续通联能力。 ● 自定义 CW 与接收参数 支持调整 CW 速度、音调、接收带宽、RIT、QSK、台站活动度及其他受支持参数，可根据训练目标和接收条件进行配置。 ● 信号与干扰效果 支持 QRN、QRM、QSB、Flutter 与 LIDS 等效果，用于模拟不同传播条件与接收环境，训练在噪声、干扰、信号衰落及不稳定信号条件下继续准确抄收与完成通联的能力。 ● Nr Chaos Nr Chaos 可用于 Pile-Up 与 Single Calls 模式。启用后，对方电台发送的竞赛流水号将更加难以预测。除常见的三位流水号外，还可能偶尔出现两位或四位流水号，从而减少固定格式带来的预判，提高数字与竞赛流水号抄收训练的难度和变化性。 ● 最低来台速度 在 Pile-Up 与 Single Calls 模式中，新生成的来台速度会在可调节的最低速度与 CW 速度之间随机生成。两者设置为相同数值时，来台将以固定速度生成；已经在场的来台不会因调整设置而突然变速。WPX 与 HST 的来台速度规则保持不变。iPad 仅在详细设置页面显示此选项，主页不显示，也不会影响主页布局。 ● 竞赛报文与操作控制 应用提供常用竞赛交换信息的专用操作按键，并支持通过 iPad 外接键盘控制相应功能，使训练过程更接近使用实体键盘进行竞赛操作的方式。 ● QSO 记录与复盘 可记录已完成的 QSO，并查看训练历史、抄收结果、错误情况与准确度，帮助发现需要进一步加强的内容。 ● 统计数据与 QSO Rate 可查看累计统计、个人最佳成绩及 QSO Rate 图表，用于评估通联效率、连续操作稳定性及训练过程中的节奏变化。 ● iCloud 云端同步 受支持的训练记录与相关数据可通过 iCloud 在使用同一 Apple 账户的受支持设备之间同步。 ● 排行榜、Game Center 与成就系统 符合相应条件的成绩可显示在应用内排行榜中；受支持的成绩可与 Game Center 同步。成就系统可记录持续训练过程中达成的阶段性成果。 【为什么选择 CW Runner QT】 CW Runner QT 不只是用于练习单个摩尔斯电码字符的基础工具，而是一款围绕实际 CW 竞赛操作流程设计的训练应用。 实际 CW 竞赛需要同时处理呼号、交换信息、竞赛流水号、信号干扰、操作节奏及连续 QSO 等多项任务。CW Runner QT 将这些要素整合到不同训练模式中，使用户能够在更接近实际竞赛操作逻辑的环境下进行有针对性的系统训练。 无论是准备首次参加 CW 竞赛，还是希望进一步提高现有竞赛操作水平，CW Runner QT 都可作为长期、系统的 CW 竞赛训练工具。 【开源许可】 本应用包含基于 Mozilla Public License 2.0（MPL-2.0）发布的部分代码。 本应用所使用的 MPL 授权相关文件源代码可在以下地址获取： https://github.com/WGGao/CWRunner-MPL",
+    "summaryDescription": "为真实 CW 竞赛场景打造的摩尔斯电码抄收与操作训练应用。 CW Runner QT 是一款面向业余无线电操作员的 CW 竞赛训练应用。通过贴近实际竞赛操作流程的训练方式，帮助用户提升呼号抄收、交换信息处理、竞赛流水号抄收、应答速度、操作节奏与整体准确度，并逐步提高在复杂接收条件下的实际操作能力。 应用提供 Pile-Up、Single Calls、WPX 与 HST 四种训练模式，并结合来自真实 CW 竞赛日志的呼号数据、可调节的电台参数、信号传播与干扰效果、竞赛流水号变化、训练记录及统计功能，构建完整、系统的 CW 竞赛训练环境。 【功能特点】 ● 多种 CW 竞赛训练模式 Pile-Up：训练多个电台同时呼叫时的呼号识别、抄收、应答与连续通联能力。 Single Calls：采用单个电台依次呼叫的方式进行训练，适合强化呼号抄收、交换信息处理以及稳定的竞赛操作节奏。 WPX：在专用 WPX 竞赛训练环境中，按照相应的操作规则与计分方式进行训练。 HST：用于强化高速电报条件下的 CW 抄收与应答能力。 ● 8,000+ 来自真实竞赛日志的呼号 内置超过 8,000 个来自真实 CW 竞赛日志的业余无线电呼号，用于呼号抄收及竞赛操作训练。基于实际竞赛日志构建的呼号数据，可提供更加丰富的前缀、后缀及呼号组合，使训练内容更接近实际 CW 竞赛中可能遇到的呼号环境。 ● 十二种界面语言 支持英语、简体中文、繁体中文、日语、德语、法语、意大利语、西班牙语、韩语、俄语、泰语和葡萄牙语，共十二种界面语言。 所选语言将应用于操作界面、辅助说明、训练记录、排行榜、系统状态及相关提示信息。本地化过程中尽可能按照各语言的业余无线电与 CW 操作习惯处理专业术语，以确保技术含义准确、清晰。 ● 辅助说明模式 提供可开启或关闭的辅助说明系统，可对训练模式、电台设置、操作控制、信号效果、报文功能及相关按键行为提供对应解释，帮助用户准确理解各项功能。 ● Auto CQ 自动呼叫 支持自动发送 CQ，并可调整自动呼叫间隔，用于模拟竞赛中主叫台持续呼叫并等待其他电台应答的操作过程，帮助训练稳定的 CQ 节奏与连续通联能力。 ● 自定义 CW 与接收参数 支持调整 CW 速度、音调、接收带宽、RIT、QSK、台站活动度及其他受支持参数，可根据训练目标和接收条件进行配置。 ● 信号与干扰效果 支持 QRN、QRM、QSB、Flutter 与 LIDS 等效果，用于模拟不同传播条件与接收环境，训练在噪声、干扰、信号衰落及不稳定信号条件下继续准确抄收与完成通联的能力。 ● Nr Chaos Nr Chaos 可用于 Pile-Up 与 Single Calls 模式。启用后，对方电台发送的竞赛流水号将更加难以预测。除常见的三位流水号外，还可能偶尔出现两位或四位流水号，从而减少固定格式带来的预判，提高数字与竞赛流水号抄收训练的难度和变化性。 ● 最低来台速度 在 Pile-Up 与 Single Calls 模式中，新生成的来台速度会在可调节的最低速度与 CW 速度之间随机生成。两者设置为相同数值时，来台将以固定速度生成；已经在场的来台不会因调整设置而突然变速。WPX 与 HST 的来台速度规则保持不变。iPad 仅在详细设置页面显示此选项，主页不显示，也不会影响主页布局。 ● 竞赛报文与操作控制 应用提供常用竞赛交换信息的专用操作按键，并支持通过 iPad 外接键盘控制相应功能，使训练过程更接近使用实体键盘进行竞赛操作的方式。 ● QSO 记录与复盘 可记录已完成的 QSO，并查看训练历史、抄收结果、错误情况与准确度，帮助发现需要进一步加强的内容。 ● 统计数据与 QSO Rate 可查看累计统计、个人最佳成绩及 QSO Rate 图表，用于评估通联效率、连续操作稳定性及训练过程中的节奏变化。 ● iCloud 云端同步 受支持的训练记录与相关数据可通过 iCloud 在使用同一 Apple 账户的受支持设备之间同步。 ● 排行榜、Game Center 与成就系统 符合相应条件的成绩可显示在应用内排行榜中；受支持的成绩可与 Game Center 同步。成就系统可记录持续训练过程中达成的阶段性成果。 【为什么选择 CW Runner QT】 CW Runner QT 不只是用于练习单个摩尔斯电码字符的基础工具，而是一款围绕实际 CW 竞赛操作流程设计的训练应用。 实际 CW 竞赛需要同时处理呼号、交换信息、竞赛流水号、信号干扰、操作节奏及连续 QSO 等多项任务。CW Runner QT 将这些要素整合到不同训练模式中，使用户能够在更接近实际竞赛操作逻辑的环境下进行有针对性的系统训练。 无论是准备首次参加 CW 竞赛，还是希望进一步提高现有竞赛操作水平，CW Runner QT 都可作为长期、系统的 CW 竞赛训练工具。 【开源许可】 本应用包含基于 Mozilla Public License 2.0（MPL-2.0）发布的部分代码。 本应用所使用的 MPL 授权相关文件源代码可在以下地址获取： https://github.com/WGGao/CWRunner-MPL",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/f9/25/c7f92504-7b3a-1cc1-58f2-b5c8a3394bf0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.jpeg/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/f9/25/c7f92504-7b3a-1cc1-58f2-b5c8a3394bf0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.jpeg/100x100bb.jpg",
+    "sellerName": "伟光 高",
+    "artistName": "伟光 高",
+    "screenshotUrls": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f5/c2/a2/f5c2a2bf-f88f-ed8b-4478-6f0c02363006/_U7b80_U4e2d.001.jpeg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dd/da/69/ddda69b9-0c06-a351-519c-57700c9c3691/_U7b80_U4e2d.002.jpeg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/c1/52/5ac15215-5d48-a212-5298-bd3ef9108b4f/_U7b80_U4e2d.003.jpeg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/04/4a/85/044a8595-d403-157b-3632-cf2e14da1d99/_U7b80_U4e2d.004.jpeg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/67/3d/b4/673db40d-6200-c4ab-baee-82196be13379/_U7b80_U4e2d.005.jpeg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/02/3f/c8/023fc84c-c074-0ee5-14db-8e1e6918414b/_U7b80_U4e2d.006.jpeg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/51/e7/c151e745-a5ff-ddf7-2dea-65458e684d9d/_U7b80_U4e2d.007.jpeg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/ee/84/6cee848d-e5fc-9d0b-5322-ce90a8fb1532/_U7b80_U4e2d.008.jpeg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/00/3f/96/003f9692-d548-4002-3844-db2f6db4fb82/_U7b80_U4e2d.009.jpeg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/95/99/f5959906-6af1-427e-17ac-d73972b23631/_U7b80_U4e2d.010.jpeg/320x480bb.jpg"
+    ],
+    "ipadScreenshotUrls": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/21/6d/bc/216dbcb9-e306-8fdb-29e5-ed2744cbcb2d/Simulator_Screenshot_-_iPad_Air_13-inch__U0028M3_U0029_-_2026-09-17_at_06.10.54.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/87/6e/4d876e87-0b18-7b70-7d83-43db87ccd6a9/1.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/22/a0/d0/22a0d006-35a0-fc4c-ede2-0dfc08b0d555/2.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/60/7c/b1/607cb1bf-bbae-2206-3f27-761c818e280f/3.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ef/7d/13/ef7d1336-c188-283e-58e3-3dea3984ad62/4.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0f/94/76/0f9476fb-7eef-eb98-2dc1-cfb2c88be3c9/5.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/f0/4b/74f04b57-78c4-17b7-6b14-1d546a24f915/6.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a9/c8/c1/a9c8c169-61a5-9597-bebb-c5d4e1c34e6e/7.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a4/01/0c/a4010c5f-8057-ee2c-a346-780f48bc051b/8.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/eb/50/7d/eb507d8f-f6e9-5423-76d7-0b8f427583be/9.png/360x480bb.jpg"
+    ],
+    "_externalSourceFirstSeen": 1774708245742
+  },
+  "6758548229": {
+    "name": "深色模式 | 网页",
+    "trackName": "深色模式 | 网页",
+    "maxPriceInfo": {
+      "price": 8,
+      "formattedPrice": "¥8.00",
+      "DarkMode Pro": "¥38.00",
+      "Dark Mode Pro · 终身版": "¥38.00",
+      "Dark Mode Pro · 年付": "¥15.00"
+    },
+    "minPriceInfo": {
+      "price": 8,
+      "formattedPrice": "¥8.00",
+      "DarkMode Pro": "¥8.00",
+      "Dark Mode Pro · 终身版": "¥38.00",
+      "Dark Mode Pro · 年付": "¥15.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1790969096798,
+          "price": 8,
+          "formattedPrice": "¥8.00",
+          "inAppPurchases": {
+            "Dark Mode Pro · 终身版": "¥38.00",
+            "Dark Mode Pro · 年付": "¥15.00",
+            "DarkMode Pro": "¥8.00"
+          }
+        }
+      ],
+      [
+        {
+          "timestamp": 1787632612729,
+          "price": 8,
+          "formattedPrice": "¥8.00",
+          "inAppPurchases": {
+            "DarkMode Pro": "¥8.00"
+          }
+        }
+      ],
+      [
+        {
+          "timestamp": 1782483581379,
+          "price": 8,
+          "formattedPrice": "¥8.00",
+          "inAppPurchases": {
+            "DarkMode Pro": "¥22.00"
+          }
+        }
+      ],
+      [
+        {
+          "timestamp": 1777135157714,
+          "price": 8,
+          "formattedPrice": "¥8.00",
+          "inAppPurchases": {
+            "DarkMode Pro": "¥38.00"
+          }
+        }
+      ],
+      [
+        {
+          "timestamp": 1775946605967,
+          "price": 8,
+          "formattedPrice": "¥8.00",
+          "inAppPurchases": {
+            "DarkMode Pro": "¥22.00"
+          }
+        }
+      ],
+      [
+        {
+          "timestamp": 1774708266714,
+          "price": 8,
+          "formattedPrice": "¥8.00",
+          "inAppPurchases": {
+            "DarkMode Pro": "¥38.00"
+          }
+        }
+      ]
+    ],
+    "trackViewUrl": "https://apps.apple.com/cn/app/%E6%B7%B1%E8%89%B2%E6%A8%A1%E5%BC%8F-%E7%BD%91%E9%A1%B5/id6758548229?uo=4",
+    "description": "Safari 深色模式 阅读更舒适。 标准 启用深色模式 强度 暖色程度 排除的网站 Pro 主题 纯黑 (OLED) 保留图片和视频原色 调暗图片 跳过深色网站 跟随系统 定时 为每个网站定制外观 自定义颜色与对比度 通过 iCloud 同步 通过快捷指令自动化 在 Safari 扩展中轻点一下，即可开启或关闭当前网站的深色模式。Pro 会记住每个网站的外观设置。 年付与终身方案 年付 — 按年收费。除非在续订前至少 24 小时在 App Store 设置中取消，否则将自动续订。 终身版 — 一次付款，无需续费。 可在 iPhone、iPad 和 Mac 上通过同一 Apple ID 使用。 隐私政策 开启同步后更改的设置会同步到其他设备。浏览记录不会共享。 启用深色模式 iPhone / iPad (iOS 18+): 设置 → App → Safari → 扩展 → DarkMode iPhone / iPad (iOS 16–17): 设置 → Safari → 扩展 → DarkMode Mac: Safari → 设置 → 扩展 → DarkMode 邮件支持: help@paran.app 服务条款: https://paran.app/dark-mode/terms/ 隐私政策: https://paran.app/privacy-policy/",
+    "fullDescription": "Safari 深色模式 阅读更舒适。 标准 启用深色模式 强度 暖色程度 排除的网站 Pro 主题 纯黑 (OLED) 保留图片和视频原色 调暗图片 跳过深色网站 跟随系统 定时 为每个网站定制外观 自定义颜色与对比度 通过 iCloud 同步 通过快捷指令自动化 在 Safari 扩展中轻点一下，即可开启或关闭当前网站的深色模式。Pro 会记住每个网站的外观设置。 年付与终身方案 年付 — 按年收费。除非在续订前至少 24 小时在 App Store 设置中取消，否则将自动续订。 终身版 — 一次付款，无需续费。 可在 iPhone、iPad 和 Mac 上通过同一 Apple ID 使用。 隐私政策 开启同步后更改的设置会同步到其他设备。浏览记录不会共享。 启用深色模式 iPhone / iPad (iOS 18+): 设置 → App → Safari → 扩展 → DarkMode iPhone / iPad (iOS 16–17): 设置 → Safari → 扩展 → DarkMode Mac: Safari → 设置 → 扩展 → DarkMode 邮件支持: help@paran.app 服务条款: https://paran.app/dark-mode/terms/ 隐私政策: https://paran.app/privacy-policy/",
+    "summaryDescription": "Safari 深色模式 阅读更舒适。 标准 启用深色模式 强度 暖色程度 排除的网站 Pro 主题 纯黑 (OLED) 保留图片和视频原色 调暗图片 跳过深色网站 跟随系统 定时 为每个网站定制外观 自定义颜色与对比度 通过 iCloud 同步 通过快捷指令自动化 在 Safari 扩展中轻点一下，即可开启或关闭当前网站的深色模式。Pro 会记住每个网站的外观设置。 年付与终身方案 年付 — 按年收费。除非在续订前至少 24 小时在 App Store 设置中取消，否则将自动续订。 终身版 — 一次付款，无需续费。 可在 iPhone、iPad 和 Mac 上通过同一 Apple ID 使用。 隐私政策 开启同步后更改的设置会同步到其他设备。浏览记录不会共享。 启用深色模式 iPhone / iPad (iOS 18+): 设置 → App → Safari → 扩展 → DarkMode iPhone / iPad (iOS 16–17): 设置 → Safari → 扩展 → DarkMode Mac: Safari → 设置 → 扩展 → DarkMode 邮件支持: help@paran.app 服务条款: https://paran.app/dark-mode/terms/ 隐私政策: https://paran.app/privacy-policy/",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/41/57/c24157de-0d2a-6e38-e4b2-fa648ca38548/DarkMode-0-0-1x_U007epad-0-1-sRGB-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/41/57/c24157de-0d2a-6e38-e4b2-fa648ca38548/DarkMode-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.jpg",
+    "sellerName": "Paran",
+    "artistName": "Paran",
+    "screenshotUrls": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dc/b4/de/dcb4dea8-21b0-183b-b57a-d6cf08cc7990/01-safari.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a3/82/eb/a382ebfa-6c27-7871-b63e-25d216f8169f/02-media.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/83/20/d9/8320d90b-9915-d551-6844-746bc002a16b/03-site.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/61/2d/e4/612de4f3-ea12-6891-0dad-e6cfcc8c6041/04-sites.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/4c/b0/894cb0c9-143d-dea8-b1b3-4a75c3c1ed5b/05-theme.png/320x480bb.jpg"
+    ],
+    "ipadScreenshotUrls": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/1f/ac/cd1face7-8831-204c-970d-20783b94abd2/01-safari.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/8f/f2/6a8ff20e-8e34-0d1a-6b12-d1d7d3ae0ede/02-media.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/eb/86/c0eb8643-bf74-77b7-301e-7518e17e0816/03-site.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/24/c4/1e24c4e9-2bde-7295-0c19-83dccad78c05/04-sites.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/bf/8e/9fbf8efe-be23-9d0e-3ce4-b2fb536cb6bc/05-theme.png/360x480bb.jpg"
+    ],
+    "_externalSourceFirstSeen": 1774708250650
+  },
+  "6761248593": {
+    "name": "穿越发令",
+    "trackName": "穿越发令",
+    "maxPriceInfo": {
+      "price": 6,
+      "formattedPrice": "¥6.00",
+      "RaceStarter Pro 永久版": "¥38.00"
+    },
+    "minPriceInfo": {
+      "price": 6,
+      "formattedPrice": "¥6.00",
+      "RaceStarter Pro 永久版": "¥38.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1796341922662,
+          "price": 6,
+          "formattedPrice": "¥6.00",
+          "inAppPurchases": {
+            "RaceStarter Pro 永久版": "¥38.00"
+          }
+        }
+      ],
+      [
+        {
+          "timestamp": 1774715580027,
+          "price": 6,
+          "formattedPrice": "¥6.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ],
+    "trackViewUrl": "https://apps.apple.com/cn/app/%E7%A9%BF%E8%B6%8A%E5%8F%91%E4%BB%A4/id6761248593?uo=4",
+    "description": "RaceStarter 是专为 FPV 穿越机竞速飞手打造的赛场起跑发令工具。 无论是在起飞台前独自日常训练，还是在赛场上与飞友并排同跑，它都能为你提供多种发令规程、发令员口令与随机响笛体验。 纯粹无广告、无需注册账号，专注飞手的每一次推杆起飞。 【单人训练：倒计时与随机发令】 倒计时发令：提供 3 秒、5 秒或 1–30 秒自定义倒计时，节奏清晰明确。 随机发令：播放所选规程的口令，经过随机等待后发出起跑信号；Standard、MultiGP 和 DRA 另有准备提示音。 倒计时与随机等待期间可随时取消本轮发令。 连续多轮（免费）：支持设置 2–20 轮自动循环发令与 10–120 秒轮间休息，随时可停止循环。 比赛计时（免费）：可选 1–5 分钟；超过 1 分钟的比赛会在剩余 1 分钟时播报，各档均有剩余 30 秒、10 秒及到点响笛完赛提示。 【六种发令规程】 内置 Standard、MultiGP、DRA 以及 FAI 四种发令规程，提供不同的解锁（ARM）准备时长与发令衔接节奏。 单人发令另内置「田径短跑」（配发令枪音效）与「BMX 起跑门」（0.1–2.7 秒固定随机窗口与四声闸门音）两种其他运动规程。 可在设置、倒计时、随机发令页自由切换规程（同步发令房间支持上述四种无人机规程），贴合日常训练需求。 【赛场发令员语音与口令轮换】 收录 10 种语言的预录发令员语音，涵盖男声播报员、女声播报员、指挥官与教练等多款沉浸式音色风格。 中英文解锁口令支持赛场风格多句随机轮换，每次起跑自然多变。 口令语言可独立于 App 界面语言自由设置，轻松适应多语种口令环境。 内置 6 种标准发令音效，同时支持从「文件」导入飞手自定义音效。 【Synced Start：多人局域网同步发令】 多台手机在同一本地网络（或点对点 Wi-Fi）下同步起跑，告别人工口头喊数。 免费双机建房与入房：同版本手机可免费加入房间，免费房主支持 2 台（1+1），升级 RaceStarter Pro 支持 3–8 台。同步发令需所有参赛手机更新到 2.0.2 或更新版本，2.0.2 与旧版不能同房。 房主控制台集中管理发令、口令与比赛计时设置，支持飞手自动就绪、单台排除、飞手名单分组及房间轮次历史；升级 RaceStarter Pro 另可解锁房间自动连发、房主房间语音启动与教练仅控场静音模式。 可查看本机与房间就绪状态并请求取消，临近 GO 时部分手机可能仍会发令；红旗按钮可用时，房主可免费向支持该功能的已连接手机发送停飞警报，并将本轮标记为重跑。 【Apple Watch 随身协同与远程发令】 免费状态镜像与控制：手表可免费查看发令状态、接收 GO 触感并刷新连接；连接有效时，可请求取消本机可取消的个人轮次或房主轮次。 手腕远程发令（Pro 权益）：将手机留在起飞点或连接外放音箱，在手腕上轻点 START 即可远程触发手机上的个人发令或房主同步发令。 【单次语音启动与系统集成】 支持单次（一次性）语音启动：开启后，每轮先在发令页点击准备进入监听，再说出设定的关键词即可触发当轮个人发令流程。 支持通过 Siri、快捷指令（Shortcuts）及通过快捷指令配置的操作按钮（Action Button），请求发起或取消个人倒计时或随机发令。 【本地发令历史与导出】 开启历史记录后，本机自动保存每轮发令的时间、模式与详细配置，可随时查看、单条删除或一键清空。 支持将历史记录导出为通用 JSON 与 CSV 格式文件，便于飞手本地归档。 【隐私优先与纯净设计】 绝无广告、无第三方统计或追踪 SDK、无需注册账号。 语音启动与麦克风测试仅在设备端实时处理音频，绝不保存任何录音，音频绝不离开手机。 同步发令仅在明确创建或加入的本地房间内同步昵称与状态，不经过互联网服务器，不向开发者发送任何数据。 【RaceStarter Pro（一次购买、非订阅）】 手机上的个人训练功能（单人倒计时与随机发令、连续多轮、比赛计时、六种发令规程、10 语言预录口令、内置与自定义音效、历史记录导出、单次语音启动）、手表状态镜像与取消、创建 2 台设备（1+1）同步发令房间、加入同版本同步发令房间，以及红旗与取消功能，均完全免费开放。 RaceStarter Pro 为可选内购项目（一次购买、非订阅），解锁以下三项进阶能力： 1. 3–8 人大群同步发令：作为房主同步 3–8 台设备（2 台建房与同版本加入保持免费）； 2. 房间免手连飞套装：解锁房间连续多轮自动连发、房主房间语音启动与教练仅控场静音模式； 3. Apple Watch 远程发令：在手表上轻点 START，远程触发手机上的个人发令或房主同步发令。 感谢支持独立飞手开发者持续维护纯粹、干净的穿越机竞速工具！",
+    "fullDescription": "RaceStarter 是专为 FPV 穿越机竞速飞手打造的赛场起跑发令工具。 无论是在起飞台前独自日常训练，还是在赛场上与飞友并排同跑，它都能为你提供多种发令规程、发令员口令与随机响笛体验。 纯粹无广告、无需注册账号，专注飞手的每一次推杆起飞。 【单人训练：倒计时与随机发令】 倒计时发令：提供 3 秒、5 秒或 1–30 秒自定义倒计时，节奏清晰明确。 随机发令：播放所选规程的口令，经过随机等待后发出起跑信号；Standard、MultiGP 和 DRA 另有准备提示音。 倒计时与随机等待期间可随时取消本轮发令。 连续多轮（免费）：支持设置 2–20 轮自动循环发令与 10–120 秒轮间休息，随时可停止循环。 比赛计时（免费）：可选 1–5 分钟；超过 1 分钟的比赛会在剩余 1 分钟时播报，各档均有剩余 30 秒、10 秒及到点响笛完赛提示。 【六种发令规程】 内置 Standard、MultiGP、DRA 以及 FAI 四种发令规程，提供不同的解锁（ARM）准备时长与发令衔接节奏。 单人发令另内置「田径短跑」（配发令枪音效）与「BMX 起跑门」（0.1–2.7 秒固定随机窗口与四声闸门音）两种其他运动规程。 可在设置、倒计时、随机发令页自由切换规程（同步发令房间支持上述四种无人机规程），贴合日常训练需求。 【赛场发令员语音与口令轮换】 收录 10 种语言的预录发令员语音，涵盖男声播报员、女声播报员、指挥官与教练等多款沉浸式音色风格。 中英文解锁口令支持赛场风格多句随机轮换，每次起跑自然多变。 口令语言可独立于 App 界面语言自由设置，轻松适应多语种口令环境。 内置 6 种标准发令音效，同时支持从「文件」导入飞手自定义音效。 【Synced Start：多人局域网同步发令】 多台手机在同一本地网络（或点对点 Wi-Fi）下同步起跑，告别人工口头喊数。 免费双机建房与入房：同版本手机可免费加入房间，免费房主支持 2 台（1+1），升级 RaceStarter Pro 支持 3–8 台。同步发令需所有参赛手机更新到 2.0.2 或更新版本，2.0.2 与旧版不能同房。 房主控制台集中管理发令、口令与比赛计时设置，支持飞手自动就绪、单台排除、飞手名单分组及房间轮次历史；升级 RaceStarter Pro 另可解锁房间自动连发、房主房间语音启动与教练仅控场静音模式。 可查看本机与房间就绪状态并请求取消，临近 GO 时部分手机可能仍会发令；红旗按钮可用时，房主可免费向支持该功能的已连接手机发送停飞警报，并将本轮标记为重跑。 【Apple Watch 随身协同与远程发令】 免费状态镜像与控制：手表可免费查看发令状态、接收 GO 触感并刷新连接；连接有效时，可请求取消本机可取消的个人轮次或房主轮次。 手腕远程发令（Pro 权益）：将手机留在起飞点或连接外放音箱，在手腕上轻点 START 即可远程触发手机上的个人发令或房主同步发令。 【单次语音启动与系统集成】 支持单次（一次性）语音启动：开启后，每轮先在发令页点击准备进入监听，再说出设定的关键词即可触发当轮个人发令流程。 支持通过 Siri、快捷指令（Shortcuts）及通过快捷指令配置的操作按钮（Action Button），请求发起或取消个人倒计时或随机发令。 【本地发令历史与导出】 开启历史记录后，本机自动保存每轮发令的时间、模式与详细配置，可随时查看、单条删除或一键清空。 支持将历史记录导出为通用 JSON 与 CSV 格式文件，便于飞手本地归档。 【隐私优先与纯净设计】 绝无广告、无第三方统计或追踪 SDK、无需注册账号。 语音启动与麦克风测试仅在设备端实时处理音频，绝不保存任何录音，音频绝不离开手机。 同步发令仅在明确创建或加入的本地房间内同步昵称与状态，不经过互联网服务器，不向开发者发送任何数据。 【RaceStarter Pro（一次购买、非订阅）】 手机上的个人训练功能（单人倒计时与随机发令、连续多轮、比赛计时、六种发令规程、10 语言预录口令、内置与自定义音效、历史记录导出、单次语音启动）、手表状态镜像与取消、创建 2 台设备（1+1）同步发令房间、加入同版本同步发令房间，以及红旗与取消功能，均完全免费开放。 RaceStarter Pro 为可选内购项目（一次购买、非订阅），解锁以下三项进阶能力： 1. 3–8 人大群同步发令：作为房主同步 3–8 台设备（2 台建房与同版本加入保持免费）； 2. 房间免手连飞套装：解锁房间连续多轮自动连发、房主房间语音启动与教练仅控场静音模式； 3. Apple Watch 远程发令：在手表上轻点 START，远程触发手机上的个人发令或房主同步发令。 感谢支持独立飞手开发者持续维护纯粹、干净的穿越机竞速工具！",
+    "summaryDescription": "RaceStarter 是专为 FPV 穿越机竞速飞手打造的赛场起跑发令工具。 无论是在起飞台前独自日常训练，还是在赛场上与飞友并排同跑，它都能为你提供多种发令规程、发令员口令与随机响笛体验。 纯粹无广告、无需注册账号，专注飞手的每一次推杆起飞。 【单人训练：倒计时与随机发令】 倒计时发令：提供 3 秒、5 秒或 1–30 秒自定义倒计时，节奏清晰明确。 随机发令：播放所选规程的口令，经过随机等待后发出起跑信号；Standard、MultiGP 和 DRA 另有准备提示音。 倒计时与随机等待期间可随时取消本轮发令。 连续多轮（免费）：支持设置 2–20 轮自动循环发令与 10–120 秒轮间休息，随时可停止循环。 比赛计时（免费）：可选 1–5 分钟；超过 1 分钟的比赛会在剩余 1 分钟时播报，各档均有剩余 30 秒、10 秒及到点响笛完赛提示。 【六种发令规程】 内置 Standard、MultiGP、DRA 以及 FAI 四种发令规程，提供不同的解锁（ARM）准备时长与发令衔接节奏。 单人发令另内置「田径短跑」（配发令枪音效）与「BMX 起跑门」（0.1–2.7 秒固定随机窗口与四声闸门音）两种其他运动规程。 可在设置、倒计时、随机发令页自由切换规程（同步发令房间支持上述四种无人机规程），贴合日常训练需求。 【赛场发令员语音与口令轮换】 收录 10 种语言的预录发令员语音，涵盖男声播报员、女声播报员、指挥官与教练等多款沉浸式音色风格。 中英文解锁口令支持赛场风格多句随机轮换，每次起跑自然多变。 口令语言可独立于 App 界面语言自由设置，轻松适应多语种口令环境。 内置 6 种标准发令音效，同时支持从「文件」导入飞手自定义音效。 【Synced Start：多人局域网同步发令】 多台手机在同一本地网络（或点对点 Wi-Fi）下同步起跑，告别人工口头喊数。 免费双机建房与入房：同版本手机可免费加入房间，免费房主支持 2 台（1+1），升级 RaceStarter Pro 支持 3–8 台。同步发令需所有参赛手机更新到 2.0.2 或更新版本，2.0.2 与旧版不能同房。 房主控制台集中管理发令、口令与比赛计时设置，支持飞手自动就绪、单台排除、飞手名单分组及房间轮次历史；升级 RaceStarter Pro 另可解锁房间自动连发、房主房间语音启动与教练仅控场静音模式。 可查看本机与房间就绪状态并请求取消，临近 GO 时部分手机可能仍会发令；红旗按钮可用时，房主可免费向支持该功能的已连接手机发送停飞警报，并将本轮标记为重跑。 【Apple Watch 随身协同与远程发令】 免费状态镜像与控制：手表可免费查看发令状态、接收 GO 触感并刷新连接；连接有效时，可请求取消本机可取消的个人轮次或房主轮次。 手腕远程发令（Pro 权益）：将手机留在起飞点或连接外放音箱，在手腕上轻点 START 即可远程触发手机上的个人发令或房主同步发令。 【单次语音启动与系统集成】 支持单次（一次性）语音启动：开启后，每轮先在发令页点击准备进入监听，再说出设定的关键词即可触发当轮个人发令流程。 支持通过 Siri、快捷指令（Shortcuts）及通过快捷指令配置的操作按钮（Action Button），请求发起或取消个人倒计时或随机发令。 【本地发令历史与导出】 开启历史记录后，本机自动保存每轮发令的时间、模式与详细配置，可随时查看、单条删除或一键清空。 支持将历史记录导出为通用 JSON 与 CSV 格式文件，便于飞手本地归档。 【隐私优先与纯净设计】 绝无广告、无第三方统计或追踪 SDK、无需注册账号。 语音启动与麦克风测试仅在设备端实时处理音频，绝不保存任何录音，音频绝不离开手机。 同步发令仅在明确创建或加入的本地房间内同步昵称与状态，不经过互联网服务器，不向开发者发送任何数据。 【RaceStarter Pro（一次购买、非订阅）】 手机上的个人训练功能（单人倒计时与随机发令、连续多轮、比赛计时、六种发令规程、10 语言预录口令、内置与自定义音效、历史记录导出、单次语音启动）、手表状态镜像与取消、创建 2 台设备（1+1）同步发令房间、加入同版本同步发令房间，以及红旗与取消功能，均完全免费开放。 RaceStarter Pro 为可选内购项目（一次购买、非订阅），解锁以下三项进阶能力： 1. 3–8 人大群同步发令：作为房主同步 3–8 台设备（2 台建房与同版本加入保持免费）； 2. 房间免手连飞套装：解锁房间连续多轮自动连发、房主房间语音启动与教练仅控场静音模式； 3. Apple Watch 远程发令：在手表上轻点 START，远程触发手机上的个人发令或房主同步发令。 感谢支持独立飞手开发者持续维护纯粹、干净的穿越机竞速工具！",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/77/31/a37731e8-7088-1876-24d2-a5c09f84be7e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/77/31/a37731e8-7088-1876-24d2-a5c09f84be7e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "sellerName": "Longxin Peng",
+    "artistName": "Longxin Peng",
+    "screenshotUrls": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1d/c6/62/1dc66267-2ad1-5194-0447-284d6b7b9be1/01-start.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9e/26/0d/9e260df7-a6f6-7201-4aba-f7a69412c58a/02-synced-start.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/03/4e/82/034e82f0-8d24-7107-808c-fdee6e47fa37/03-random-start.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/55/66/6e55660d-d44e-e96e-0c28-6967bd42df3d/04-procedures.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/93/48/81/93488155-30c2-ca8c-4600-9fe2f7dd25f1/05-callouts.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e7/8a/d6/e78ad605-f20f-8db1-daee-17a777a117fb/06-history.png/320x480bb.jpg"
+    ],
+    "ipadScreenshotUrls": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4f/7a/18/4f7a189c-f6c5-80f6-a872-974d377a35d4/01-start.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/51/56/d7/5156d79e-7352-91c7-6aa5-3809be0fc2d8/02-synced-start.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ac/94/38/ac943806-5b03-5b95-dda7-1ccd5f4e003a/03-random-start.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/6e/9b/6a6e9b32-c305-80e0-95d9-e52b6ff0ab8b/04-procedures.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b2/f9/4c/b2f94ca8-510e-9374-6a24-6ce5ffbc578b/05-callouts.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/53/90/9053904c-9b84-7d04-2125-10f00d9f3a1c/06-history.png/360x480bb.jpg"
+    ],
+    "_externalSourceFirstSeen": 1774715543328
+  },
+  "6761228817": {
+    "name": "TileGrid 地毯设计",
+    "trackName": "TileGrid 地毯设计",
+    "maxPriceInfo": {
+      "price": 12,
+      "formattedPrice": "¥12.00"
+    },
+    "minPriceInfo": {
+      "price": 12,
+      "formattedPrice": "¥12.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1774715580027,
+          "price": 12,
+          "formattedPrice": "¥12.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ],
+    "trackViewUrl": "https://apps.apple.com/cn/app/tilegrid-%E5%9C%B0%E6%AF%AF%E8%AE%BE%E8%AE%A1/id6761228817?uo=4",
+    "description": "购买前，先在手机上规划你的地毯砖布局。 TileGrid 让你使用 25cm 到 50cm 的地毯砖设计房间布局，5 大品牌、900+ 种真实色卡任你选择，混搭颜色和形状，打造独特的地面图案。还能导入你自己的地毯图片。无论是翻新书房还是设计商铺空间，TileGrid 帮你预览效果并精确计算所需砖数。 品牌与色卡： Toli — 14 大系列、145 种色卡（AK10、AK11、AK27、AK35、FF21、FF24、FF42、FF45、FF70、AK80、AK95、NP4、GA-400、GA-400A），另含面包超人、Dick Bruna/Miffy、Hello Kitty、Kids Road 等 5 个角色/特别版系列 FLOR — Flor.com 完整目录，183 款花型、723 个 50cm 配色，覆盖 Trina Turk、Arras、Get The Look、Carbon Negative 等系列 SANKO — 25cm、30cm、45cm 三种尺寸，33 种纯色和花纹色卡 SankoPet — 30cm 宠物友好地毯，13 种颜色 块块与共 — 呼乎、四时系列（15 种颜色） 我的颜色 — 从相册导入你自己的地毯图片 瓷砖尺寸： 25cm、30cm、40cm、45cm、50cm — 选择适合你项目的尺寸 主要功能： 涂色模式 — 点击填充真实产品色号 模板房间 — 精选预设花型库，新建房间选模板自动铺好，之后自由换色 纹理旋转 — 0°/90°/180°/270° 旋转纹理，轻松排列方向性花纹 三角砖 — 对角切分，创造双色图案 半砖 — 水平或垂直切分，左右/上下两色拼接 扇形砖 — 四分之一圆弧，打造弧形点缀 无砖区域 — 标记不铺砖的位置（家具下方、柱子等） 分享卡片 — 分享带房间名和用量的精美布局卡片 预览模式 — 无网格线查看成品效果，可保存图片 订单汇总 — 按品牌、颜色精确统计砖数，智能装箱计算边缘切割 网格对齐 — 拖动调整边缘切割位置，一键居中 撤销/重做 — 完整历史记录，自由实验 多房间管理 — 每个房间独立布局 复制房间 — 以现有布局为基础创建变体",
+    "fullDescription": "购买前，先在手机上规划你的地毯砖布局。 TileGrid 让你使用 25cm 到 50cm 的地毯砖设计房间布局，5 大品牌、900+ 种真实色卡任你选择，混搭颜色和形状，打造独特的地面图案。还能导入你自己的地毯图片。无论是翻新书房还是设计商铺空间，TileGrid 帮你预览效果并精确计算所需砖数。 品牌与色卡： Toli — 14 大系列、145 种色卡（AK10、AK11、AK27、AK35、FF21、FF24、FF42、FF45、FF70、AK80、AK95、NP4、GA-400、GA-400A），另含面包超人、Dick Bruna/Miffy、Hello Kitty、Kids Road 等 5 个角色/特别版系列 FLOR — Flor.com 完整目录，183 款花型、723 个 50cm 配色，覆盖 Trina Turk、Arras、Get The Look、Carbon Negative 等系列 SANKO — 25cm、30cm、45cm 三种尺寸，33 种纯色和花纹色卡 SankoPet — 30cm 宠物友好地毯，13 种颜色 块块与共 — 呼乎、四时系列（15 种颜色） 我的颜色 — 从相册导入你自己的地毯图片 瓷砖尺寸： 25cm、30cm、40cm、45cm、50cm — 选择适合你项目的尺寸 主要功能： 涂色模式 — 点击填充真实产品色号 模板房间 — 精选预设花型库，新建房间选模板自动铺好，之后自由换色 纹理旋转 — 0°/90°/180°/270° 旋转纹理，轻松排列方向性花纹 三角砖 — 对角切分，创造双色图案 半砖 — 水平或垂直切分，左右/上下两色拼接 扇形砖 — 四分之一圆弧，打造弧形点缀 无砖区域 — 标记不铺砖的位置（家具下方、柱子等） 分享卡片 — 分享带房间名和用量的精美布局卡片 预览模式 — 无网格线查看成品效果，可保存图片 订单汇总 — 按品牌、颜色精确统计砖数，智能装箱计算边缘切割 网格对齐 — 拖动调整边缘切割位置，一键居中 撤销/重做 — 完整历史记录，自由实验 多房间管理 — 每个房间独立布局 复制房间 — 以现有布局为基础创建变体",
+    "summaryDescription": "购买前，先在手机上规划你的地毯砖布局。 TileGrid 让你使用 25cm 到 50cm 的地毯砖设计房间布局，5 大品牌、900+ 种真实色卡任你选择，混搭颜色和形状，打造独特的地面图案。还能导入你自己的地毯图片。无论是翻新书房还是设计商铺空间，TileGrid 帮你预览效果并精确计算所需砖数。 品牌与色卡： Toli — 14 大系列、145 种色卡（AK10、AK11、AK27、AK35、FF21、FF24、FF42、FF45、FF70、AK80、AK95、NP4、GA-400、GA-400A），另含面包超人、Dick Bruna/Miffy、Hello Kitty、Kids Road 等 5 个角色/特别版系列 FLOR — Flor.com 完整目录，183 款花型、723 个 50cm 配色，覆盖 Trina Turk、Arras、Get The Look、Carbon Negative 等系列 SANKO — 25cm、30cm、45cm 三种尺寸，33 种纯色和花纹色卡 SankoPet — 30cm 宠物友好地毯，13 种颜色 块块与共 — 呼乎、四时系列（15 种颜色） 我的颜色 — 从相册导入你自己的地毯图片 瓷砖尺寸： 25cm、30cm、40cm、45cm、50cm — 选择适合你项目的尺寸 主要功能： 涂色模式 — 点击填充真实产品色号 模板房间 — 精选预设花型库，新建房间选模板自动铺好，之后自由换色 纹理旋转 — 0°/90°/180°/270° 旋转纹理，轻松排列方向性花纹 三角砖 — 对角切分，创造双色图案 半砖 — 水平或垂直切分，左右/上下两色拼接 扇形砖 — 四分之一圆弧，打造弧形点缀 无砖区域 — 标记不铺砖的位置（家具下方、柱子等） 分享卡片 — 分享带房间名和用量的精美布局卡片 预览模式 — 无网格线查看成品效果，可保存图片 订单汇总 — 按品牌、颜色精确统计砖数，智能装箱计算边缘切割 网格对齐 — 拖动调整边缘切割位置，一键居中 撤销/重做 — 完整历史记录，自由实验 多房间管理 — 每个房间独立布局 复制房间 — 以现有布局为基础创建变体",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/05/eb/4d05ebc2-08f0-a009-669c-35f59acafd7a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/05/eb/4d05ebc2-08f0-a009-669c-35f59acafd7a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "sellerName": "YUHUI WANG",
+    "artistName": "YUHUI WANG",
+    "screenshotUrls": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/72/e3/19/72e319db-e70a-c020-8c61-11a6bcde3187/tg3_zh_07_ar.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/47/c8/4a/47c84ab4-8a24-14f9-3481-77d9dd86943b/tg3_zh_01.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/4d/a8/f54da8bf-3c02-3097-ee67-7a54aeeeb819/tg3_zh_03.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/04/7b/e5/047be587-85f6-8e16-9611-ec5f0688ccfb/tg3_zh_02.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/74/7d/a3747d2e-9ecc-7573-a87a-6d16ea6f0732/tg3_zh_06.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/6f/92/436f92e9-6c53-7c91-f3e4-235602a2446b/tg3_zh_05.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/44/9d/3c/449d3c9e-db74-5056-5b3e-c2e0e65a3739/tg3_zh_04.png/320x480bb.jpg"
+    ],
+    "ipadScreenshotUrls": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/81/2f/44/812f44a1-25cb-aa71-d8d2-57d39a450e27/ipad2_zh_07_ar.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8f/9a/ff/8f9aff0b-9ef8-77da-5923-23a1b6823ace/ipad2_zh_01.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/76/bd/ed76bd66-6a74-23a1-707f-64eae49ec891/ipad2_zh_03.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0a/df/2a/0adf2a88-1a6a-e671-054a-83f45439c7d6/ipad2_zh_02.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/16/ff/5316ff83-33f4-15bc-b28c-0565e6f37c15/ipad2_zh_06.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f1/57/30/f1573022-fa2e-58d1-328a-87d236fd0f7c/ipad2_zh_05.png/360x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/4d/6a/464d6a0d-1fd2-26e4-7922-e6076947a4cb/ipad2_zh_04.png/360x480bb.jpg"
+    ],
+    "_externalSourceFirstSeen": 1774715549082
+  },
+  "6443735195": {
+    "name": "七秒 - 一个简单的备忘录",
+    "trackName": "七秒 - 一个简单的备忘录",
+    "maxPriceInfo": {
+      "price": 1,
+      "formattedPrice": "¥1.00"
+    },
+    "minPriceInfo": {
+      "price": 1,
+      "formattedPrice": "¥1.00"
+    },
+    "history": [
+      [
+        {
+          "timestamp": 1774723071236,
+          "price": 1,
+          "formattedPrice": "¥1.00",
+          "inAppPurchases": {}
+        }
+      ]
+    ],
+    "trackViewUrl": "https://apps.apple.com/cn/app/%E4%B8%83%E7%A7%92-%E4%B8%80%E4%B8%AA%E7%AE%80%E5%8D%95%E7%9A%84%E5%A4%87%E5%BF%98%E5%BD%95/id6443735195?uo=4",
+    "description": "“七秒”是一个备忘录应用，你可以通过 iCloud 轻松地让所有设备保持同步，使备忘录始终随时可用。 隐私政策: https://appkis.com/privacy-policy.aspx 许可协议: https://appkis.com/terms-of-use.aspx",
+    "fullDescription": "“七秒”是一个备忘录应用，你可以通过 iCloud 轻松地让所有设备保持同步，使备忘录始终随时可用。 隐私政策: https://appkis.com/privacy-policy.aspx 许可协议: https://appkis.com/terms-of-use.aspx",
+    "summaryDescription": "“七秒”是一个备忘录应用，你可以通过 iCloud 轻松地让所有设备保持同步，使备忘录始终随时可用。 隐私政策: https://appkis.com/privacy-policy.aspx 许可协议: https://appkis.com/terms-of-use.aspx",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/a9/da/92/a9da9269-8e46-bce5-60bb-6d2660232b17/AppIcon-1x_U007emarketing-0-7-0-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/a9/da/92/a9da9269-8e46-bce5-60bb-6d2660232b17/AppIcon-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg",
+    "sellerName": "Zhongshan AppKIS Software Studio (Individually Owned Business)",
+    "artistName": "Zhongshan AppKIS Software Studio (Individually Owned Business)",
+    "screenshotUrls": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/7f/06/c5/7f06c5a0-05b6-f879-964f-ecaee0ac206e/d39abb6d-1857-4546-bdd9-daf4f1c79845_iPhone-cn-1.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/eb/d1/df/ebd1df50-bd6a-90fc-80fe-5a6655809aa4/97830f11-ee4c-40d5-8f1e-a60fd7b67710_iPhone-cn-2.png/320x480bb.jpg"
+    ],
+    "ipadScreenshotUrls": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/1e/59/5d/1e595d3b-6550-0cf0-5be5-bfe3fa426898/c3058e2f-ee93-4344-a385-eb67f8cc7bce_iPad_Pro_cn_1.png/552x414bb.png"
+    ],
+    "_externalSourceFirstSeen": 1774723042951
+  },
   "6761159805": {
     "name": "DualShot Recorder",
     "trackName": "DualShot Recorder",
@@ -1130,7 +1436,7 @@
     "maxPriceInfo": {
       "price": 0,
       "formattedPrice": "免费",
-      "Lifetime Pro Access": "¥168.00",
+      "Lifetime Pro Access": "¥198.00",
       "Monthly Pro Pass": "¥38.00",
       "Weekly Trial Pass": "¥15.00",
       "Yearly Access - Best Value": "¥88.00"
@@ -1144,6 +1450,18 @@
       "Yearly Access - Best Value": "¥48.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796421791468,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "Lifetime Pro Access": "¥198.00",
+            "Monthly Pro Pass": "¥22.00",
+            "Yearly Access - Best Value": "¥68.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796341922662,
@@ -5462,6 +5780,16 @@
       "解锁所有功能": "¥0.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796421791468,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "解锁所有功能": "¥15.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1796341922662,
@@ -31949,7 +32277,7 @@
     "fullDescription": "你的手机相册里，藏着多少被遗忘的故事？酷爱拍照，却没有时间回顾... 不必在海量照片里迷失！每天，FoTime 会为你精心准备一份“回忆的礼物”：推送 4 卷主题胶卷，陪伴你重温过去。 只需轻松滑动，在重温瞬间的同时，即可完成相册的梳理： 被触动的，双击珍藏，进入你的“专属回忆胶卷”。 无需留存的，上滑删除。 将复杂的决定变为瞬间的直觉，就像翻阅一本私人影集。 在轻松治愈的碎片时间里，不仅重温了故事，也筛选了回忆。 珍藏的回忆，自此有了生命： 所有被你珍藏的照片，会自动汇集成可连续播放的“回忆胶卷”，让美好流动起来。 桌面小组件：将你最珍爱的回忆，直接常驻在手机桌面。无需打开 App，美好随时可见。 智能分类浏览：按人物、宠物、场景等维度快速穿越你的视觉记忆，让回忆更聚焦。 强大的本地智能，为你打理好一切： FoTime 能自动识别并处理重复、相似、截图等冗余内容，确保你的每一次回顾都纯粹而高效。 通过照片健康面板，清晰掌握存储状况、月度拍照趋势，并发现你的专属 “拍照人格报告”。 100%在设备本地运行，零隐私风险。 与系统相册无缝同步。 相册不应是负担。从今天起，让 FoTime 带你，在每日的碎片时光里，轻松重温，自在梳理。 FoTime 免费版即可满足日常整理需求。升级 FoTime Pro 可解锁无限使用、全部卡片布局和全部删除特效，具体方案可在 App 内查看。 Ter",
     "summaryDescription": "你的手机相册里，藏着多少被遗忘的故事？酷爱拍照，却没有时间回顾... 不必在海量照片里迷失！每天，FoTime 会为你精心准备一份“回忆的礼物”：推送 4 卷主题胶卷，陪伴你重温过去。 只需轻松滑动，在重温瞬间的同时，即可完成相册的梳理： 被触动的，双击珍藏，进入你的“专属回忆胶卷”。 无需留存的，上滑删除。 将复杂的决定变为瞬间的直觉，就像翻阅一本私人影集。 在轻松治愈的碎片时间里，不仅重温了故事，也筛选了回忆。 珍藏的回忆，自此有了生命： 所有被你珍藏的照片，会自动汇集成可连续播放的“回忆胶卷”，让美好流动起来。 桌面小组件：将你最珍爱的回忆，直接常驻在手机桌面。无需打开 App，美好随时可见。 智能分类浏览：按人物、宠物、场景等维度快速穿越你的视觉记忆，让回忆更聚焦。 强大的本地智能，为你打理好一切： FoTime 能自动识别并处理重复、相似、截图等冗余内容，确保你的每一次回顾都纯粹而高效。 通过照片健康面板，清晰掌握存储状况、月度拍照趋势，并发现你的专属 “拍照人格报告”。 100%在设备本地运行，零隐私风险。 与系统相册无缝同步。 相册不应是负担。从今天起，让 FoTime 带你，在每日的碎片时光里，轻松重温，自在梳理。 FoTime 免费版即可满足日常整理需求。升级 FoTime Pro 可解锁无限使用、全部卡片布局和全部删除特效，具体方案可在 App 内查看。 Ter",
     "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/2b/b5/552bb538-8412-dbd9-3637-49d25289d95e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/2b/b5/552bb538-8412-dbd9-3637-49d25289d95e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/36/2c/b0362cd9-dfbe-c7ae-b0a1-9630041a56cf/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
     "sellerName": "思雨 杜",
     "artistName": "思雨 杜",
     "screenshotUrls": [
@@ -32047,13 +32375,25 @@
     "trackName": "待机控 - Standby 时钟",
     "maxPriceInfo": {
       "price": 12,
-      "formattedPrice": "¥12.00"
+      "formattedPrice": "¥12.00",
+      "待机控 Pro": "¥8.00"
     },
     "minPriceInfo": {
       "price": 0,
-      "formattedPrice": "免费"
+      "formattedPrice": "免费",
+      "待机控 Pro": "¥8.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796421791468,
+          "price": 6,
+          "formattedPrice": "¥6.00",
+          "inAppPurchases": {
+            "待机控 Pro": "¥8.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1788976431501,
@@ -32119,8 +32459,8 @@
     "description": "待机控是一款专为 iOS 17 待机模式设计的时钟与小组件应用。数十种精美小组件任你挑选——时钟、天气、氛围动画等，将你的床头柜、桌面变成个性化智能显示屏。 小组件画廊 直接在 App 内浏览和预览所有小组件样式，无需离开应用即可找到你最喜欢的风格。 时钟小组件 翻页时钟、数字时钟、极简设计、复古风格——选择合适的时钟样式，自定义字体、颜色和大小。 天气小组件 实时天气一目了然，由 Apple WeatherKit 提供数据支持。 氛围小组件 篝火、黑胶唱片等动效小组件，为你的待机屏幕增添氛围感。 完全可自定义 每个小组件都可以调整字体、颜色和尺寸，打造你的专属待机屏幕。 原生 iPad 支持 专为 iPad 设计的自适应布局，在任何屏幕上都有出色体验。 使用条款: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/ 隐私政策: https://isnine.notion.site/Standby-Privacy-Policy-6ab3eecbf72f4e14b6ed8df977a84b43?pvs=25",
     "fullDescription": "待机控是一款专为 iOS 17 待机模式设计的时钟与小组件应用。数十种精美小组件任你挑选——时钟、天气、氛围动画等，将你的床头柜、桌面变成个性化智能显示屏。 小组件画廊 直接在 App 内浏览和预览所有小组件样式，无需离开应用即可找到你最喜欢的风格。 时钟小组件 翻页时钟、数字时钟、极简设计、复古风格——选择合适的时钟样式，自定义字体、颜色和大小。 天气小组件 实时天气一目了然，由 Apple WeatherKit 提供数据支持。 氛围小组件 篝火、黑胶唱片等动效小组件，为你的待机屏幕增添氛围感。 完全可自定义 每个小组件都可以调整字体、颜色和尺寸，打造你的专属待机屏幕。 原生 iPad 支持 专为 iPad 设计的自适应布局，在任何屏幕上都有出色体验。 使用条款: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/ 隐私政策: https://isnine.notion.site/Standby-Privacy-Policy-6ab3eecbf72f4e14b6ed8df977a84b43?pvs=25",
     "summaryDescription": "待机控是一款专为 iOS 17 待机模式设计的时钟与小组件应用。数十种精美小组件任你挑选——时钟、天气、氛围动画等，将你的床头柜、桌面变成个性化智能显示屏。 小组件画廊 直接在 App 内浏览和预览所有小组件样式，无需离开应用即可找到你最喜欢的风格。 时钟小组件 翻页时钟、数字时钟、极简设计、复古风格——选择合适的时钟样式，自定义字体、颜色和大小。 天气小组件 实时天气一目了然，由 Apple WeatherKit 提供数据支持。 氛围小组件 篝火、黑胶唱片等动效小组件，为你的待机屏幕增添氛围感。 完全可自定义 每个小组件都可以调整字体、颜色和尺寸，打造你的专属待机屏幕。 原生 iPad 支持 专为 iPad 设计的自适应布局，在任何屏幕上都有出色体验。 使用条款: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/ 隐私政策: https://isnine.notion.site/Standby-Privacy-Policy-6ab3eecbf72f4e14b6ed8df977a84b43?pvs=25",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/7e/fa/587efacb-c9e7-9425-f5a4-46c8c37c520c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/7e/fa/587efacb-c9e7-9425-f5a4-46c8c37c520c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/a8/7f/b6a87faa-391c-8ae8-b6b1-983c5b7f12e3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/a8/7f/b6a87faa-391c-8ae8-b6b1-983c5b7f12e3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
     "sellerName": "小祯 汪",
     "artistName": "小祯 汪",
     "screenshotUrls": [
@@ -64453,8 +64793,8 @@
     "description": "Over the many phases of my guitar playing journey, I got my head around concepts such as chord composition, triads, scales, modes, transpositions, but then had difficulty applying this to the fretboard. A disconnect between theory and the guitar held me back. This toolkit isn't a primer on theory, but a collection of very useful tools, showing how theory maps to the fretboard making it more accessible and memorable. Theory doesn't have to be difficult. I built these tools for me, and now you get to use them too. This application is under constant development. If you have any feedback for improvements, or any issues with the app, please use the 'Contact Us' button in Settings and we will respond. A full outline of the toolkit can be found here: https://www.gtktoolkit.com The Guitar Player's Toolkit includes: Practice tools: 1) Note Practice Learn where each note is on the fretboard Set a practice tempo/pace. Choose the strings, notes, and enharmonic format, and you'll be given a note on a string to play. Hear the note and compare it to what you hear on your guitar. See the note on the fretboard. Start with a single string, and work up to string pairs or collections. 2) Triad Practice Triads are 3 notes that make up chords. Learn these across string sets, and extend your fretboard mastery. Like Note Practice - pick your chords, string set, type of chord (Maj/Min/Aug/Dim), an inversion, and a tempo. Hear the chord/triad and compare it to what you hear on your guitar. See the triad on the fretboard. Start with a single string set, Maj/Min and increase complexity in terms of diminished/augmented, and multiple string sets Chord Theory 3) Chord Master A comprehensive chord library containing around 3600 chords. Create custom chords Know where to put the fingers, but don't know the name? Use this tool Know the notes, but don't know the name? Use this tool. Use the triad library to learn the finger positions across different string sets, inversions, and starting frets use the key based diatonic progressions library to help with song writing and melody construction All chords can be played with guitar accurate sounds to suit Nylon, Classical, and Steel strings. 4) Scales Show notes across every key - major, minor, diminished, augmented, and modes, pentatonics, blues, jazz, Arabic / middle eastern, exotic, symmetrical, Chinese, Japanese, Korean, and so on. Compare up to 4 scales, triads, or chords at once on a single, colour-coded fretboard in Scale Sharing, with shared notes marked and notes of interest highlighted. See diatonic chords for scales that have them (Major/Minor and modes, Harmonic Minor/Major, Melodic Minor), and explore a triad library across different string sets and inversions for any chord progression you build For scales with a diatonic chord sequence, toggle between the scale's note description and its chord sequence 5) Position Finder Play notes in a specific key, but at a place in the fretboard that suits you. This tool shows you the notes in the scale, and where they sit on the fretboard around a fret you choose. You can play in a position without sliding your hand up and down the neck. Toggle between key and mode context to quickly see how the same shape works across different modes. 6) Chord Transposer If a song has chords you either don't like, or don't suit your voice, use this to transpose all chords to a different key, or recalculate them using a capo 7) Circle of Fifths Invaluable for song writing. Show the relationship between keys and chords and work with modes. 8) Mode converter Convert from one musical mode to another Practical 9) Tuner Chromatic tuner to identify any note. Tune your guitar to any tuning scheme 10) Metronome Provide regular beats per minute and beats per measure. Manually tap a tempo to match a beat in your head",
     "fullDescription": "Over the many phases of my guitar playing journey, I got my head around concepts such as chord composition, triads, scales, modes, transpositions, but then had difficulty applying this to the fretboard. A disconnect between theory and the guitar held me back. This toolkit isn't a primer on theory, but a collection of very useful tools, showing how theory maps to the fretboard making it more accessible and memorable. Theory doesn't have to be difficult. I built these tools for me, and now you get to use them too. This application is under constant development. If you have any feedback for improvements, or any issues with the app, please use the 'Contact Us' button in Settings and we will respond. A full outline of the toolkit can be found here: https://www.gtktoolkit.com The Guitar Player's Toolkit includes: Practice tools: 1) Note Practice Learn where each note is on the fretboard Set a practice tempo/pace. Choose the strings, notes, and enharmonic format, and you'll be given a note on a string to play. Hear the note and compare it to what you hear on your guitar. See the note on the fretboard. Start with a single string, and work up to string pairs or collections. 2) Triad Practice Triads are 3 notes that make up chords. Learn these across string sets, and extend your fretboard mastery. Like Note Practice - pick your chords, string set, type of chord (Maj/Min/Aug/Dim), an inversion, and a tempo. Hear the chord/triad and compare it to what you hear on your guitar. See the triad on the fretboard. Start with a single string set, Maj/Min and increase complexity in terms of diminished/augmented, and multiple string sets Chord Theory 3) Chord Master A comprehensive chord library containing around 3600 chords. Create custom chords Know where to put the fingers, but don't know the name? Use this tool Know the notes, but don't know the name? Use this tool. Use the triad library to learn the finger positions across different string sets, inversions, and starting frets use the key based diatonic progressions library to help with song writing and melody construction All chords can be played with guitar accurate sounds to suit Nylon, Classical, and Steel strings. 4) Scales Show notes across every key - major, minor, diminished, augmented, and modes, pentatonics, blues, jazz, Arabic / middle eastern, exotic, symmetrical, Chinese, Japanese, Korean, and so on. Compare up to 4 scales, triads, or chords at once on a single, colour-coded fretboard in Scale Sharing, with shared notes marked and notes of interest highlighted. See diatonic chords for scales that have them (Major/Minor and modes, Harmonic Minor/Major, Melodic Minor), and explore a triad library across different string sets and inversions for any chord progression you build For scales with a diatonic chord sequence, toggle between the scale's note description and its chord sequence 5) Position Finder Play notes in a specific key, but at a place in the fretboard that suits you. This tool shows you the notes in the scale, and where they sit on the fretboard around a fret you choose. You can play in a position without sliding your hand up and down the neck. Toggle between key and mode context to quickly see how the same shape works across different modes. 6) Chord Transposer If a song has chords you either don't like, or don't suit your voice, use this to transpose all chords to a different key, or recalculate them using a capo 7) Circle of Fifths Invaluable for song writing. Show the relationship between keys and chords and work with modes. 8) Mode converter Convert from one musical mode to another Practical 9) Tuner Chromatic tuner to identify any note. Tune your guitar to any tuning scheme 10) Metronome Provide regular beats per minute and beats per measure. Manually tap a tempo to match a beat in your head",
     "summaryDescription": "Over the many phases of my guitar playing journey, I got my head around concepts such as chord composition, triads, scales, modes, transpositions, but then had difficulty applying this to the fretboard. A disconnect between theory and the guitar held me back. This toolkit isn't a primer on theory, but a collection of very useful tools, showing how theory maps to the fretboard making it more accessible and memorable. Theory doesn't have to be difficult. I built these tools for me, and now you get to use them too. This application is under constant development. If you have any feedback for improvements, or any issues with the app, please use the 'Contact Us' button in Settings and we will respond. A full outline of the toolkit can be found here: https://www.gtktoolkit.com The Guitar Player's Toolkit includes: Practice tools: 1) Note Practice Learn where each note is on the fretboard Set a practice tempo/pace. Choose the strings, notes, and enharmonic format, and you'll be given a note on a string to play. Hear the note and compare it to what you hear on your guitar. See the note on the fretboard. Start with a single string, and work up to string pairs or collections. 2) Triad Practice Triads are 3 notes that make up chords. Learn these across string sets, and extend your fretboard mastery. Like Note Practice - pick your chords, string set, type of chord (Maj/Min/Aug/Dim), an inversion, and a tempo. Hear the chord/triad and compare it to what you hear on your guitar. See the triad on the fretboard. Start with a single string set, Maj/Min and increase complexity in terms of diminished/augmented, and multiple string sets Chord Theory 3) Chord Master A comprehensive chord library containing around 3600 chords. Create custom chords Know where to put the fingers, but don't know the name? Use this tool Know the notes, but don't know the name? Use this tool. Use the triad library to learn the finger positions across different string sets, inversions, and starting frets use the key based diatonic progressions library to help with song writing and melody construction All chords can be played with guitar accurate sounds to suit Nylon, Classical, and Steel strings. 4) Scales Show notes across every key - major, minor, diminished, augmented, and modes, pentatonics, blues, jazz, Arabic / middle eastern, exotic, symmetrical, Chinese, Japanese, Korean, and so on. Compare up to 4 scales, triads, or chords at once on a single, colour-coded fretboard in Scale Sharing, with shared notes marked and notes of interest highlighted. See diatonic chords for scales that have them (Major/Minor and modes, Harmonic Minor/Major, Melodic Minor), and explore a triad library across different string sets and inversions for any chord progression you build For scales with a diatonic chord sequence, toggle between the scale's note description and its chord sequence 5) Position Finder Play notes in a specific key, but at a place in the fretboard that suits you. This tool shows you the notes in the scale, and where they sit on the fretboard around a fret you choose. You can play in a position without sliding your hand up and down the neck. Toggle between key and mode context to quickly see how the same shape works across different modes. 6) Chord Transposer If a song has chords you either don't like, or don't suit your voice, use this to transpose all chords to a different key, or recalculate them using a capo 7) Circle of Fifths Invaluable for song writing. Show the relationship between keys and chords and work with modes. 8) Mode converter Convert from one musical mode to another Practical 9) Tuner Chromatic tuner to identify any note. Tune your guitar to any tuning scheme 10) Metronome Provide regular beats per minute and beats per measure. Manually tap a tempo to match a beat in your head",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/c0/38/29c03807-16cc-9618-d80a-eaf225403630/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/c0/38/29c03807-16cc-9618-d80a-eaf225403630/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/64/87/0564876d-8657-b89c-1850-50a327f2bb35/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/64/87/0564876d-8657-b89c-1850-50a327f2bb35/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
     "sellerName": "Jon Machtynger",
     "artistName": "Jon Machtynger",
     "screenshotUrls": [
@@ -64846,8 +65186,8 @@
     "description": "本 App 專為香港考生打造，所有內容嚴格跟從五版教材。 1. 全面婦科學習內容 五大範疇全覆蓋： 完整收錄月經病、帶下病、妊娠病、產後病及婦科雜病（如癥瘕、不孕）的全部證型。 核心資料庫： 包含病機分析、主症特點（含兼次症）、舌脈特徵、治法、主方與附方、詳細加減用藥。 2. 互動遊戲模式（溫書不再枯燥） 配對遊戲： 證型與方劑、脈象舌象、病機與治法趣味配對，訓練直覺反應。 選方遊戲： 模擬辨證，根據婦科證型（如氣滯血瘀、腎虛水泛）選擇正確方劑。 3. 系統化複習圖表（一目了然） 提供證型總覽、方劑對照、病機分析、舌脈總結、加減用藥等五大圖表。 支援按系統（經、帶、胎、產、雜）及疾病篩選，重點內容高亮顯示，助你快速建立知識體系。 核心功能與優勢 臨床卡片： 翻卡式學習，利用碎片時間記憶重點。 離線可用： 無需網絡，隨時隨地開啟溫書模式。",
     "fullDescription": "本 App 專為香港考生打造，所有內容嚴格跟從五版教材。 1. 全面婦科學習內容 五大範疇全覆蓋： 完整收錄月經病、帶下病、妊娠病、產後病及婦科雜病（如癥瘕、不孕）的全部證型。 核心資料庫： 包含病機分析、主症特點（含兼次症）、舌脈特徵、治法、主方與附方、詳細加減用藥。 2. 互動遊戲模式（溫書不再枯燥） 配對遊戲： 證型與方劑、脈象舌象、病機與治法趣味配對，訓練直覺反應。 選方遊戲： 模擬辨證，根據婦科證型（如氣滯血瘀、腎虛水泛）選擇正確方劑。 3. 系統化複習圖表（一目了然） 提供證型總覽、方劑對照、病機分析、舌脈總結、加減用藥等五大圖表。 支援按系統（經、帶、胎、產、雜）及疾病篩選，重點內容高亮顯示，助你快速建立知識體系。 核心功能與優勢 臨床卡片： 翻卡式學習，利用碎片時間記憶重點。 離線可用： 無需網絡，隨時隨地開啟溫書模式。",
     "summaryDescription": "本 App 專為香港考生打造，所有內容嚴格跟從五版教材。 1. 全面婦科學習內容 五大範疇全覆蓋： 完整收錄月經病、帶下病、妊娠病、產後病及婦科雜病（如癥瘕、不孕）的全部證型。 核心資料庫： 包含病機分析、主症特點（含兼次症）、舌脈特徵、治法、主方與附方、詳細加減用藥。 2. 互動遊戲模式（溫書不再枯燥） 配對遊戲： 證型與方劑、脈象舌象、病機與治法趣味配對，訓練直覺反應。 選方遊戲： 模擬辨證，根據婦科證型（如氣滯血瘀、腎虛水泛）選擇正確方劑。 3. 系統化複習圖表（一目了然） 提供證型總覽、方劑對照、病機分析、舌脈總結、加減用藥等五大圖表。 支援按系統（經、帶、胎、產、雜）及疾病篩選，重點內容高亮顯示，助你快速建立知識體系。 核心功能與優勢 臨床卡片： 翻卡式學習，利用碎片時間記憶重點。 離線可用： 無需網絡，隨時隨地開啟溫書模式。",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/55/b7/ad55b7bf-7d2f-4b49-5731-8c821edc4c8b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/55/b7/ad55b7bf-7d2f-4b49-5731-8c821edc4c8b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/51/d5/d6/51d5d6d2-2cde-adab-c1b3-782a85bc7017/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/51/d5/d6/51d5d6d2-2cde-adab-c1b3-782a85bc7017/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "sellerName": "KIN HO WONG",
     "artistName": "KIN HO WONG",
     "screenshotUrls": [
@@ -65794,8 +66134,8 @@
     "description": "在这款以太空为背景的黑白棋游戏中，争夺银河系的统治权！ 您可以在 iPad、iPhone（含 Duo）及 Apple Watch 上指挥舰队，征服银河系。 既可与好友对弈，也能挑战设有 3 种难度等级的 AI。支持多种语言！",
     "fullDescription": "在这款以太空为背景的黑白棋游戏中，争夺银河系的统治权！ 您可以在 iPad、iPhone（含 Duo）及 Apple Watch 上指挥舰队，征服银河系。 既可与好友对弈，也能挑战设有 3 种难度等级的 AI。支持多种语言！",
     "summaryDescription": "在这款以太空为背景的黑白棋游戏中，争夺银河系的统治权！ 您可以在 iPad、iPhone（含 Duo）及 Apple Watch 上指挥舰队，征服银河系。 既可与好友对弈，也能挑战设有 3 种难度等级的 AI。支持多种语言！",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/03/e1/2803e1f6-f0f3-c5dd-84b1-2f5bb4f7308a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/03/e1/2803e1f6-f0f3-c5dd-84b1-2f5bb4f7308a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/66/eb/bf66eb50-1700-9d6c-3533-8fae050fc106/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/66/eb/bf66eb50-1700-9d6c-3533-8fae050fc106/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
     "sellerName": "Thye Chean Lim",
     "artistName": "Virtual GS",
     "screenshotUrls": [
@@ -94661,8 +95001,8 @@
     "description": "Syno Manager把你的Synology NAS装进口袋。一眼看清健康状况，处理真正重要的事，并直接从DSM读取一切信息，无论在家还是通过QuickConnect在外使用。 你能做什么 仪表盘：健康诊断、CPU、内存、温度、存储卷、网络和资源监控，以你自己排列的卡片呈现 存储：卷、存储池、硬盘和S.M.A.R.T.健康状态 文件：浏览File Station，下载和分享，复制或移动NAS上的文件和文件夹，包括与插入其中的USB盘之间的传输。复制由NAS完成，即使数百GB数据也不会经过你的手机。 Docker：容器和项目，启动、停止、重启和查看日志 Synology Photos：浏览相册和文件夹，滑动查看全屏照片，支持HEIC 备份：Hyper Backup和Active Backup的状态与运行记录 Surveillance Station：实时画面和快照，也支持通过QuickConnect查看 套件、用户、服务、UPS、Download Station、Drive、Note Station、通讯录、Office等等 为你的NAS和其他设备提供网络唤醒（Wake-on-LAN） 主屏幕小组件：十二个小组件，涵盖健康、存储、Docker、摄像头、备份、网络、UPS和下载 多台 NAS：添加你的每台 NAS，一键切换，支持 2FA 登录和受信任设备 快速上手 简短的引导式首次启动，或在连接自己的 NAS 之前先浏览内置的演示 NAS。连接失败时，应用会说明原因并提供一键修复。支持 手机与平板、Mac 和 Windows。 助手 用手机和电脑上的设备端模型，以日常语言询问你的NAS（Gemini Nano、Apple Intelligence）。它在设备上运行，关于你NAS的任何信息都不会被发送到任何地方。 你的语言 Syno Manager支持29种语言，只要DSM中有对应说法，就采用Synology自己的措辞。 从设计上保护隐私 你的NAS直接与你的设备通信。没有账户、没有广告，也不会将你的NAS数据中转到云端，只有匿名崩溃报告，以便修复问题。 Discord: discord.gg/UmVtxE5fXN Syno Manager是一款独立应用，与Synology Inc.没有从属关系。Synology和DSM是Synology Inc.的商标。",
     "fullDescription": "Syno Manager把你的Synology NAS装进口袋。一眼看清健康状况，处理真正重要的事，并直接从DSM读取一切信息，无论在家还是通过QuickConnect在外使用。 你能做什么 仪表盘：健康诊断、CPU、内存、温度、存储卷、网络和资源监控，以你自己排列的卡片呈现 存储：卷、存储池、硬盘和S.M.A.R.T.健康状态 文件：浏览File Station，下载和分享，复制或移动NAS上的文件和文件夹，包括与插入其中的USB盘之间的传输。复制由NAS完成，即使数百GB数据也不会经过你的手机。 Docker：容器和项目，启动、停止、重启和查看日志 Synology Photos：浏览相册和文件夹，滑动查看全屏照片，支持HEIC 备份：Hyper Backup和Active Backup的状态与运行记录 Surveillance Station：实时画面和快照，也支持通过QuickConnect查看 套件、用户、服务、UPS、Download Station、Drive、Note Station、通讯录、Office等等 为你的NAS和其他设备提供网络唤醒（Wake-on-LAN） 主屏幕小组件：十二个小组件，涵盖健康、存储、Docker、摄像头、备份、网络、UPS和下载 多台 NAS：添加你的每台 NAS，一键切换，支持 2FA 登录和受信任设备 快速上手 简短的引导式首次启动，或在连接自己的 NAS 之前先浏览内置的演示 NAS。连接失败时，应用会说明原因并提供一键修复。支持 手机与平板、Mac 和 Windows。 助手 用手机和电脑上的设备端模型，以日常语言询问你的NAS（Gemini Nano、Apple Intelligence）。它在设备上运行，关于你NAS的任何信息都不会被发送到任何地方。 你的语言 Syno Manager支持29种语言，只要DSM中有对应说法，就采用Synology自己的措辞。 从设计上保护隐私 你的NAS直接与你的设备通信。没有账户、没有广告，也不会将你的NAS数据中转到云端，只有匿名崩溃报告，以便修复问题。 Discord: discord.gg/UmVtxE5fXN Syno Manager是一款独立应用，与Synology Inc.没有从属关系。Synology和DSM是Synology Inc.的商标。",
     "summaryDescription": "Syno Manager把你的Synology NAS装进口袋。一眼看清健康状况，处理真正重要的事，并直接从DSM读取一切信息，无论在家还是通过QuickConnect在外使用。 你能做什么 仪表盘：健康诊断、CPU、内存、温度、存储卷、网络和资源监控，以你自己排列的卡片呈现 存储：卷、存储池、硬盘和S.M.A.R.T.健康状态 文件：浏览File Station，下载和分享，复制或移动NAS上的文件和文件夹，包括与插入其中的USB盘之间的传输。复制由NAS完成，即使数百GB数据也不会经过你的手机。 Docker：容器和项目，启动、停止、重启和查看日志 Synology Photos：浏览相册和文件夹，滑动查看全屏照片，支持HEIC 备份：Hyper Backup和Active Backup的状态与运行记录 Surveillance Station：实时画面和快照，也支持通过QuickConnect查看 套件、用户、服务、UPS、Download Station、Drive、Note Station、通讯录、Office等等 为你的NAS和其他设备提供网络唤醒（Wake-on-LAN） 主屏幕小组件：十二个小组件，涵盖健康、存储、Docker、摄像头、备份、网络、UPS和下载 多台 NAS：添加你的每台 NAS，一键切换，支持 2FA 登录和受信任设备 快速上手 简短的引导式首次启动，或在连接自己的 NAS 之前先浏览内置的演示 NAS。连接失败时，应用会说明原因并提供一键修复。支持 手机与平板、Mac 和 Windows。 助手 用手机和电脑上的设备端模型，以日常语言询问你的NAS（Gemini Nano、Apple Intelligence）。它在设备上运行，关于你NAS的任何信息都不会被发送到任何地方。 你的语言 Syno Manager支持29种语言，只要DSM中有对应说法，就采用Synology自己的措辞。 从设计上保护隐私 你的NAS直接与你的设备通信。没有账户、没有广告，也不会将你的NAS数据中转到云端，只有匿名崩溃报告，以便修复问题。 Discord: discord.gg/UmVtxE5fXN Syno Manager是一款独立应用，与Synology Inc.没有从属关系。Synology和DSM是Synology Inc.的商标。",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/55/1d/33551d62-7676-1216-5fa1-c78c846ff131/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/55/1d/33551d62-7676-1216-5fa1-c78c846ff131/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ce/36/ef/ce36efda-fca5-f1d9-78d7-e382403a4c91/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ce/36/ef/ce36efda-fca5-f1d9-78d7-e382403a4c91/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
     "sellerName": "MiyaraHub Technologies LLC",
     "artistName": "MiyaraHub Technologies LLC",
     "screenshotUrls": [
@@ -95802,8 +96142,8 @@
     "description": "Babel Reader is a clean, distraction-free EPUB reader for iPhone and iPad. Import your books, read with beautifully crafted typography, and translate any paragraph with a single tap — all without sending a single byte to any server. READING EXPERIENCE One menu for everything while you read: contents, search, translation, appearance, and bookmarks Two ways to read: page-by-page layout with smooth swipe navigation, or continuous scrolling Page numbers for the whole book, as in a printed edition — worked out for your device, font, and text size, and the same in page and scroll mode Distraction-free by default: just the text and a discreet progress indicator — page number, percentage, or page dots, as you prefer. A tap brings back the controls and the clock Portrait and landscape support (two-column pages in landscape) Ready for iPhone Duo: adapts to the new foldable and makes full use of its large inner display Four reading themes: White, Sepia, Night, and Slate Five typefaces: Georgia, Palatino, Baskerville, Iowan Old Style, and System Adjustable text size and line spacing Each book remembers its own display settings — font, size, line spacing, and theme Optional hyphenation and text alignment (flush left, justified, flush right, centred) Full-screen image viewer: tap any illustration and pinch to zoom FIND YOUR WAY Contents with chapters and their sections — even in books that put everything into a single file Links inside the book, such as footnotes and cross-references, take you straight to where they point Search within the current chapter or across the entire book, in page and scroll mode — the arrows carry on into the next or previous chapter Bookmarks: save any passage, rename it in your own words, and jump straight back to it — synced across your devices via iCloud TRANSLATION Tap any paragraph to translate it in place Tap again to restore the original Translation runs entirely on your device — no text leaves your iPhone or iPad Supports 20+ languages including Arabic (with full RTL support), Chinese (Simplified & Traditional), Dutch, English, French, German, Hindi, Indonesian, Italian, Japanese, Korean, Polish, Portuguese, Russian, Spanish, Thai, Turkish, Ukrainian, and Vietnamese Optional Read Aloud & Share: have the original or the translation read aloud, or share either via any app on your device YOUR LIBRARY Import EPUB files from Files, Mail, Safari, and any other app that supports Share Sheet Organise your books into Collections Grid or list view Sort by date added, title, author, language, or most recently read Edit book title, author, and language metadata Export your entire library to a folder and import it again — as a backup or to move to a new device iCloud sync: keep your entire library and reading progress in sync across all your Apple devices (optional, uses your private iCloud account) AVAILABLE IN 7 LANGUAGES The app interface is fully localised in English, German, French, Dutch, Spanish, Italian, and Polish. PRIVACY FIRST Babel Reader collects no personal data. It contains no advertising, no analytics, and no third-party tracking of any kind. On-device translation never sends your text to a server. iCloud sync uses only your own private iCloud account — your data is never accessible to the developer. EPUB FORMAT Babel Reader supports EPUB 2 and EPUB 3 files. PDF, MOBI, and AZW3 are not supported in this version.",
     "fullDescription": "Babel Reader is a clean, distraction-free EPUB reader for iPhone and iPad. Import your books, read with beautifully crafted typography, and translate any paragraph with a single tap — all without sending a single byte to any server. READING EXPERIENCE One menu for everything while you read: contents, search, translation, appearance, and bookmarks Two ways to read: page-by-page layout with smooth swipe navigation, or continuous scrolling Page numbers for the whole book, as in a printed edition — worked out for your device, font, and text size, and the same in page and scroll mode Distraction-free by default: just the text and a discreet progress indicator — page number, percentage, or page dots, as you prefer. A tap brings back the controls and the clock Portrait and landscape support (two-column pages in landscape) Ready for iPhone Duo: adapts to the new foldable and makes full use of its large inner display Four reading themes: White, Sepia, Night, and Slate Five typefaces: Georgia, Palatino, Baskerville, Iowan Old Style, and System Adjustable text size and line spacing Each book remembers its own display settings — font, size, line spacing, and theme Optional hyphenation and text alignment (flush left, justified, flush right, centred) Full-screen image viewer: tap any illustration and pinch to zoom FIND YOUR WAY Contents with chapters and their sections — even in books that put everything into a single file Links inside the book, such as footnotes and cross-references, take you straight to where they point Search within the current chapter or across the entire book, in page and scroll mode — the arrows carry on into the next or previous chapter Bookmarks: save any passage, rename it in your own words, and jump straight back to it — synced across your devices via iCloud TRANSLATION Tap any paragraph to translate it in place Tap again to restore the original Translation runs entirely on your device — no text leaves your iPhone or iPad Supports 20+ languages including Arabic (with full RTL support), Chinese (Simplified & Traditional), Dutch, English, French, German, Hindi, Indonesian, Italian, Japanese, Korean, Polish, Portuguese, Russian, Spanish, Thai, Turkish, Ukrainian, and Vietnamese Optional Read Aloud & Share: have the original or the translation read aloud, or share either via any app on your device YOUR LIBRARY Import EPUB files from Files, Mail, Safari, and any other app that supports Share Sheet Organise your books into Collections Grid or list view Sort by date added, title, author, language, or most recently read Edit book title, author, and language metadata Export your entire library to a folder and import it again — as a backup or to move to a new device iCloud sync: keep your entire library and reading progress in sync across all your Apple devices (optional, uses your private iCloud account) AVAILABLE IN 7 LANGUAGES The app interface is fully localised in English, German, French, Dutch, Spanish, Italian, and Polish. PRIVACY FIRST Babel Reader collects no personal data. It contains no advertising, no analytics, and no third-party tracking of any kind. On-device translation never sends your text to a server. iCloud sync uses only your own private iCloud account — your data is never accessible to the developer. EPUB FORMAT Babel Reader supports EPUB 2 and EPUB 3 files. PDF, MOBI, and AZW3 are not supported in this version.",
     "summaryDescription": "Babel Reader is a clean, distraction-free EPUB reader for iPhone and iPad. Import your books, read with beautifully crafted typography, and translate any paragraph with a single tap — all without sending a single byte to any server. READING EXPERIENCE One menu for everything while you read: contents, search, translation, appearance, and bookmarks Two ways to read: page-by-page layout with smooth swipe navigation, or continuous scrolling Page numbers for the whole book, as in a printed edition — worked out for your device, font, and text size, and the same in page and scroll mode Distraction-free by default: just the text and a discreet progress indicator — page number, percentage, or page dots, as you prefer. A tap brings back the controls and the clock Portrait and landscape support (two-column pages in landscape) Ready for iPhone Duo: adapts to the new foldable and makes full use of its large inner display Four reading themes: White, Sepia, Night, and Slate Five typefaces: Georgia, Palatino, Baskerville, Iowan Old Style, and System Adjustable text size and line spacing Each book remembers its own display settings — font, size, line spacing, and theme Optional hyphenation and text alignment (flush left, justified, flush right, centred) Full-screen image viewer: tap any illustration and pinch to zoom FIND YOUR WAY Contents with chapters and their sections — even in books that put everything into a single file Links inside the book, such as footnotes and cross-references, take you straight to where they point Search within the current chapter or across the entire book, in page and scroll mode — the arrows carry on into the next or previous chapter Bookmarks: save any passage, rename it in your own words, and jump straight back to it — synced across your devices via iCloud TRANSLATION Tap any paragraph to translate it in place Tap again to restore the original Translation runs entirely on your device — no text leaves your iPhone or iPad Supports 20+ languages including Arabic (with full RTL support), Chinese (Simplified & Traditional), Dutch, English, French, German, Hindi, Indonesian, Italian, Japanese, Korean, Polish, Portuguese, Russian, Spanish, Thai, Turkish, Ukrainian, and Vietnamese Optional Read Aloud & Share: have the original or the translation read aloud, or share either via any app on your device YOUR LIBRARY Import EPUB files from Files, Mail, Safari, and any other app that supports Share Sheet Organise your books into Collections Grid or list view Sort by date added, title, author, language, or most recently read Edit book title, author, and language metadata Export your entire library to a folder and import it again — as a backup or to move to a new device iCloud sync: keep your entire library and reading progress in sync across all your Apple devices (optional, uses your private iCloud account) AVAILABLE IN 7 LANGUAGES The app interface is fully localised in English, German, French, Dutch, Spanish, Italian, and Polish. PRIVACY FIRST Babel Reader collects no personal data. It contains no advertising, no analytics, and no third-party tracking of any kind. On-device translation never sends your text to a server. iCloud sync uses only your own private iCloud account — your data is never accessible to the developer. EPUB FORMAT Babel Reader supports EPUB 2 and EPUB 3 files. PDF, MOBI, and AZW3 are not supported in this version.",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/cd/4b/30cd4bc4-c6a1-4225-f453-b3ad7e95e948/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/cd/4b/30cd4bc4-c6a1-4225-f453-b3ad7e95e948/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/7e/fe/157efe12-2d43-4ead-a048-2115e76b86af/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/7e/fe/157efe12-2d43-4ead-a048-2115e76b86af/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
     "sellerName": "Martin Bocker Dr",
     "artistName": "Martin Bocker Dr",
     "screenshotUrls": [
@@ -101505,7 +101845,7 @@
     "fullDescription": "所有内容都保存在您自己的文件中 不注册登录、不采集任何数据、断网可用、可选iCloud同步 树状列表、层级展示笔记文档 支持导入和导出文件 简洁界面，极低能耗",
     "summaryDescription": "所有内容都保存在您自己的文件中 不注册登录、不采集任何数据、断网可用、可选iCloud同步 树状列表、层级展示笔记文档 支持导入和导出文件 简洁界面，极低能耗",
     "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/de/79/59de79da-9dc7-3091-100f-7ffbd723e103/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/de/79/59de79da-9dc7-3091-100f-7ffbd723e103/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/b1/84/6bb18447-1e6b-b17c-ec3d-0ea17d226716/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "sellerName": "令仓 任",
     "artistName": "令仓 任",
     "screenshotUrls": [
@@ -108134,8 +108474,8 @@
     "description": "爱日历，一款写给每个中国人的桌面农历。 把一千年的农历智慧、24 节气、传统节日和现代日历体验，装进你的 iPhone。 无广告，无内购，无追踪，全程离线可用。 设计上克制而精致，功能上专业而宽广。 ——— 核心特色 ——— 精准农历 覆盖 1891 至 2100 年公农历转换，闰月、节气、天干地支、生肖一应俱全。全部以纯 Swift 重写，可逐项核对。 24 节气与传统节日 立春、清明、冬至……一节不漏。农历春节、端午、中秋、重阳，公历元旦、五一、十一，按周节日如母亲节、父亲节、感恩节，全部内置可见。节气与节日同一天时，格子副标题可自选显示方式。 法定假日休 / 班标记 内置 2015 至 2027 年中国大陆法定假日与调休，也可换成香港、澳门、台湾、新加坡、美国的假期表，或自建「我的假期表」。「休」与「班」一目了然，长假规划从此心里有数。 三伏与数九 可选开启通书时令标注：夏至起数庚定三伏，冬至起八十一日数九。主日历格子与详情、月历小组件、全屏黄历与手翻历均可呈现，默认关闭不打扰，显示细节随你定制。 日期间隔计算 在「其他」中打开日期间隔工具，公历支持含时分秒，农历支持滚轮选取，一键得出相差年、月、日及等价天数，可复制或分享结果。 全屏农历黄历 独立全屏翻阅页，将公历、农历、节气、黄历宜忌、十二时辰、黄道黑道日、干支纳音汇聚一处。纸本风格纵向阅读，支持截图分享留存。 手翻日历 仿老式台历，左右翻页逐日游览。8 种历纸风格（红运、青雅、双色旧历、暖宣、素墨、素黑、青竹及自定义纸色），5 种翻页动画（书页翻卷、横向滑动、上下滑动、淡入淡出、立体翻书），每页呈现完整农历黄历信息与当日西方星座。可选开启星座运势（仅供文化参考），支持截图分享与桌面翻日。 倒数日子 记录生日、纪念日、节假日等重要时刻，支持公历与农历双轨输入，含时刻精度的公历事件可精确到小时和分钟。六种重复类型（不重复、每天、每周、每月、每年、自定义间隔），支持按「第 x 个月第 y 周星期 z」设定日期模式。九种显示样式——天数、周天、月天、年月、年月天、天时、时分、分秒、时分秒——后三种在 App 内实时刷新。 内置 36 个常见节日模板（传统节日、国际节日、情感家庭、中国特色），一键选取快速创建。自定义分类管理，从 248 个精选图标（13 分组）与 10 种预设颜色加自定义取色中自由搭配。 「以岁显示」专为生日倒计时设计，年月与年月天模式中将「年」替换为「岁」。「显示起始日」控制分享卡片、网格视图与桌面组件是否显示目标日或起始日标签。「在日历中显示」开启后，事件以彩色标签出现在主日历对应日期。「日期显示」可在仅农历、仅公历与双历间切换，并可选择是否显示星期。网格外观支持跟随 App、浅色或深色独立设定。 列表与网格双视图一键切换，网格列数按设备自适应（iPhone 与 iPad 独立设定）。列表行左滑删除或分享，右滑置顶；网格卡片点击中央数字即可循环切换显示样式，长按弹出完整操作菜单。支持复制为新事件。 App 图标角标提供 5 种模式：最近事件倒数、今日事件数、仅置顶事件倒数、指定事件倒数、关闭——打开手机就看见最在意的数字。 精美分享卡片一键传递心意，分享时可临时切换显示样式与主题色，不影响原事件设置。定时提醒支持每日、每周、每月、每年与自定义间隔，农历事件智能推算每年公历日期。JSON 随时备份与还原，数据完全自主掌控。 可选开启 iCloud 倒数日子同步，两个独立开关分别掌管事件数据与外观设置，iPhone 与 iPad 无缝共享互不干扰。 外观模板 内置 20 套精选风格（推荐、莫兰迪、质感中性、节气国风、高对比），点选一键套用，主界面即时预览，多数主屏小组件同步焕新。可将当前配色与字重存为自定义模板（最多 12 套），支持重命名、覆盖、复制、删除与一键撤销。入口在「其他」，颜色与布局页也可浏览；套用后仍可微调，并可经 iCloud 同步。 浅色 / 深色双套主题 10 组颜色（主题背景、小组件背景、一般日期、周末、副标、节日、今日、加班、休假、周几标题）均支持浅色与深色独立配置，副标与周末色互不牵连，每一项都可一键重置，跟随系统或固定浅色、深色均可。 月历长图分享 一键将当前月份渲染为完整日历长图，节假日、休班标记、农历副标题悉数导出，便于存入相册或分享。 ——— 30 款主屏小组件 + 9 款锁屏小组件 ——— 主品牌 4 款 月历：小 / 中（周视图）/ 大三种尺寸，iOS 17 及以上支持点击翻页与日期选择；年月标题可随「年月风格」切换，中尺寸周视图可配置标题是否显示周数 手翻日历：小 / 中 / 大三种尺寸，历纸风格与 App 同步，iOS 17 及以上支持逐日翻页 周历：迷你月历加详情面板，当周一屏掌握 今日卡片：聚焦今日星期、农历、超大数字与「第 N 周 干支生肖年 农历月日」聚合行 实用美学 3 款 节气倒数：下一节气名加距今天数加周期进度环 极简大字：超大公历日加一行农历副标，桌面美学优先 年度进度：年度进度条加已过 / 总天数（中尺寸加月度进度） 中国风视觉 5 款 印章干支：朱印样式主打今日日柱，并附年月柱与干支年、生肖 干支五行：通书宣纸四柱版式，按天干地支五行着色，日柱突出，时柱跟随当前时辰 四柱节气：今日四柱与二十四节气同框，中尺寸看当前与下一节气，大尺寸春夏秋冬一览全年 农历竖排：古书竖排版式同时展示公历、干支、农历 节假日倒数：下一个法定假日加「连休 N 天」加起始日 内容向 3 款 节气古诗：当前节气配古典诗词，24 节气全覆盖；可开启按日轮换多首 节日时间轴：本月节日按时间顺序排列，长假提前知，iOS 17 及以上支持翻月浏览 季历预览：本季三个月日历全貌加重要节日标识 功能向 8 款 节日倒数：聚焦下一个重要节气 / 节日 / 假期，小 / 中两种尺寸 倒数日子矩阵：用户自定义事件倒计时，小 / 中 / 大三种尺寸，iOS 17 及以上可长按配置浅色 / 深色 / 跟随 App 外观 倒数日子将来列表：仅展示未来事件，按距今天数升序排列 倒数日子已过列表：仅展示已过事件，回顾值得铭记的日子 倒数日子卡片：单事件精选桌面卡片（需 iOS 17 及以上），长按选择展示哪个倒数日，大尺寸可点击标题切换显示样式 倒数日子锁屏：锁屏与待机下的个人倒数，圆形进度环加还有 / 已经天数，iOS 17 及以上可长按选事件 黄历宜忌：建除十二神简化版，含黄道日 / 黑道日，依《协纪辨方》算法编排 生肖宜忌：今日适宜方位与幸运色，三合 / 六合 / 六冲一目了然 主屏与锁屏小组件支持跨日自动刷新，提前备好未来数日内容；打开 App 或调整时区后也会自动校准。 锁屏小组件 9 款（iOS 16 及以上） 今日卡片、节气倒数、节假日倒数、印章干支、极简大字，以及黄历宜忌、年度进度、干支五行与个人倒数日子，覆盖圆形、长方形、状态栏行内三种样式，「彩色锁屏」模式下自动以系统强调色高亮。 iOS 17 待机模式（StandBy） iPhone 横放充电时，已添加的小尺寸小组件会自动以放大版呈现。 ——— 精致到细节 ——— 11 种周几样式 周一 / 一 / Mon / M / 1 / 圆圈数字 / 黑底圆圈 / 双圈 / 罗马数字 / 大写汉字 / 圈中数字，每一种都为不同审美准备。 10 种年月风格 主界面与月历、周历、节日时间轴等标题年月成套切换，从斜杠、横线到「年月日」多种排版，随你审美。 字体精细调节 数字粗细、周几粗细、副标粗细各 7 档独立滑块，副标间距支持 -15 至 15 pt 微调。App 与小组件渲染完全一致。 布局自由度 面板宽度、面板高度、元素大小、垂直位置、水平位置全部支持滑块连续调节。喜欢宽松或紧凑，悉听尊便。「今日标记圆角」「休 / 班标记圆角」支持从方形连续调节到圆形；非本月日期不透明度可调，淡化程度随你掌握。 偏好开关 今日方形 / 圆形切换、休班徽章带 / 不带背景、休班角标圆形 / 方形切换、副标题显隐、法定节假日显隐、隐藏非本月日期、按键震动、显示周数、小组件信息栏开关、显示星座、月历小组件单击或双击选日、节日重叠时副标题、节气诗词轮换、三伏与数九总开关……每一个细节都由你说了算。 App 图标 默认图标加红运、青雅、Moonshade、舞狮、午夜、月相、星河等共 19 款备用，整行可点击随手切换。 简体中文 / 繁体中文双语 界面语言独立设置，按字符级精准映射，繁体读者同样得到地道体验。App 内另有「使用说明」与「小组件指南」，新手也能快速上手。 ——— 为什么选择爱日历 ——— 完全免费 所有功能开放，没有付费墙。 隐私优先 所有历法运算在本地完成，不收集任何用户行为数据，不上传日历、定位或设备信息，安装后无需联网即可完整使用。 完全兼容 覆盖 iOS 15 / 16 / 17 / 18 / 26 / 27，老设备同样流畅。锁屏小组件、StandBy、交互式翻页按系统版本智能降级，新功能在新设备上自动开启。 完全克制 朱印、古书竖排、节气诗词、四柱节气、建除十二神、干支五行、三伏数九……在每一个像素里向中国传统审美致敬，从不喧宾夺主。 ——— 联系我们 ——— App 内进入「其他设置 → 联系我们」即可发送邮件反馈，或在 App Store 留下评价。每条建议我们都会认真阅读。已完成 ICP 备案（粤ICP备2026093488号-2A），可在「其他」页底部查看。 爱日历 — 让每一天，都值得被好好看见。",
     "fullDescription": "爱日历，一款写给每个中国人的桌面农历。 把一千年的农历智慧、24 节气、传统节日和现代日历体验，装进你的 iPhone。 无广告，无内购，无追踪，全程离线可用。 设计上克制而精致，功能上专业而宽广。 ——— 核心特色 ——— 精准农历 覆盖 1891 至 2100 年公农历转换，闰月、节气、天干地支、生肖一应俱全。全部以纯 Swift 重写，可逐项核对。 24 节气与传统节日 立春、清明、冬至……一节不漏。农历春节、端午、中秋、重阳，公历元旦、五一、十一，按周节日如母亲节、父亲节、感恩节，全部内置可见。节气与节日同一天时，格子副标题可自选显示方式。 法定假日休 / 班标记 内置 2015 至 2027 年中国大陆法定假日与调休，也可换成香港、澳门、台湾、新加坡、美国的假期表，或自建「我的假期表」。「休」与「班」一目了然，长假规划从此心里有数。 三伏与数九 可选开启通书时令标注：夏至起数庚定三伏，冬至起八十一日数九。主日历格子与详情、月历小组件、全屏黄历与手翻历均可呈现，默认关闭不打扰，显示细节随你定制。 日期间隔计算 在「其他」中打开日期间隔工具，公历支持含时分秒，农历支持滚轮选取，一键得出相差年、月、日及等价天数，可复制或分享结果。 全屏农历黄历 独立全屏翻阅页，将公历、农历、节气、黄历宜忌、十二时辰、黄道黑道日、干支纳音汇聚一处。纸本风格纵向阅读，支持截图分享留存。 手翻日历 仿老式台历，左右翻页逐日游览。8 种历纸风格（红运、青雅、双色旧历、暖宣、素墨、素黑、青竹及自定义纸色），5 种翻页动画（书页翻卷、横向滑动、上下滑动、淡入淡出、立体翻书），每页呈现完整农历黄历信息与当日西方星座。可选开启星座运势（仅供文化参考），支持截图分享与桌面翻日。 倒数日子 记录生日、纪念日、节假日等重要时刻，支持公历与农历双轨输入，含时刻精度的公历事件可精确到小时和分钟。六种重复类型（不重复、每天、每周、每月、每年、自定义间隔），支持按「第 x 个月第 y 周星期 z」设定日期模式。九种显示样式——天数、周天、月天、年月、年月天、天时、时分、分秒、时分秒——后三种在 App 内实时刷新。 内置 36 个常见节日模板（传统节日、国际节日、情感家庭、中国特色），一键选取快速创建。自定义分类管理，从 248 个精选图标（13 分组）与 10 种预设颜色加自定义取色中自由搭配。 「以岁显示」专为生日倒计时设计，年月与年月天模式中将「年」替换为「岁」。「显示起始日」控制分享卡片、网格视图与桌面组件是否显示目标日或起始日标签。「在日历中显示」开启后，事件以彩色标签出现在主日历对应日期。「日期显示」可在仅农历、仅公历与双历间切换，并可选择是否显示星期。网格外观支持跟随 App、浅色或深色独立设定。 列表与网格双视图一键切换，网格列数按设备自适应（iPhone 与 iPad 独立设定）。列表行左滑删除或分享，右滑置顶；网格卡片点击中央数字即可循环切换显示样式，长按弹出完整操作菜单。支持复制为新事件。 App 图标角标提供 5 种模式：最近事件倒数、今日事件数、仅置顶事件倒数、指定事件倒数、关闭——打开手机就看见最在意的数字。 精美分享卡片一键传递心意，分享时可临时切换显示样式与主题色，不影响原事件设置。定时提醒支持每日、每周、每月、每年与自定义间隔，农历事件智能推算每年公历日期。JSON 随时备份与还原，数据完全自主掌控。 可选开启 iCloud 倒数日子同步，两个独立开关分别掌管事件数据与外观设置，iPhone 与 iPad 无缝共享互不干扰。 外观模板 内置 20 套精选风格（推荐、莫兰迪、质感中性、节气国风、高对比），点选一键套用，主界面即时预览，多数主屏小组件同步焕新。可将当前配色与字重存为自定义模板（最多 12 套），支持重命名、覆盖、复制、删除与一键撤销。入口在「其他」，颜色与布局页也可浏览；套用后仍可微调，并可经 iCloud 同步。 浅色 / 深色双套主题 10 组颜色（主题背景、小组件背景、一般日期、周末、副标、节日、今日、加班、休假、周几标题）均支持浅色与深色独立配置，副标与周末色互不牵连，每一项都可一键重置，跟随系统或固定浅色、深色均可。 月历长图分享 一键将当前月份渲染为完整日历长图，节假日、休班标记、农历副标题悉数导出，便于存入相册或分享。 ——— 30 款主屏小组件 + 9 款锁屏小组件 ——— 主品牌 4 款 月历：小 / 中（周视图）/ 大三种尺寸，iOS 17 及以上支持点击翻页与日期选择；年月标题可随「年月风格」切换，中尺寸周视图可配置标题是否显示周数 手翻日历：小 / 中 / 大三种尺寸，历纸风格与 App 同步，iOS 17 及以上支持逐日翻页 周历：迷你月历加详情面板，当周一屏掌握 今日卡片：聚焦今日星期、农历、超大数字与「第 N 周 干支生肖年 农历月日」聚合行 实用美学 3 款 节气倒数：下一节气名加距今天数加周期进度环 极简大字：超大公历日加一行农历副标，桌面美学优先 年度进度：年度进度条加已过 / 总天数（中尺寸加月度进度） 中国风视觉 5 款 印章干支：朱印样式主打今日日柱，并附年月柱与干支年、生肖 干支五行：通书宣纸四柱版式，按天干地支五行着色，日柱突出，时柱跟随当前时辰 四柱节气：今日四柱与二十四节气同框，中尺寸看当前与下一节气，大尺寸春夏秋冬一览全年 农历竖排：古书竖排版式同时展示公历、干支、农历 节假日倒数：下一个法定假日加「连休 N 天」加起始日 内容向 3 款 节气古诗：当前节气配古典诗词，24 节气全覆盖；可开启按日轮换多首 节日时间轴：本月节日按时间顺序排列，长假提前知，iOS 17 及以上支持翻月浏览 季历预览：本季三个月日历全貌加重要节日标识 功能向 8 款 节日倒数：聚焦下一个重要节气 / 节日 / 假期，小 / 中两种尺寸 倒数日子矩阵：用户自定义事件倒计时，小 / 中 / 大三种尺寸，iOS 17 及以上可长按配置浅色 / 深色 / 跟随 App 外观 倒数日子将来列表：仅展示未来事件，按距今天数升序排列 倒数日子已过列表：仅展示已过事件，回顾值得铭记的日子 倒数日子卡片：单事件精选桌面卡片（需 iOS 17 及以上），长按选择展示哪个倒数日，大尺寸可点击标题切换显示样式 倒数日子锁屏：锁屏与待机下的个人倒数，圆形进度环加还有 / 已经天数，iOS 17 及以上可长按选事件 黄历宜忌：建除十二神简化版，含黄道日 / 黑道日，依《协纪辨方》算法编排 生肖宜忌：今日适宜方位与幸运色，三合 / 六合 / 六冲一目了然 主屏与锁屏小组件支持跨日自动刷新，提前备好未来数日内容；打开 App 或调整时区后也会自动校准。 锁屏小组件 9 款（iOS 16 及以上） 今日卡片、节气倒数、节假日倒数、印章干支、极简大字，以及黄历宜忌、年度进度、干支五行与个人倒数日子，覆盖圆形、长方形、状态栏行内三种样式，「彩色锁屏」模式下自动以系统强调色高亮。 iOS 17 待机模式（StandBy） iPhone 横放充电时，已添加的小尺寸小组件会自动以放大版呈现。 ——— 精致到细节 ——— 11 种周几样式 周一 / 一 / Mon / M / 1 / 圆圈数字 / 黑底圆圈 / 双圈 / 罗马数字 / 大写汉字 / 圈中数字，每一种都为不同审美准备。 10 种年月风格 主界面与月历、周历、节日时间轴等标题年月成套切换，从斜杠、横线到「年月日」多种排版，随你审美。 字体精细调节 数字粗细、周几粗细、副标粗细各 7 档独立滑块，副标间距支持 -15 至 15 pt 微调。App 与小组件渲染完全一致。 布局自由度 面板宽度、面板高度、元素大小、垂直位置、水平位置全部支持滑块连续调节。喜欢宽松或紧凑，悉听尊便。「今日标记圆角」「休 / 班标记圆角」支持从方形连续调节到圆形；非本月日期不透明度可调，淡化程度随你掌握。 偏好开关 今日方形 / 圆形切换、休班徽章带 / 不带背景、休班角标圆形 / 方形切换、副标题显隐、法定节假日显隐、隐藏非本月日期、按键震动、显示周数、小组件信息栏开关、显示星座、月历小组件单击或双击选日、节日重叠时副标题、节气诗词轮换、三伏与数九总开关……每一个细节都由你说了算。 App 图标 默认图标加红运、青雅、Moonshade、舞狮、午夜、月相、星河等共 19 款备用，整行可点击随手切换。 简体中文 / 繁体中文双语 界面语言独立设置，按字符级精准映射，繁体读者同样得到地道体验。App 内另有「使用说明」与「小组件指南」，新手也能快速上手。 ——— 为什么选择爱日历 ——— 完全免费 所有功能开放，没有付费墙。 隐私优先 所有历法运算在本地完成，不收集任何用户行为数据，不上传日历、定位或设备信息，安装后无需联网即可完整使用。 完全兼容 覆盖 iOS 15 / 16 / 17 / 18 / 26 / 27，老设备同样流畅。锁屏小组件、StandBy、交互式翻页按系统版本智能降级，新功能在新设备上自动开启。 完全克制 朱印、古书竖排、节气诗词、四柱节气、建除十二神、干支五行、三伏数九……在每一个像素里向中国传统审美致敬，从不喧宾夺主。 ——— 联系我们 ——— App 内进入「其他设置 → 联系我们」即可发送邮件反馈，或在 App Store 留下评价。每条建议我们都会认真阅读。已完成 ICP 备案（粤ICP备2026093488号-2A），可在「其他」页底部查看。 爱日历 — 让每一天，都值得被好好看见。",
     "summaryDescription": "爱日历，一款写给每个中国人的桌面农历。 把一千年的农历智慧、24 节气、传统节日和现代日历体验，装进你的 iPhone。 无广告，无内购，无追踪，全程离线可用。 设计上克制而精致，功能上专业而宽广。 ——— 核心特色 ——— 精准农历 覆盖 1891 至 2100 年公农历转换，闰月、节气、天干地支、生肖一应俱全。全部以纯 Swift 重写，可逐项核对。 24 节气与传统节日 立春、清明、冬至……一节不漏。农历春节、端午、中秋、重阳，公历元旦、五一、十一，按周节日如母亲节、父亲节、感恩节，全部内置可见。节气与节日同一天时，格子副标题可自选显示方式。 法定假日休 / 班标记 内置 2015 至 2027 年中国大陆法定假日与调休，也可换成香港、澳门、台湾、新加坡、美国的假期表，或自建「我的假期表」。「休」与「班」一目了然，长假规划从此心里有数。 三伏与数九 可选开启通书时令标注：夏至起数庚定三伏，冬至起八十一日数九。主日历格子与详情、月历小组件、全屏黄历与手翻历均可呈现，默认关闭不打扰，显示细节随你定制。 日期间隔计算 在「其他」中打开日期间隔工具，公历支持含时分秒，农历支持滚轮选取，一键得出相差年、月、日及等价天数，可复制或分享结果。 全屏农历黄历 独立全屏翻阅页，将公历、农历、节气、黄历宜忌、十二时辰、黄道黑道日、干支纳音汇聚一处。纸本风格纵向阅读，支持截图分享留存。 手翻日历 仿老式台历，左右翻页逐日游览。8 种历纸风格（红运、青雅、双色旧历、暖宣、素墨、素黑、青竹及自定义纸色），5 种翻页动画（书页翻卷、横向滑动、上下滑动、淡入淡出、立体翻书），每页呈现完整农历黄历信息与当日西方星座。可选开启星座运势（仅供文化参考），支持截图分享与桌面翻日。 倒数日子 记录生日、纪念日、节假日等重要时刻，支持公历与农历双轨输入，含时刻精度的公历事件可精确到小时和分钟。六种重复类型（不重复、每天、每周、每月、每年、自定义间隔），支持按「第 x 个月第 y 周星期 z」设定日期模式。九种显示样式——天数、周天、月天、年月、年月天、天时、时分、分秒、时分秒——后三种在 App 内实时刷新。 内置 36 个常见节日模板（传统节日、国际节日、情感家庭、中国特色），一键选取快速创建。自定义分类管理，从 248 个精选图标（13 分组）与 10 种预设颜色加自定义取色中自由搭配。 「以岁显示」专为生日倒计时设计，年月与年月天模式中将「年」替换为「岁」。「显示起始日」控制分享卡片、网格视图与桌面组件是否显示目标日或起始日标签。「在日历中显示」开启后，事件以彩色标签出现在主日历对应日期。「日期显示」可在仅农历、仅公历与双历间切换，并可选择是否显示星期。网格外观支持跟随 App、浅色或深色独立设定。 列表与网格双视图一键切换，网格列数按设备自适应（iPhone 与 iPad 独立设定）。列表行左滑删除或分享，右滑置顶；网格卡片点击中央数字即可循环切换显示样式，长按弹出完整操作菜单。支持复制为新事件。 App 图标角标提供 5 种模式：最近事件倒数、今日事件数、仅置顶事件倒数、指定事件倒数、关闭——打开手机就看见最在意的数字。 精美分享卡片一键传递心意，分享时可临时切换显示样式与主题色，不影响原事件设置。定时提醒支持每日、每周、每月、每年与自定义间隔，农历事件智能推算每年公历日期。JSON 随时备份与还原，数据完全自主掌控。 可选开启 iCloud 倒数日子同步，两个独立开关分别掌管事件数据与外观设置，iPhone 与 iPad 无缝共享互不干扰。 外观模板 内置 20 套精选风格（推荐、莫兰迪、质感中性、节气国风、高对比），点选一键套用，主界面即时预览，多数主屏小组件同步焕新。可将当前配色与字重存为自定义模板（最多 12 套），支持重命名、覆盖、复制、删除与一键撤销。入口在「其他」，颜色与布局页也可浏览；套用后仍可微调，并可经 iCloud 同步。 浅色 / 深色双套主题 10 组颜色（主题背景、小组件背景、一般日期、周末、副标、节日、今日、加班、休假、周几标题）均支持浅色与深色独立配置，副标与周末色互不牵连，每一项都可一键重置，跟随系统或固定浅色、深色均可。 月历长图分享 一键将当前月份渲染为完整日历长图，节假日、休班标记、农历副标题悉数导出，便于存入相册或分享。 ——— 30 款主屏小组件 + 9 款锁屏小组件 ——— 主品牌 4 款 月历：小 / 中（周视图）/ 大三种尺寸，iOS 17 及以上支持点击翻页与日期选择；年月标题可随「年月风格」切换，中尺寸周视图可配置标题是否显示周数 手翻日历：小 / 中 / 大三种尺寸，历纸风格与 App 同步，iOS 17 及以上支持逐日翻页 周历：迷你月历加详情面板，当周一屏掌握 今日卡片：聚焦今日星期、农历、超大数字与「第 N 周 干支生肖年 农历月日」聚合行 实用美学 3 款 节气倒数：下一节气名加距今天数加周期进度环 极简大字：超大公历日加一行农历副标，桌面美学优先 年度进度：年度进度条加已过 / 总天数（中尺寸加月度进度） 中国风视觉 5 款 印章干支：朱印样式主打今日日柱，并附年月柱与干支年、生肖 干支五行：通书宣纸四柱版式，按天干地支五行着色，日柱突出，时柱跟随当前时辰 四柱节气：今日四柱与二十四节气同框，中尺寸看当前与下一节气，大尺寸春夏秋冬一览全年 农历竖排：古书竖排版式同时展示公历、干支、农历 节假日倒数：下一个法定假日加「连休 N 天」加起始日 内容向 3 款 节气古诗：当前节气配古典诗词，24 节气全覆盖；可开启按日轮换多首 节日时间轴：本月节日按时间顺序排列，长假提前知，iOS 17 及以上支持翻月浏览 季历预览：本季三个月日历全貌加重要节日标识 功能向 8 款 节日倒数：聚焦下一个重要节气 / 节日 / 假期，小 / 中两种尺寸 倒数日子矩阵：用户自定义事件倒计时，小 / 中 / 大三种尺寸，iOS 17 及以上可长按配置浅色 / 深色 / 跟随 App 外观 倒数日子将来列表：仅展示未来事件，按距今天数升序排列 倒数日子已过列表：仅展示已过事件，回顾值得铭记的日子 倒数日子卡片：单事件精选桌面卡片（需 iOS 17 及以上），长按选择展示哪个倒数日，大尺寸可点击标题切换显示样式 倒数日子锁屏：锁屏与待机下的个人倒数，圆形进度环加还有 / 已经天数，iOS 17 及以上可长按选事件 黄历宜忌：建除十二神简化版，含黄道日 / 黑道日，依《协纪辨方》算法编排 生肖宜忌：今日适宜方位与幸运色，三合 / 六合 / 六冲一目了然 主屏与锁屏小组件支持跨日自动刷新，提前备好未来数日内容；打开 App 或调整时区后也会自动校准。 锁屏小组件 9 款（iOS 16 及以上） 今日卡片、节气倒数、节假日倒数、印章干支、极简大字，以及黄历宜忌、年度进度、干支五行与个人倒数日子，覆盖圆形、长方形、状态栏行内三种样式，「彩色锁屏」模式下自动以系统强调色高亮。 iOS 17 待机模式（StandBy） iPhone 横放充电时，已添加的小尺寸小组件会自动以放大版呈现。 ——— 精致到细节 ——— 11 种周几样式 周一 / 一 / Mon / M / 1 / 圆圈数字 / 黑底圆圈 / 双圈 / 罗马数字 / 大写汉字 / 圈中数字，每一种都为不同审美准备。 10 种年月风格 主界面与月历、周历、节日时间轴等标题年月成套切换，从斜杠、横线到「年月日」多种排版，随你审美。 字体精细调节 数字粗细、周几粗细、副标粗细各 7 档独立滑块，副标间距支持 -15 至 15 pt 微调。App 与小组件渲染完全一致。 布局自由度 面板宽度、面板高度、元素大小、垂直位置、水平位置全部支持滑块连续调节。喜欢宽松或紧凑，悉听尊便。「今日标记圆角」「休 / 班标记圆角」支持从方形连续调节到圆形；非本月日期不透明度可调，淡化程度随你掌握。 偏好开关 今日方形 / 圆形切换、休班徽章带 / 不带背景、休班角标圆形 / 方形切换、副标题显隐、法定节假日显隐、隐藏非本月日期、按键震动、显示周数、小组件信息栏开关、显示星座、月历小组件单击或双击选日、节日重叠时副标题、节气诗词轮换、三伏与数九总开关……每一个细节都由你说了算。 App 图标 默认图标加红运、青雅、Moonshade、舞狮、午夜、月相、星河等共 19 款备用，整行可点击随手切换。 简体中文 / 繁体中文双语 界面语言独立设置，按字符级精准映射，繁体读者同样得到地道体验。App 内另有「使用说明」与「小组件指南」，新手也能快速上手。 ——— 为什么选择爱日历 ——— 完全免费 所有功能开放，没有付费墙。 隐私优先 所有历法运算在本地完成，不收集任何用户行为数据，不上传日历、定位或设备信息，安装后无需联网即可完整使用。 完全兼容 覆盖 iOS 15 / 16 / 17 / 18 / 26 / 27，老设备同样流畅。锁屏小组件、StandBy、交互式翻页按系统版本智能降级，新功能在新设备上自动开启。 完全克制 朱印、古书竖排、节气诗词、四柱节气、建除十二神、干支五行、三伏数九……在每一个像素里向中国传统审美致敬，从不喧宾夺主。 ——— 联系我们 ——— App 内进入「其他设置 → 联系我们」即可发送邮件反馈，或在 App Store 留下评价。每条建议我们都会认真阅读。已完成 ICP 备案（粤ICP备2026093488号-2A），可在「其他」页底部查看。 爱日历 — 让每一天，都值得被好好看见。",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/21/e4/0021e4d0-5bfe-aa5e-c8b0-562cc20cbc0d/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/21/e4/0021e4d0-5bfe-aa5e-c8b0-562cc20cbc0d/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/94/f9/b394f9fa-66cb-f228-5e88-26fbc668811a/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/94/f9/b394f9fa-66cb-f228-5e88-26fbc668811a/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
     "sellerName": "天从 何",
     "artistName": "天从 何",
     "screenshotUrls": [
@@ -108457,8 +108797,8 @@
     "description": "Your travels, in one passport. Travori finds the trips in your camera roll and turns every place you've been into a passport stamp, with your photos, videos and notes kept on it. Flip through your trips like a real passport, watch your world map fill in, and share the countries you've collected. Remember the stamps in a paper passport? Slightly faded, a little crooked, and full of meaning. Travori brings that feeling back for every trip you've ever taken. FIND YOUR PAST TRIPS IN YOUR PHOTOS Travori reads the dates and locations in your photos and groups them into trips: the weekend in Kyoto, the family holiday in Singapore, the road trip you'd almost forgotten. Pick a trip, and every place in it becomes a stamp, with the photos you took there. No typing in dates. No searching for places. A STAMP FOR EVERY PLACE YOU'VE BEEN Every city, landmark, temple and market gets a stamp of its own, designed like a real passport stamp: hand-inked, a little uneven, with a picture for each country. Stamp past trips from your photos, or stamp where you're standing with GPS while you travel. One trip, many stamps. Just like real travel. YOUR PHOTOS, VIDEOS AND NOTES ON EVERY STAMP Each stamp keeps the photos, videos and notes from that place, so your memories are sorted by trip and by place instead of lost among thousands of photos. Not just where you went, but what you saw and remembered. FLIP THROUGH YOUR TRAVELS Your trips live in a digital passport you turn page by page. When a trip ends, close it with a travel pass: its dates, places and stamps on one card. SEE HOW MUCH OF THE WORLD YOU'VE COVERED Your world map fills in with every country you visit. See how many countries you've been to, and spin the 3D globe to relive each trip. SHARE EVERY COUNTRY Every country you've visited gets its own stamp, ready to share with friends. Or share a whole trip's stamps in one image. TRAVEL FADES. STAMPS LAST. Trips end. Photos get buried. Memories slowly blur. Travori keeps them, one place, one stamp, one journey at a time. Start stamping your world. Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula",
     "fullDescription": "Your travels, in one passport. Travori finds the trips in your camera roll and turns every place you've been into a passport stamp, with your photos, videos and notes kept on it. Flip through your trips like a real passport, watch your world map fill in, and share the countries you've collected. Remember the stamps in a paper passport? Slightly faded, a little crooked, and full of meaning. Travori brings that feeling back for every trip you've ever taken. FIND YOUR PAST TRIPS IN YOUR PHOTOS Travori reads the dates and locations in your photos and groups them into trips: the weekend in Kyoto, the family holiday in Singapore, the road trip you'd almost forgotten. Pick a trip, and every place in it becomes a stamp, with the photos you took there. No typing in dates. No searching for places. A STAMP FOR EVERY PLACE YOU'VE BEEN Every city, landmark, temple and market gets a stamp of its own, designed like a real passport stamp: hand-inked, a little uneven, with a picture for each country. Stamp past trips from your photos, or stamp where you're standing with GPS while you travel. One trip, many stamps. Just like real travel. YOUR PHOTOS, VIDEOS AND NOTES ON EVERY STAMP Each stamp keeps the photos, videos and notes from that place, so your memories are sorted by trip and by place instead of lost among thousands of photos. Not just where you went, but what you saw and remembered. FLIP THROUGH YOUR TRAVELS Your trips live in a digital passport you turn page by page. When a trip ends, close it with a travel pass: its dates, places and stamps on one card. SEE HOW MUCH OF THE WORLD YOU'VE COVERED Your world map fills in with every country you visit. See how many countries you've been to, and spin the 3D globe to relive each trip. SHARE EVERY COUNTRY Every country you've visited gets its own stamp, ready to share with friends. Or share a whole trip's stamps in one image. TRAVEL FADES. STAMPS LAST. Trips end. Photos get buried. Memories slowly blur. Travori keeps them, one place, one stamp, one journey at a time. Start stamping your world. Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula",
     "summaryDescription": "Your travels, in one passport. Travori finds the trips in your camera roll and turns every place you've been into a passport stamp, with your photos, videos and notes kept on it. Flip through your trips like a real passport, watch your world map fill in, and share the countries you've collected. Remember the stamps in a paper passport? Slightly faded, a little crooked, and full of meaning. Travori brings that feeling back for every trip you've ever taken. FIND YOUR PAST TRIPS IN YOUR PHOTOS Travori reads the dates and locations in your photos and groups them into trips: the weekend in Kyoto, the family holiday in Singapore, the road trip you'd almost forgotten. Pick a trip, and every place in it becomes a stamp, with the photos you took there. No typing in dates. No searching for places. A STAMP FOR EVERY PLACE YOU'VE BEEN Every city, landmark, temple and market gets a stamp of its own, designed like a real passport stamp: hand-inked, a little uneven, with a picture for each country. Stamp past trips from your photos, or stamp where you're standing with GPS while you travel. One trip, many stamps. Just like real travel. YOUR PHOTOS, VIDEOS AND NOTES ON EVERY STAMP Each stamp keeps the photos, videos and notes from that place, so your memories are sorted by trip and by place instead of lost among thousands of photos. Not just where you went, but what you saw and remembered. FLIP THROUGH YOUR TRAVELS Your trips live in a digital passport you turn page by page. When a trip ends, close it with a travel pass: its dates, places and stamps on one card. SEE HOW MUCH OF THE WORLD YOU'VE COVERED Your world map fills in with every country you visit. See how many countries you've been to, and spin the 3D globe to relive each trip. SHARE EVERY COUNTRY Every country you've visited gets its own stamp, ready to share with friends. Or share a whole trip's stamps in one image. TRAVEL FADES. STAMPS LAST. Trips end. Photos get buried. Memories slowly blur. Travori keeps them, one place, one stamp, one journey at a time. Start stamping your world. Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/78/32/057832d4-d5df-4870-db0c-d3c7571c5f60/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/78/32/057832d4-d5df-4870-db0c-d3c7571c5f60/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/a0/e5/eba0e562-c156-2789-d332-07d8e7ad6a3e/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/a0/e5/eba0e562-c156-2789-d332-07d8e7ad6a3e/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
     "sellerName": "Rolly AI Pty Ltd",
     "artistName": "Rolly AI Pty Ltd",
     "screenshotUrls": [
@@ -110881,8 +111221,8 @@
     "description": "Snaps in Folders is a simple way to capture and organize photo notes into folders. Create folders for different projects, places, collections, or tasks, then save photos directly into them. Each folder controls the stored image size, helping keep your library tidy and lightweight. Snaps can include the capture date, location coordinates, optional name, and notes. Text found in images can be recognized automatically and added to Notes, making receipts, signs, labels, documents, and screenshots easier to find later. Browse your snaps by folder, review recent activity in Logs, or use Calendar to see what you captured during a day, week, month, or year. Search inside a folder by snap name or notes to quickly find what matters. Snaps in Folders also supports fast capture from system shortcuts, camera capture, photo picking, image sharing, and opening images from other apps.",
     "fullDescription": "Snaps in Folders is a simple way to capture and organize photo notes into folders. Create folders for different projects, places, collections, or tasks, then save photos directly into them. Each folder controls the stored image size, helping keep your library tidy and lightweight. Snaps can include the capture date, location coordinates, optional name, and notes. Text found in images can be recognized automatically and added to Notes, making receipts, signs, labels, documents, and screenshots easier to find later. Browse your snaps by folder, review recent activity in Logs, or use Calendar to see what you captured during a day, week, month, or year. Search inside a folder by snap name or notes to quickly find what matters. Snaps in Folders also supports fast capture from system shortcuts, camera capture, photo picking, image sharing, and opening images from other apps.",
     "summaryDescription": "Snaps in Folders is a simple way to capture and organize photo notes into folders. Create folders for different projects, places, collections, or tasks, then save photos directly into them. Each folder controls the stored image size, helping keep your library tidy and lightweight. Snaps can include the capture date, location coordinates, optional name, and notes. Text found in images can be recognized automatically and added to Notes, making receipts, signs, labels, documents, and screenshots easier to find later. Browse your snaps by folder, review recent activity in Logs, or use Calendar to see what you captured during a day, week, month, or year. Search inside a folder by snap name or notes to quickly find what matters. Snaps in Folders also supports fast capture from system shortcuts, camera capture, photo picking, image sharing, and opening images from other apps.",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/a8/9f/02a89fa1-013b-d431-d2ec-86ddd6e1a7ea/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.jpeg/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/a8/9f/02a89fa1-013b-d431-d2ec-86ddd6e1a7ea/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.jpeg/100x100bb.jpg",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/8f/5a/ee8f5acc-c5f7-7dc7-f28e-f0aaca3521bb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/8f/5a/ee8f5acc-c5f7-7dc7-f28e-f0aaca3521bb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "sellerName": "Alexander Garmash",
     "artistName": "Alexander Garmash",
     "screenshotUrls": [
@@ -129030,8 +129370,8 @@
     "description": "拼豆豆——你的随身拼豆设计工作室 从萌新到大神，一键释放创造力！ 【一键生成专业拼豆图纸】 照片秒变像素画：智能转化，自动匹配最佳色彩方案 自由调节画布尺寸：16×16 至 256×256，随心缩放 精准色号统计：自动计算每种颜色所需豆子数量，备料零浪费 【进阶编辑神器】 像素级手动精修：多指缩放画布，每一颗豆都能单独调整 全能色板管理：合并相近色 / 删除冗余色 / 一键替换配色方案 实时原图对比：创作同时参考原始图片，还原度拉满 【手工爱好者专属工具】 高清图纸导出：支持 PNG / PDF，含清晰色号标注 内置流行拼豆品牌色库：主流色号直接调用，不再纠结选色 【适用场景】 手工达人快速制作个性拼豆图案 亲子DIY活动创意素材生成 像素艺术爱好者专业创作工具 十字绣 / 钻石画等手工项目辅助设计 拼豆豆——让每一次拼豆，都成为杰作。",
     "fullDescription": "拼豆豆——你的随身拼豆设计工作室 从萌新到大神，一键释放创造力！ 【一键生成专业拼豆图纸】 照片秒变像素画：智能转化，自动匹配最佳色彩方案 自由调节画布尺寸：16×16 至 256×256，随心缩放 精准色号统计：自动计算每种颜色所需豆子数量，备料零浪费 【进阶编辑神器】 像素级手动精修：多指缩放画布，每一颗豆都能单独调整 全能色板管理：合并相近色 / 删除冗余色 / 一键替换配色方案 实时原图对比：创作同时参考原始图片，还原度拉满 【手工爱好者专属工具】 高清图纸导出：支持 PNG / PDF，含清晰色号标注 内置流行拼豆品牌色库：主流色号直接调用，不再纠结选色 【适用场景】 手工达人快速制作个性拼豆图案 亲子DIY活动创意素材生成 像素艺术爱好者专业创作工具 十字绣 / 钻石画等手工项目辅助设计 拼豆豆——让每一次拼豆，都成为杰作。",
     "summaryDescription": "拼豆豆——你的随身拼豆设计工作室 从萌新到大神，一键释放创造力！ 【一键生成专业拼豆图纸】 照片秒变像素画：智能转化，自动匹配最佳色彩方案 自由调节画布尺寸：16×16 至 256×256，随心缩放 精准色号统计：自动计算每种颜色所需豆子数量，备料零浪费 【进阶编辑神器】 像素级手动精修：多指缩放画布，每一颗豆都能单独调整 全能色板管理：合并相近色 / 删除冗余色 / 一键替换配色方案 实时原图对比：创作同时参考原始图片，还原度拉满 【手工爱好者专属工具】 高清图纸导出：支持 PNG / PDF，含清晰色号标注 内置流行拼豆品牌色库：主流色号直接调用，不再纠结选色 【适用场景】 手工达人快速制作个性拼豆图案 亲子DIY活动创意素材生成 像素艺术爱好者专业创作工具 十字绣 / 钻石画等手工项目辅助设计 拼豆豆——让每一次拼豆，都成为杰作。",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fb/89/be/fb89beee-cf6d-e856-7ff1-5008914d5eda/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fb/89/be/fb89beee-cf6d-e856-7ff1-5008914d5eda/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/2d/2b/562d2bb0-a7d4-8a57-4728-e5162c626059/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/2d/2b/562d2bb0-a7d4-8a57-4728-e5162c626059/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
     "sellerName": "Light Space (jinan) Information Technology Co., Ltd",
     "artistName": "轻时空(济南)信息科技有限公司",
     "screenshotUrls": [
@@ -129563,12 +129903,25 @@
     "minPriceInfo": {
       "price": 0,
       "formattedPrice": "免费",
-      "Premium Lifetime": "¥168.00",
-      "Premium Yearly": "¥148.00",
-      "Premium Monthly": "¥38.00",
+      "Premium Lifetime": "¥128.00",
+      "Premium Yearly": "¥68.00",
+      "Premium Monthly": "¥22.00",
       "Premium Weekly": "¥22.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796421791468,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "Premium Lifetime": "¥128.00",
+            "Premium Yearly": "¥68.00",
+            "Premium Monthly": "¥22.00",
+            "Premium Weekly": "¥22.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1790812648261,
@@ -141116,14 +141469,27 @@
     "maxPriceInfo": {
       "price": 38,
       "formattedPrice": "¥38.00",
-      "NaviSyncRock": "¥38.00"
+      "NaviSyncRock": "¥38.00",
+      "Library Doctor": "¥28.00"
     },
     "minPriceInfo": {
       "price": 38,
       "formattedPrice": "¥38.00",
-      "NaviSyncRock": "¥38.00"
+      "NaviSyncRock": "¥38.00",
+      "Library Doctor": "¥28.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796421791468,
+          "price": 38,
+          "formattedPrice": "¥38.00",
+          "inAppPurchases": {
+            "Library Doctor": "¥28.00",
+            "NaviSyncRock": "¥38.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1783823342897,
@@ -141243,14 +141609,19 @@
       "無限悔棋": "¥18.00",
       "黄金月卡": "¥26.00",
       "钻石周卡": "¥12.00",
-      "永久会员": "¥168.00",
+      "永久会员": "¥186.00",
       "解棋次数x10": "¥3.80",
       "星耀年卡": "¥79.00",
       "支招次数x10": "¥3.80",
       "钻石周卡会员": "¥12.00",
       "黄金月卡会员": "¥26.00",
-      "新用户永久会员": "¥148.00",
-      "星耀年卡会员": "¥79.00"
+      "新用户永久会员": "¥168.00",
+      "星耀年卡会员": "¥79.00",
+      "周卡会员": "¥13.80",
+      "悔棋次数x10": "¥3.80",
+      "月卡会员": "¥28.00",
+      "年卡会员": "¥88.00",
+      "悔棋次数x20": "¥8.00"
     },
     "minPriceInfo": {
       "price": 0,
@@ -141274,9 +141645,32 @@
       "钻石周卡会员": "¥12.00",
       "黄金月卡会员": "¥26.00",
       "新用户永久会员": "¥148.00",
-      "星耀年卡会员": "¥79.00"
+      "星耀年卡会员": "¥79.00",
+      "周卡会员": "¥13.80",
+      "悔棋次数x10": "¥3.80",
+      "月卡会员": "¥28.00",
+      "年卡会员": "¥88.00",
+      "悔棋次数x20": "¥8.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796421791468,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "周卡会员": "¥13.80",
+            "悔棋次数x10": "¥3.80",
+            "月卡会员": "¥28.00",
+            "永久会员": "¥186.00",
+            "年卡会员": "¥88.00",
+            "解棋次数x10": "¥3.80",
+            "支招次数x10": "¥3.80",
+            "新用户永久会员": "¥168.00",
+            "悔棋次数x20": "¥8.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1790812648261,
@@ -147979,8 +148373,8 @@
     "description": "MyLeafy - 林间校园当前是一个以课表为核心的校园 App： 课表：展示当前周课程、日程摘要和课程详情； 社区：社区与通知，轻松交流、自在沟通； 日迹：随心记录，自由思索； 学业：集中成绩、考试、教学培养、自习室、校历等； 我的：集中社区资料、个人内容、设置和支持。 数据安全： 所有教务数据只缓存本地，只有再次连接校园网和教务才获得数据更新。",
     "fullDescription": "MyLeafy - 林间校园当前是一个以课表为核心的校园 App： 课表：展示当前周课程、日程摘要和课程详情； 社区：社区与通知，轻松交流、自在沟通； 日迹：随心记录，自由思索； 学业：集中成绩、考试、教学培养、自习室、校历等； 我的：集中社区资料、个人内容、设置和支持。 数据安全： 所有教务数据只缓存本地，只有再次连接校园网和教务才获得数据更新。",
     "summaryDescription": "MyLeafy - 林间校园当前是一个以课表为核心的校园 App： 课表：展示当前周课程、日程摘要和课程详情； 社区：社区与通知，轻松交流、自在沟通； 日迹：随心记录，自由思索； 学业：集中成绩、考试、教学培养、自习室、校历等； 我的：集中社区资料、个人内容、设置和支持。 数据安全： 所有教务数据只缓存本地，只有再次连接校园网和教务才获得数据更新。",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/86/f4/4786f453-b19f-9867-74e3-11db9fd3ab68/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/86/f4/4786f453-b19f-9867-74e3-11db9fd3ab68/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/40/12/584012b8-ae19-9376-c7b2-98f6de0677bc/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/40/12/584012b8-ae19-9376-c7b2-98f6de0677bc/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
     "sellerName": "玮放 霍",
     "artistName": "玮放 霍",
     "screenshotUrls": [
@@ -155334,11 +155728,11 @@
       ]
     ],
     "trackViewUrl": "https://apps.apple.com/cn/app/harpie-harp-tuner/id6761980826?uo=4",
-    "description": "为竖琴演奏者打造的调音器——不是为吉他手。 Harpie 以音乐会级精度为杠杆竖琴和踏板竖琴调音。拨动一根弦，Harpie 立即显示你偏高或偏低多少音分，配有清晰的仪表和简单的指示灯：偏低 / 准 / 偏高。 竖琴演奏者为何选择 Harpie 真实的弦位布局——选择你的杠杆竖琴（19–40 弦）或完整的 47 弦踏板竖琴。 为降号调而设——杠杆竖琴采用降 E 大调，踏板竖琴全部为降号。 自动模式——通过麦克风聆听，逐弦跟随，解放双手。 参考音模式——轻触任意一根弦，听到温暖逼真的竖琴音色，凭耳朵调音。 校准标准音 A4，范围 430 至 450 Hz，适用于合奏与古乐演奏。 可显示或隐藏八度数字；自由选择降号或升号。 赏心悦目 界面简洁专注，没有广告打扰。完全离线调音。 支持你的语言 提供简体中文、繁体中文、英语、德语、法语和意大利语。 无论是在家弹奏凯尔特杠杆竖琴，还是在舞台上演奏音乐会踏板竖琴，Harpie 让每一根弦都精准。",
-    "fullDescription": "为竖琴演奏者打造的调音器——不是为吉他手。 Harpie 以音乐会级精度为杠杆竖琴和踏板竖琴调音。拨动一根弦，Harpie 立即显示你偏高或偏低多少音分，配有清晰的仪表和简单的指示灯：偏低 / 准 / 偏高。 竖琴演奏者为何选择 Harpie 真实的弦位布局——选择你的杠杆竖琴（19–40 弦）或完整的 47 弦踏板竖琴。 为降号调而设——杠杆竖琴采用降 E 大调，踏板竖琴全部为降号。 自动模式——通过麦克风聆听，逐弦跟随，解放双手。 参考音模式——轻触任意一根弦，听到温暖逼真的竖琴音色，凭耳朵调音。 校准标准音 A4，范围 430 至 450 Hz，适用于合奏与古乐演奏。 可显示或隐藏八度数字；自由选择降号或升号。 赏心悦目 界面简洁专注，没有广告打扰。完全离线调音。 支持你的语言 提供简体中文、繁体中文、英语、德语、法语和意大利语。 无论是在家弹奏凯尔特杠杆竖琴，还是在舞台上演奏音乐会踏板竖琴，Harpie 让每一根弦都精准。",
-    "summaryDescription": "为竖琴演奏者打造的调音器——不是为吉他手。 Harpie 以音乐会级精度为杠杆竖琴和踏板竖琴调音。拨动一根弦，Harpie 立即显示你偏高或偏低多少音分，配有清晰的仪表和简单的指示灯：偏低 / 准 / 偏高。 竖琴演奏者为何选择 Harpie 真实的弦位布局——选择你的杠杆竖琴（19–40 弦）或完整的 47 弦踏板竖琴。 为降号调而设——杠杆竖琴采用降 E 大调，踏板竖琴全部为降号。 自动模式——通过麦克风聆听，逐弦跟随，解放双手。 参考音模式——轻触任意一根弦，听到温暖逼真的竖琴音色，凭耳朵调音。 校准标准音 A4，范围 430 至 450 Hz，适用于合奏与古乐演奏。 可显示或隐藏八度数字；自由选择降号或升号。 赏心悦目 界面简洁专注，没有广告打扰。完全离线调音。 支持你的语言 提供简体中文、繁体中文、英语、德语、法语和意大利语。 无论是在家弹奏凯尔特杠杆竖琴，还是在舞台上演奏音乐会踏板竖琴，Harpie 让每一根弦都精准。",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/ba/32/1bba3251-e662-6fda-67fe-776be1d315f0/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/ba/32/1bba3251-e662-6fda-67fe-776be1d315f0/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+    "description": "为竖琴演奏者打造的调音器——不是为吉他手。 Harpie 以音乐会级精度为杠杆竖琴和踏板竖琴调音。拨动一根弦，Harpie 立即显示你偏高或偏低多少音分，配有清晰的仪表和简单的指示灯：偏低 / 准 / 偏高。 竖琴演奏者为何选择 Harpie 真实的弦位布局——选择你的杠杆竖琴（19–40 弦）或完整的 47 弦踏板竖琴。 为降号调而设——杠杆竖琴采用降 E 大调，踏板竖琴全部为降号。 自动模式——通过麦克风聆听，逐弦跟随，解放双手。 参考音模式——轻触任意一根弦，听到温暖逼真的竖琴音色，凭耳朵调音。 校准标准音 A4，范围 430 至 450 Hz，适用于合奏与古乐演奏。 可显示或隐藏八度数字；自由选择降号或升号。 赏心悦目 界面简洁专注，没有广告打扰。完全离线调音。 支持你的语言 提供简体中文、繁体中文、英语、德语、法语、意大利语、西班牙语、荷兰语和俄语。 无论是在家弹奏凯尔特杠杆竖琴，还是在舞台上演奏音乐会踏板竖琴，Harpie 让每一根弦都精准。",
+    "fullDescription": "为竖琴演奏者打造的调音器——不是为吉他手。 Harpie 以音乐会级精度为杠杆竖琴和踏板竖琴调音。拨动一根弦，Harpie 立即显示你偏高或偏低多少音分，配有清晰的仪表和简单的指示灯：偏低 / 准 / 偏高。 竖琴演奏者为何选择 Harpie 真实的弦位布局——选择你的杠杆竖琴（19–40 弦）或完整的 47 弦踏板竖琴。 为降号调而设——杠杆竖琴采用降 E 大调，踏板竖琴全部为降号。 自动模式——通过麦克风聆听，逐弦跟随，解放双手。 参考音模式——轻触任意一根弦，听到温暖逼真的竖琴音色，凭耳朵调音。 校准标准音 A4，范围 430 至 450 Hz，适用于合奏与古乐演奏。 可显示或隐藏八度数字；自由选择降号或升号。 赏心悦目 界面简洁专注，没有广告打扰。完全离线调音。 支持你的语言 提供简体中文、繁体中文、英语、德语、法语、意大利语、西班牙语、荷兰语和俄语。 无论是在家弹奏凯尔特杠杆竖琴，还是在舞台上演奏音乐会踏板竖琴，Harpie 让每一根弦都精准。",
+    "summaryDescription": "为竖琴演奏者打造的调音器——不是为吉他手。 Harpie 以音乐会级精度为杠杆竖琴和踏板竖琴调音。拨动一根弦，Harpie 立即显示你偏高或偏低多少音分，配有清晰的仪表和简单的指示灯：偏低 / 准 / 偏高。 竖琴演奏者为何选择 Harpie 真实的弦位布局——选择你的杠杆竖琴（19–40 弦）或完整的 47 弦踏板竖琴。 为降号调而设——杠杆竖琴采用降 E 大调，踏板竖琴全部为降号。 自动模式——通过麦克风聆听，逐弦跟随，解放双手。 参考音模式——轻触任意一根弦，听到温暖逼真的竖琴音色，凭耳朵调音。 校准标准音 A4，范围 430 至 450 Hz，适用于合奏与古乐演奏。 可显示或隐藏八度数字；自由选择降号或升号。 赏心悦目 界面简洁专注，没有广告打扰。完全离线调音。 支持你的语言 提供简体中文、繁体中文、英语、德语、法语、意大利语、西班牙语、荷兰语和俄语。 无论是在家弹奏凯尔特杠杆竖琴，还是在舞台上演奏音乐会踏板竖琴，Harpie 让每一根弦都精准。",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/32/c7/1632c761-3c9b-d04a-e567-28cdd37423a2/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/32/c7/1632c761-3c9b-d04a-e567-28cdd37423a2/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
     "sellerName": "Yiling Lin",
     "artistName": "Yiling Lin",
     "screenshotUrls": [
@@ -156916,8 +157310,8 @@
     "_externalSourceFirstSeen": 1780561188459
   },
   "6766063893": {
-    "name": "Freaks: Habit Tracker, Streaks",
-    "trackName": "Freaks: Habit Tracker, Streaks",
+    "name": "Freaks: Glow Up Habit Tracker",
+    "trackName": "Freaks: Glow Up Habit Tracker",
     "maxPriceInfo": {
       "price": 0,
       "formattedPrice": "免费",
@@ -157002,12 +157396,12 @@
         }
       ]
     ],
-    "trackViewUrl": "https://apps.apple.com/cn/app/freaks-habit-tracker-streaks/id6766063893?uo=4",
+    "trackViewUrl": "https://apps.apple.com/cn/app/freaks-glow-up-habit-tracker/id6766063893?uo=4",
     "description": "Habits, calendar, journal, and notes, in one beautifully simple app. Watch your consistency score grow as you show up. Your data stays on your device, always. Whether you're trying to build a routine, stay disciplined, or just show up every day, Freaks gives you a simple system that works. Why use Freaks? Track your daily habits Build and maintain streaks See your overall progress through a consistency score. It grows as you do. See your habits, simply draw, and write micro entries all in one Calendar. Write whatever you want in personal Notes section. Save backups locally to your device and restore them whenever you need. Freaks is designed for people who want to stay consistent. No complicated systems. No noise. Consistency isn’t about being perfect. It’s about showing up every day. Privacy Policy: https://freaks.pro/privacy Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
     "fullDescription": "Habits, calendar, journal, and notes, in one beautifully simple app. Watch your consistency score grow as you show up. Your data stays on your device, always. Whether you're trying to build a routine, stay disciplined, or just show up every day, Freaks gives you a simple system that works. Why use Freaks? Track your daily habits Build and maintain streaks See your overall progress through a consistency score. It grows as you do. See your habits, simply draw, and write micro entries all in one Calendar. Write whatever you want in personal Notes section. Save backups locally to your device and restore them whenever you need. Freaks is designed for people who want to stay consistent. No complicated systems. No noise. Consistency isn’t about being perfect. It’s about showing up every day. Privacy Policy: https://freaks.pro/privacy Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
     "summaryDescription": "Habits, calendar, journal, and notes, in one beautifully simple app. Watch your consistency score grow as you show up. Your data stays on your device, always. Whether you're trying to build a routine, stay disciplined, or just show up every day, Freaks gives you a simple system that works. Why use Freaks? Track your daily habits Build and maintain streaks See your overall progress through a consistency score. It grows as you do. See your habits, simply draw, and write micro entries all in one Calendar. Write whatever you want in personal Notes section. Save backups locally to your device and restore them whenever you need. Freaks is designed for people who want to stay consistent. No complicated systems. No noise. Consistency isn’t about being perfect. It’s about showing up every day. Privacy Policy: https://freaks.pro/privacy Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/cd/f9/f1cdf91b-2330-2ad5-60c8-0136c0ad4663/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/cd/f9/f1cdf91b-2330-2ad5-60c8-0136c0ad4663/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7b/ce/45/7bce452d-2354-e1fa-ab0a-134decd8f9f6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7b/ce/45/7bce452d-2354-e1fa-ab0a-134decd8f9f6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
     "sellerName": "Aarya Rokade",
     "artistName": "Aarya Rokade",
     "screenshotUrls": [
@@ -160036,13 +160430,25 @@
     "trackName": "debtMe",
     "maxPriceInfo": {
       "price": 0,
-      "formattedPrice": "免费"
+      "formattedPrice": "免费",
+      "DebtMe Premium": "¥98.00"
     },
     "minPriceInfo": {
       "price": 0,
-      "formattedPrice": "免费"
+      "formattedPrice": "免费",
+      "DebtMe Premium": "¥98.00"
     },
     "history": [
+      [
+        {
+          "timestamp": 1796421791468,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {
+            "DebtMe Premium": "¥98.00"
+          }
+        }
+      ],
       [
         {
           "timestamp": 1780714325400,
@@ -165300,8 +165706,8 @@
     "description": "TreeNotes 是一款简洁美观的笔记应用，让你像一棵树那样整理思绪。 通过添加子笔记把大想法拆分成小想法，再展开或收起分支，专注于重要内容。把相关笔记归入彩色看板，只需简单拖动即可重新排列一切。 功能 树状结构笔记——添加子笔记来构建大纲 展开和收起分支，保持专注 彩色看板，按主题归类你的笔记 拖动即可重新排序笔记和看板 滑动删除，一键撤销 完全离线运行——笔记只保存在你的设备上 浅色与深色模式 简洁、无干扰的设计 无论是规划项目、做学习笔记、构思想法，还是创建嵌套待办清单，TreeNotes 都能让你的思路清晰有序。 立即下载 TreeNotes，今天就开始整理你的想法。",
     "fullDescription": "TreeNotes 是一款简洁美观的笔记应用，让你像一棵树那样整理思绪。 通过添加子笔记把大想法拆分成小想法，再展开或收起分支，专注于重要内容。把相关笔记归入彩色看板，只需简单拖动即可重新排列一切。 功能 树状结构笔记——添加子笔记来构建大纲 展开和收起分支，保持专注 彩色看板，按主题归类你的笔记 拖动即可重新排序笔记和看板 滑动删除，一键撤销 完全离线运行——笔记只保存在你的设备上 浅色与深色模式 简洁、无干扰的设计 无论是规划项目、做学习笔记、构思想法，还是创建嵌套待办清单，TreeNotes 都能让你的思路清晰有序。 立即下载 TreeNotes，今天就开始整理你的想法。",
     "summaryDescription": "TreeNotes 是一款简洁美观的笔记应用，让你像一棵树那样整理思绪。 通过添加子笔记把大想法拆分成小想法，再展开或收起分支，专注于重要内容。把相关笔记归入彩色看板，只需简单拖动即可重新排列一切。 功能 树状结构笔记——添加子笔记来构建大纲 展开和收起分支，保持专注 彩色看板，按主题归类你的笔记 拖动即可重新排序笔记和看板 滑动删除，一键撤销 完全离线运行——笔记只保存在你的设备上 浅色与深色模式 简洁、无干扰的设计 无论是规划项目、做学习笔记、构思想法，还是创建嵌套待办清单，TreeNotes 都能让你的思路清晰有序。 立即下载 TreeNotes，今天就开始整理你的想法。",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0c/d1/e5/0cd1e5a8-c2f4-0778-6325-9b3efc9c243f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0c/d1/e5/0cd1e5a8-c2f4-0778-6325-9b3efc9c243f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/8c/4b/0a8c4b97-0ec0-4996-e3e4-aa72132a3372/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/8c/4b/0a8c4b97-0ec0-4996-e3e4-aa72132a3372/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "sellerName": "seiya kawano",
     "artistName": "Seiya.k",
     "screenshotUrls": [
@@ -169729,7 +170135,7 @@
     "fullDescription": "一键开始录音，实现音频转文字功能。 音频转录、无限标签管理、多种排序选项、深色和浅色模式切换、通知以及生物识别认证全部包含。 ■ 音频转录 没有时间限制。随意录制并快速将数据转录为文字 ■ 一键转录 一键开始录音，停止后立即开始转录 ■ 无限标签管理 按类别创建无限标签，实现高效管理 ■ 通知功能 在指定时间发送自定义消息通知 ■ 灵活排序 丰富的排序选项，包括拖放、创建日期、字母顺序等 ■ 丰富的主题设置 使用各种颜色主题自由定制，匹配您的喜好 ■ 生物识别认证 通过生物识别认证增强应用安全性 ■ 标签备注 为任何标签添加自定义备注 ■ 深色模式支持 在跟随系统、浅色和深色模式之间自由切换 ■ 无需登录 无需任何登录即可立即使用 ■ 最高安全级别 转录数据安全存储在您的设备中 无需密码输入或存储 ■ 快速支持 出现问题时我们提供快速支持 请随时联系我们 info@naokiotsu.com ■ 隐私政策 https://naokiotsu.com/privacy-policy ■ 服务条款 https://naokiotsu.com/term-of-use",
     "summaryDescription": "一键开始录音，实现音频转文字功能。 音频转录、无限标签管理、多种排序选项、深色和浅色模式切换、通知以及生物识别认证全部包含。 ■ 音频转录 没有时间限制。随意录制并快速将数据转录为文字 ■ 一键转录 一键开始录音，停止后立即开始转录 ■ 无限标签管理 按类别创建无限标签，实现高效管理 ■ 通知功能 在指定时间发送自定义消息通知 ■ 灵活排序 丰富的排序选项，包括拖放、创建日期、字母顺序等 ■ 丰富的主题设置 使用各种颜色主题自由定制，匹配您的喜好 ■ 生物识别认证 通过生物识别认证增强应用安全性 ■ 标签备注 为任何标签添加自定义备注 ■ 深色模式支持 在跟随系统、浅色和深色模式之间自由切换 ■ 无需登录 无需任何登录即可立即使用 ■ 最高安全级别 转录数据安全存储在您的设备中 无需密码输入或存储 ■ 快速支持 出现问题时我们提供快速支持 请随时联系我们 info@naokiotsu.com ■ 隐私政策 https://naokiotsu.com/privacy-policy ■ 服务条款 https://naokiotsu.com/term-of-use",
     "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/70/fd/1b/70fd1b11-7446-52f0-ca59-b4cb73fb3484/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/70/fd/1b/70fd1b11-7446-52f0-ca59-b4cb73fb3484/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/18/59/b2/1859b2b1-9576-cee4-d883-4a5058da88b6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
     "sellerName": "Naoki Otsu",
     "artistName": "naoki otsu",
     "screenshotUrls": [
@@ -175425,8 +175831,8 @@
     "description": "Styrka is a clean, no-nonsense workout tracker built for people who just want to log their lifts and get back to training. Most workout apps are filled with subscriptions, social features, and unnecessary complexity. Styrka is different. Styrka is a fast, minimalist gym tracker designed to help you log workouts in seconds, track your progress, and stay consistent. Whether you're following Push Pull Legs, Upper/Lower, Full Body, or your own routine, Styrka keeps the focus on training—not on the app. TRACK EVERY WORKOUT Log your sets, reps, weight, RPE/RIR, rest times, and notes with an interface designed to stay out of your way. Over 100 built-in exercises Create unlimited custom exercises Bodyweight exercises like Pull-Ups and Dips Timed exercises like Planks and Running Edit workouts anytime Track unilateral exercises separately Workout streaks and training history TRAIN SMARTER Progressive overload is easier when your previous workouts are always available. Automatically pre-filled sets from your latest workout Smart weight progression suggestions Personal records Workout templates Custom progression settings Repeat recent workouts Weekly and monthly insights SEE YOUR PROGRESS Visualize your strength improvements over time. Exercise progress charts Weekly training volume Most improved exercises Body weight tracking Goal weight tracking Training statistics and trends APPLE WATCH & APPLE HEALTH Take your workouts with you. Log workouts directly from Apple Watch Live Activities & Dynamic Island rest timer Sync workouts to Apple Health Count workouts toward your Activity Rings Automatic iCloud sync across devices DESIGNED TO STAY OUT OF YOUR WAY No account. No subscriptions. No ads. No unnecessary features. Your workout data stays on your device and syncs securely through iCloud. Open the app, start lifting, and get back to training. Built by someone who lifts.",
     "fullDescription": "Styrka is a clean, no-nonsense workout tracker built for people who just want to log their lifts and get back to training. Most workout apps are filled with subscriptions, social features, and unnecessary complexity. Styrka is different. Styrka is a fast, minimalist gym tracker designed to help you log workouts in seconds, track your progress, and stay consistent. Whether you're following Push Pull Legs, Upper/Lower, Full Body, or your own routine, Styrka keeps the focus on training—not on the app. TRACK EVERY WORKOUT Log your sets, reps, weight, RPE/RIR, rest times, and notes with an interface designed to stay out of your way. Over 100 built-in exercises Create unlimited custom exercises Bodyweight exercises like Pull-Ups and Dips Timed exercises like Planks and Running Edit workouts anytime Track unilateral exercises separately Workout streaks and training history TRAIN SMARTER Progressive overload is easier when your previous workouts are always available. Automatically pre-filled sets from your latest workout Smart weight progression suggestions Personal records Workout templates Custom progression settings Repeat recent workouts Weekly and monthly insights SEE YOUR PROGRESS Visualize your strength improvements over time. Exercise progress charts Weekly training volume Most improved exercises Body weight tracking Goal weight tracking Training statistics and trends APPLE WATCH & APPLE HEALTH Take your workouts with you. Log workouts directly from Apple Watch Live Activities & Dynamic Island rest timer Sync workouts to Apple Health Count workouts toward your Activity Rings Automatic iCloud sync across devices DESIGNED TO STAY OUT OF YOUR WAY No account. No subscriptions. No ads. No unnecessary features. Your workout data stays on your device and syncs securely through iCloud. Open the app, start lifting, and get back to training. Built by someone who lifts.",
     "summaryDescription": "Styrka is a clean, no-nonsense workout tracker built for people who just want to log their lifts and get back to training. Most workout apps are filled with subscriptions, social features, and unnecessary complexity. Styrka is different. Styrka is a fast, minimalist gym tracker designed to help you log workouts in seconds, track your progress, and stay consistent. Whether you're following Push Pull Legs, Upper/Lower, Full Body, or your own routine, Styrka keeps the focus on training—not on the app. TRACK EVERY WORKOUT Log your sets, reps, weight, RPE/RIR, rest times, and notes with an interface designed to stay out of your way. Over 100 built-in exercises Create unlimited custom exercises Bodyweight exercises like Pull-Ups and Dips Timed exercises like Planks and Running Edit workouts anytime Track unilateral exercises separately Workout streaks and training history TRAIN SMARTER Progressive overload is easier when your previous workouts are always available. Automatically pre-filled sets from your latest workout Smart weight progression suggestions Personal records Workout templates Custom progression settings Repeat recent workouts Weekly and monthly insights SEE YOUR PROGRESS Visualize your strength improvements over time. Exercise progress charts Weekly training volume Most improved exercises Body weight tracking Goal weight tracking Training statistics and trends APPLE WATCH & APPLE HEALTH Take your workouts with you. Log workouts directly from Apple Watch Live Activities & Dynamic Island rest timer Sync workouts to Apple Health Count workouts toward your Activity Rings Automatic iCloud sync across devices DESIGNED TO STAY OUT OF YOUR WAY No account. No subscriptions. No ads. No unnecessary features. Your workout data stays on your device and syncs securely through iCloud. Open the app, start lifting, and get back to training. Built by someone who lifts.",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/70/72/bb/7072bbdf-7ac7-efb0-46f2-9c8c60959996/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/70/72/bb/7072bbdf-7ac7-efb0-46f2-9c8c60959996/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/16/06/06160652-568f-ca39-3413-8484ad48d43e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/16/06/06160652-568f-ca39-3413-8484ad48d43e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
     "sellerName": "Miki Piispanen",
     "artistName": "Miki Piispanen",
     "screenshotUrls": [
@@ -186369,11 +186775,11 @@
       ]
     ],
     "trackViewUrl": "https://apps.apple.com/cn/app/my-accounts-and-expenses/id6462817055?uo=4",
-    "description": "“我的账户与支出”是一款适用于 iPhone 和 iPad 的个人记账、预算管理与支出管理应用。记录每笔收支，了解资金去向，轻松管理个人或家庭预算。 快速记录收入与支出，管理多个账户，制定月度预算，设置付款提醒并预测未来余额。无论您想控制日常开销、整理家庭账目、规划待付账单，还是养成储蓄习惯，“我的账户与支出”都能为您提供简单、实用且注重隐私的资金管理工具。 无广告。无追踪。无需注册账户。无订阅。 主要功能 快速记录支出与收入 几秒钟即可添加一笔交易，按账户、类别、日期和类型整理。清晰管理支出、收入、转账和定期交易。 月度预算管理 按类别创建月度预算并随时查看进度。掌握已花金额、剩余预算和需要调整的支出，帮助个人或家庭按计划消费。 账单、付款提醒与日历 通过内置日历查看待付账单、定期支出、收入和付款日期。提前安排资金，避免错过重要付款。 余额预测 根据计划中的收入、支出和账单预测未来账户余额。在做出财务决定前，清楚了解预计可用金额。 报告与分析 通过清晰的图表与汇总查看资金去向。按类别、账户和时段分析支出，发现消费趋势，改善预算与家庭财务管理。 账户与类别 将现金、银行账户、信用卡、储蓄和其他账户统一管理。根据个人、家庭或小型企业的财务习惯自定义类别。 私密又安全 您的财务数据始终归您所有。数据保存在设备本地，仅在您选择同步时才会保存到您自己的 OneDrive 账户。无第三方追踪，也不强制使用云端账户。 跨平台同步 通过 OneDrive 在 iPhone、iPad、Android、Windows 和 macOS 之间同步数据。可离线使用，恢复联网后再行同步。 为什么选择“我的账户与支出” 许多理财应用过于复杂、强制注册账户，或包含不需要的服务。“我的账户与支出”专为需要可靠、私密且易用的记账本、预算工具和账户管理应用的用户打造。 无需注册 无广告，无第三方追踪 无订阅 可离线使用 预算管理、支出追踪、付款提醒 余额预测和财务报告 适合个人、家庭与小型业务管理 多语言支持 让资金管理更简单、更清晰。 立即下载“我的账户与支出”，轻松管理预算、支出、账单和个人财务。",
-    "fullDescription": "“我的账户与支出”是一款适用于 iPhone 和 iPad 的个人记账、预算管理与支出管理应用。记录每笔收支，了解资金去向，轻松管理个人或家庭预算。 快速记录收入与支出，管理多个账户，制定月度预算，设置付款提醒并预测未来余额。无论您想控制日常开销、整理家庭账目、规划待付账单，还是养成储蓄习惯，“我的账户与支出”都能为您提供简单、实用且注重隐私的资金管理工具。 无广告。无追踪。无需注册账户。无订阅。 主要功能 快速记录支出与收入 几秒钟即可添加一笔交易，按账户、类别、日期和类型整理。清晰管理支出、收入、转账和定期交易。 月度预算管理 按类别创建月度预算并随时查看进度。掌握已花金额、剩余预算和需要调整的支出，帮助个人或家庭按计划消费。 账单、付款提醒与日历 通过内置日历查看待付账单、定期支出、收入和付款日期。提前安排资金，避免错过重要付款。 余额预测 根据计划中的收入、支出和账单预测未来账户余额。在做出财务决定前，清楚了解预计可用金额。 报告与分析 通过清晰的图表与汇总查看资金去向。按类别、账户和时段分析支出，发现消费趋势，改善预算与家庭财务管理。 账户与类别 将现金、银行账户、信用卡、储蓄和其他账户统一管理。根据个人、家庭或小型企业的财务习惯自定义类别。 私密又安全 您的财务数据始终归您所有。数据保存在设备本地，仅在您选择同步时才会保存到您自己的 OneDrive 账户。无第三方追踪，也不强制使用云端账户。 跨平台同步 通过 OneDrive 在 iPhone、iPad、Android、Windows 和 macOS 之间同步数据。可离线使用，恢复联网后再行同步。 为什么选择“我的账户与支出” 许多理财应用过于复杂、强制注册账户，或包含不需要的服务。“我的账户与支出”专为需要可靠、私密且易用的记账本、预算工具和账户管理应用的用户打造。 无需注册 无广告，无第三方追踪 无订阅 可离线使用 预算管理、支出追踪、付款提醒 余额预测和财务报告 适合个人、家庭与小型业务管理 多语言支持 让资金管理更简单、更清晰。 立即下载“我的账户与支出”，轻松管理预算、支出、账单和个人财务。",
-    "summaryDescription": "“我的账户与支出”是一款适用于 iPhone 和 iPad 的个人记账、预算管理与支出管理应用。记录每笔收支，了解资金去向，轻松管理个人或家庭预算。 快速记录收入与支出，管理多个账户，制定月度预算，设置付款提醒并预测未来余额。无论您想控制日常开销、整理家庭账目、规划待付账单，还是养成储蓄习惯，“我的账户与支出”都能为您提供简单、实用且注重隐私的资金管理工具。 无广告。无追踪。无需注册账户。无订阅。 主要功能 快速记录支出与收入 几秒钟即可添加一笔交易，按账户、类别、日期和类型整理。清晰管理支出、收入、转账和定期交易。 月度预算管理 按类别创建月度预算并随时查看进度。掌握已花金额、剩余预算和需要调整的支出，帮助个人或家庭按计划消费。 账单、付款提醒与日历 通过内置日历查看待付账单、定期支出、收入和付款日期。提前安排资金，避免错过重要付款。 余额预测 根据计划中的收入、支出和账单预测未来账户余额。在做出财务决定前，清楚了解预计可用金额。 报告与分析 通过清晰的图表与汇总查看资金去向。按类别、账户和时段分析支出，发现消费趋势，改善预算与家庭财务管理。 账户与类别 将现金、银行账户、信用卡、储蓄和其他账户统一管理。根据个人、家庭或小型企业的财务习惯自定义类别。 私密又安全 您的财务数据始终归您所有。数据保存在设备本地，仅在您选择同步时才会保存到您自己的 OneDrive 账户。无第三方追踪，也不强制使用云端账户。 跨平台同步 通过 OneDrive 在 iPhone、iPad、Android、Windows 和 macOS 之间同步数据。可离线使用，恢复联网后再行同步。 为什么选择“我的账户与支出” 许多理财应用过于复杂、强制注册账户，或包含不需要的服务。“我的账户与支出”专为需要可靠、私密且易用的记账本、预算工具和账户管理应用的用户打造。 无需注册 无广告，无第三方追踪 无订阅 可离线使用 预算管理、支出追踪、付款提醒 余额预测和财务报告 适合个人、家庭与小型业务管理 多语言支持 让资金管理更简单、更清晰。 立即下载“我的账户与支出”，轻松管理预算、支出、账单和个人财务。",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/b9/ff/a9b9ffff-668e-40d1-2e8d-06953598f910/appicon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/b9/ff/a9b9ffff-668e-40d1-2e8d-06953598f910/appicon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+    "description": "“我的账户与支出”是一款适用于 iPhone 和 iPad 的个人记账、预算管理与支出管理应用。记录每笔收支，了解资金去向，轻松管理个人或家庭预算。 快速记录收入与支出，管理多个账户，制定月度预算，设置付款提醒并预测未来余额。无论您想控制日常开销、整理家庭账目、规划待付账单，还是养成储蓄习惯，“我的账户与支出”都能为您提供简单、实用且注重隐私的资金管理工具。 免费开始使用，无广告、无订阅。免费方案的部分功能有限制，可选择购买以获得更多功能。 主要功能 快速记录支出与收入 几秒钟即可添加一笔交易，按账户、类别、日期和类型整理。清晰管理支出、收入、转账和定期交易。 月度预算管理 按类别创建月度预算并随时查看进度。掌握已花金额、剩余预算和需要调整的支出，帮助个人或家庭按计划消费。 账单、付款提醒与日历 通过内置日历查看待付账单、定期支出、收入和付款日期。提前安排资金，避免错过重要付款。 余额预测 根据计划中的收入、支出和账单预测未来账户余额。在做出财务决定前，清楚了解预计可用金额。 报告与分析 通过清晰的图表与汇总查看资金去向。按类别、账户和时段分析支出，发现消费趋势，改善预算与家庭财务管理。 账户与类别 将现金、银行账户、信用卡、储蓄和其他账户统一管理。根据个人、家庭或小型企业的财务习惯自定义类别。 私密又安全 财务数据保存在设备本地；如果选择同步，也会保存到您自己的 OneDrive 或 Google Drive 账户。使用应用无需云端账户。 跨平台同步 通过 OneDrive 或 Google Drive 在 iPhone、iPad、Android、Windows 和 macOS 之间同步数据。可离线使用，恢复联网后再行同步。 为什么选择“我的账户与支出” 许多理财应用过于复杂、强制注册账户，或包含不需要的服务。“我的账户与支出”专为需要可靠、私密且易用的记账本、预算工具和账户管理应用的用户打造。 无需注册 无广告 无订阅 可离线使用 预算管理、支出追踪、付款提醒 余额预测和财务报告 适合个人、家庭与小型业务管理 多语言支持 让资金管理更简单、更清晰。 立即下载“我的账户与支出”，轻松管理预算、支出、账单和个人财务。",
+    "fullDescription": "“我的账户与支出”是一款适用于 iPhone 和 iPad 的个人记账、预算管理与支出管理应用。记录每笔收支，了解资金去向，轻松管理个人或家庭预算。 快速记录收入与支出，管理多个账户，制定月度预算，设置付款提醒并预测未来余额。无论您想控制日常开销、整理家庭账目、规划待付账单，还是养成储蓄习惯，“我的账户与支出”都能为您提供简单、实用且注重隐私的资金管理工具。 免费开始使用，无广告、无订阅。免费方案的部分功能有限制，可选择购买以获得更多功能。 主要功能 快速记录支出与收入 几秒钟即可添加一笔交易，按账户、类别、日期和类型整理。清晰管理支出、收入、转账和定期交易。 月度预算管理 按类别创建月度预算并随时查看进度。掌握已花金额、剩余预算和需要调整的支出，帮助个人或家庭按计划消费。 账单、付款提醒与日历 通过内置日历查看待付账单、定期支出、收入和付款日期。提前安排资金，避免错过重要付款。 余额预测 根据计划中的收入、支出和账单预测未来账户余额。在做出财务决定前，清楚了解预计可用金额。 报告与分析 通过清晰的图表与汇总查看资金去向。按类别、账户和时段分析支出，发现消费趋势，改善预算与家庭财务管理。 账户与类别 将现金、银行账户、信用卡、储蓄和其他账户统一管理。根据个人、家庭或小型企业的财务习惯自定义类别。 私密又安全 财务数据保存在设备本地；如果选择同步，也会保存到您自己的 OneDrive 或 Google Drive 账户。使用应用无需云端账户。 跨平台同步 通过 OneDrive 或 Google Drive 在 iPhone、iPad、Android、Windows 和 macOS 之间同步数据。可离线使用，恢复联网后再行同步。 为什么选择“我的账户与支出” 许多理财应用过于复杂、强制注册账户，或包含不需要的服务。“我的账户与支出”专为需要可靠、私密且易用的记账本、预算工具和账户管理应用的用户打造。 无需注册 无广告 无订阅 可离线使用 预算管理、支出追踪、付款提醒 余额预测和财务报告 适合个人、家庭与小型业务管理 多语言支持 让资金管理更简单、更清晰。 立即下载“我的账户与支出”，轻松管理预算、支出、账单和个人财务。",
+    "summaryDescription": "“我的账户与支出”是一款适用于 iPhone 和 iPad 的个人记账、预算管理与支出管理应用。记录每笔收支，了解资金去向，轻松管理个人或家庭预算。 快速记录收入与支出，管理多个账户，制定月度预算，设置付款提醒并预测未来余额。无论您想控制日常开销、整理家庭账目、规划待付账单，还是养成储蓄习惯，“我的账户与支出”都能为您提供简单、实用且注重隐私的资金管理工具。 免费开始使用，无广告、无订阅。免费方案的部分功能有限制，可选择购买以获得更多功能。 主要功能 快速记录支出与收入 几秒钟即可添加一笔交易，按账户、类别、日期和类型整理。清晰管理支出、收入、转账和定期交易。 月度预算管理 按类别创建月度预算并随时查看进度。掌握已花金额、剩余预算和需要调整的支出，帮助个人或家庭按计划消费。 账单、付款提醒与日历 通过内置日历查看待付账单、定期支出、收入和付款日期。提前安排资金，避免错过重要付款。 余额预测 根据计划中的收入、支出和账单预测未来账户余额。在做出财务决定前，清楚了解预计可用金额。 报告与分析 通过清晰的图表与汇总查看资金去向。按类别、账户和时段分析支出，发现消费趋势，改善预算与家庭财务管理。 账户与类别 将现金、银行账户、信用卡、储蓄和其他账户统一管理。根据个人、家庭或小型企业的财务习惯自定义类别。 私密又安全 财务数据保存在设备本地；如果选择同步，也会保存到您自己的 OneDrive 或 Google Drive 账户。使用应用无需云端账户。 跨平台同步 通过 OneDrive 或 Google Drive 在 iPhone、iPad、Android、Windows 和 macOS 之间同步数据。可离线使用，恢复联网后再行同步。 为什么选择“我的账户与支出” 许多理财应用过于复杂、强制注册账户，或包含不需要的服务。“我的账户与支出”专为需要可靠、私密且易用的记账本、预算工具和账户管理应用的用户打造。 无需注册 无广告 无订阅 可离线使用 预算管理、支出追踪、付款提醒 余额预测和财务报告 适合个人、家庭与小型业务管理 多语言支持 让资金管理更简单、更清晰。 立即下载“我的账户与支出”，轻松管理预算、支出、账单和个人财务。",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/db/3f/86db3f08-217d-3084-a991-aba2a4a2a20b/appicon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/db/3f/86db3f08-217d-3084-a991-aba2a4a2a20b/appicon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
     "sellerName": "Diego Roses",
     "artistName": "Diego Roses",
     "screenshotUrls": [
@@ -188521,6 +188927,14 @@
     "history": [
       [
         {
+          "timestamp": 1796421791468,
+          "price": 38,
+          "formattedPrice": "¥38.00",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1796341922662,
           "price": 8,
           "formattedPrice": "¥8.00",
@@ -189873,8 +190287,8 @@
     "description": "BudgetGoal 帮你围绕目标规划资金，而不只是记录支出。 设定储蓄目标，添加收入和支出，即可查看两次发薪日之间今天能安心支出的金额。购买前还可以了解这笔消费可能对目标产生的影响。 直观跟踪进度，使用每日支出指引，并通过主屏幕小组件随时查看计划。 无需关联银行或注册账户。你的财务数据仅保存在设备本地。",
     "fullDescription": "BudgetGoal 帮你围绕目标规划资金，而不只是记录支出。 设定储蓄目标，添加收入和支出，即可查看两次发薪日之间今天能安心支出的金额。购买前还可以了解这笔消费可能对目标产生的影响。 直观跟踪进度，使用每日支出指引，并通过主屏幕小组件随时查看计划。 无需关联银行或注册账户。你的财务数据仅保存在设备本地。",
     "summaryDescription": "BudgetGoal 帮你围绕目标规划资金，而不只是记录支出。 设定储蓄目标，添加收入和支出，即可查看两次发薪日之间今天能安心支出的金额。购买前还可以了解这笔消费可能对目标产生的影响。 直观跟踪进度，使用每日支出指引，并通过主屏幕小组件随时查看计划。 无需关联银行或注册账户。你的财务数据仅保存在设备本地。",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/18/be/b4/18beb480-c0ce-059a-1ad0-f09d0ffef840/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/18/be/b4/18beb480-c0ce-059a-1ad0-f09d0ffef840/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/11/40/f01140bf-e02b-f58b-7805-f2365e26cd32/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/11/40/f01140bf-e02b-f58b-7805-f2365e26cd32/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
     "sellerName": "Samie Syed",
     "artistName": "Samie Syed",
     "screenshotUrls": [
@@ -192790,6 +193204,14 @@
     "history": [
       [
         {
+          "timestamp": 1796421791468,
+          "price": 0,
+          "formattedPrice": "免费",
+          "inAppPurchases": {}
+        }
+      ],
+      [
+        {
           "timestamp": 1796341922662,
           "price": 8,
           "formattedPrice": "¥8.00",
@@ -192839,422 +193261,5 @@
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/3d/7e/f43d7ed9-b3f6-8091-0e8f-ac078653dcd5/screen-3.png/320x480bb.jpg"
     ],
     "_externalSourceFirstSeen": 1782323557498
-  },
-  "6780174482": {
-    "name": "数控快算-车床编程助手",
-    "trackName": "数控快算-车床编程助手",
-    "maxPriceInfo": {
-      "price": 1,
-      "formattedPrice": "¥1.00",
-      "专业版 · 永久买断": "¥228.00",
-      "专业版 · 年订阅": "¥128.00",
-      "专业版 · 月订阅": "¥38.00",
-      "专业版 · 周订阅": "¥9.90"
-    },
-    "minPriceInfo": {
-      "price": 1,
-      "formattedPrice": "¥1.00",
-      "专业版 · 永久买断": "¥228.00",
-      "专业版 · 年订阅": "¥128.00",
-      "专业版 · 月订阅": "¥38.00",
-      "专业版 · 周订阅": "¥9.90"
-    },
-    "history": [
-      [
-        {
-          "timestamp": 1782330186248,
-          "price": 1,
-          "formattedPrice": "¥1.00",
-          "inAppPurchases": {
-            "专业版 · 永久买断": "¥228.00",
-            "专业版 · 年订阅": "¥128.00",
-            "专业版 · 月订阅": "¥38.00",
-            "专业版 · 周订阅": "¥9.90"
-          }
-        }
-      ]
-    ],
-    "trackViewUrl": "https://apps.apple.com/cn/app/%E6%95%B0%E6%8E%A7%E5%BF%AB%E7%AE%97-%E8%BD%A6%E5%BA%8A%E7%BC%96%E7%A8%8B%E5%8A%A9%E6%89%8B/id6780174482?uo=4",
-    "description": "站在数控车床旁边，最耗时间的往往不是切削，而是查表、手算坐标、反复改程序。数控快算把车间高频计算和参考程序生成装进手机：输入参数即得结果，并可输出 G 代码与宏程序骨架，减少翻手册和重复编程。 【为什么用车床师傅都在用的计算方式】 纯离线：无需登录，车间无网也能算；数据保存在本机 18 种切点：外圆/内孔/外形常见结构，示意图 + 公式 + 坐标 + G 代码一步输出 刀尖补偿：支持刀尖半径 R 与 Z 向偏移，贴近真实编程 机床预设：Fanuc / 广数 / 凯恩帝 / 新代程序头，切换机床更快 一键复制：算完即抄，适合机床边快速录入 【切点计算】 角度接圆弧、圆弧接角度、台阶、锥面、内孔/外圆等 18 种场景；收藏常用模板，下次直接复用。 【螺纹与切槽】 公制粗牙/细牙自动查表，G92 / G76 程序生成 梯形 Tr、管螺纹 G/R、美制 UNC/UNF/UNEF、多头螺纹 外径槽 / 内孔槽 / 端面槽 G75；锥度支持起刀、退刀与 G 代码 【宏程序库】 G75 切槽、G83 啄钻、椭圆、抛物线、蜗杆、油槽、八字油槽、网纹、异形槽、G76 螺纹、G71/G70 轮廓粗精加工；参数可保存为「我的模板」。 【15 项工具箱】 锥度、公差配合、线速度/转速进给、三角函数、解三角形、对角、材料重量、粗糙度、刀尖方位、单位换算、切削功率估算、G/M 码速查等。 【记录与设置】 自动保存计算记录，支持筛选、复制；8 种界面语言；深色模式；专业版支持数据备份/恢复。 【专业版】 免费可用基础工具与公制三角螺纹 M、管螺纹 G。订阅或永久买断解锁切点、全部宏程序、G92/G76、备份、无限收藏等。价格以 App 内显示为准；订阅自动续费，可在 Apple ID → 订阅 中取消。购买即表示同意用户协议及内购说明。 【适合谁】 数控车工、调机师傅、编程员、机加工技师、小厂工艺负责人、职业院校与培训学员。 【重要说明】 本 App 输出参考值、参考程序骨架与计算结果，不连接机床、不下发程序、不控制设备。加工前请核对图纸、工艺卡、机床参数与安全规范，试切确认后再用于生产。 隐私政策：https://cy.xyysh.top/privacy/lathecalc 用户协议：https://cy.xyysh.top/terms/lathecalc 内购说明：https://cy.xyysh.top/iap/lathecalc 使用条款（EULA）：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/ 技术支持：通过 App Store 应用页面联系我们。",
-    "fullDescription": "站在数控车床旁边，最耗时间的往往不是切削，而是查表、手算坐标、反复改程序。数控快算把车间高频计算和参考程序生成装进手机：输入参数即得结果，并可输出 G 代码与宏程序骨架，减少翻手册和重复编程。 【为什么用车床师傅都在用的计算方式】 纯离线：无需登录，车间无网也能算；数据保存在本机 18 种切点：外圆/内孔/外形常见结构，示意图 + 公式 + 坐标 + G 代码一步输出 刀尖补偿：支持刀尖半径 R 与 Z 向偏移，贴近真实编程 机床预设：Fanuc / 广数 / 凯恩帝 / 新代程序头，切换机床更快 一键复制：算完即抄，适合机床边快速录入 【切点计算】 角度接圆弧、圆弧接角度、台阶、锥面、内孔/外圆等 18 种场景；收藏常用模板，下次直接复用。 【螺纹与切槽】 公制粗牙/细牙自动查表，G92 / G76 程序生成 梯形 Tr、管螺纹 G/R、美制 UNC/UNF/UNEF、多头螺纹 外径槽 / 内孔槽 / 端面槽 G75；锥度支持起刀、退刀与 G 代码 【宏程序库】 G75 切槽、G83 啄钻、椭圆、抛物线、蜗杆、油槽、八字油槽、网纹、异形槽、G76 螺纹、G71/G70 轮廓粗精加工；参数可保存为「我的模板」。 【15 项工具箱】 锥度、公差配合、线速度/转速进给、三角函数、解三角形、对角、材料重量、粗糙度、刀尖方位、单位换算、切削功率估算、G/M 码速查等。 【记录与设置】 自动保存计算记录，支持筛选、复制；8 种界面语言；深色模式；专业版支持数据备份/恢复。 【专业版】 免费可用基础工具与公制三角螺纹 M、管螺纹 G。订阅或永久买断解锁切点、全部宏程序、G92/G76、备份、无限收藏等。价格以 App 内显示为准；订阅自动续费，可在 Apple ID → 订阅 中取消。购买即表示同意用户协议及内购说明。 【适合谁】 数控车工、调机师傅、编程员、机加工技师、小厂工艺负责人、职业院校与培训学员。 【重要说明】 本 App 输出参考值、参考程序骨架与计算结果，不连接机床、不下发程序、不控制设备。加工前请核对图纸、工艺卡、机床参数与安全规范，试切确认后再用于生产。 隐私政策：https://cy.xyysh.top/privacy/lathecalc 用户协议：https://cy.xyysh.top/terms/lathecalc 内购说明：https://cy.xyysh.top/iap/lathecalc 使用条款（EULA）：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/ 技术支持：通过 App Store 应用页面联系我们。",
-    "summaryDescription": "站在数控车床旁边，最耗时间的往往不是切削，而是查表、手算坐标、反复改程序。数控快算把车间高频计算和参考程序生成装进手机：输入参数即得结果，并可输出 G 代码与宏程序骨架，减少翻手册和重复编程。 【为什么用车床师傅都在用的计算方式】 纯离线：无需登录，车间无网也能算；数据保存在本机 18 种切点：外圆/内孔/外形常见结构，示意图 + 公式 + 坐标 + G 代码一步输出 刀尖补偿：支持刀尖半径 R 与 Z 向偏移，贴近真实编程 机床预设：Fanuc / 广数 / 凯恩帝 / 新代程序头，切换机床更快 一键复制：算完即抄，适合机床边快速录入 【切点计算】 角度接圆弧、圆弧接角度、台阶、锥面、内孔/外圆等 18 种场景；收藏常用模板，下次直接复用。 【螺纹与切槽】 公制粗牙/细牙自动查表，G92 / G76 程序生成 梯形 Tr、管螺纹 G/R、美制 UNC/UNF/UNEF、多头螺纹 外径槽 / 内孔槽 / 端面槽 G75；锥度支持起刀、退刀与 G 代码 【宏程序库】 G75 切槽、G83 啄钻、椭圆、抛物线、蜗杆、油槽、八字油槽、网纹、异形槽、G76 螺纹、G71/G70 轮廓粗精加工；参数可保存为「我的模板」。 【15 项工具箱】 锥度、公差配合、线速度/转速进给、三角函数、解三角形、对角、材料重量、粗糙度、刀尖方位、单位换算、切削功率估算、G/M 码速查等。 【记录与设置】 自动保存计算记录，支持筛选、复制；8 种界面语言；深色模式；专业版支持数据备份/恢复。 【专业版】 免费可用基础工具与公制三角螺纹 M、管螺纹 G。订阅或永久买断解锁切点、全部宏程序、G92/G76、备份、无限收藏等。价格以 App 内显示为准；订阅自动续费，可在 Apple ID → 订阅 中取消。购买即表示同意用户协议及内购说明。 【适合谁】 数控车工、调机师傅、编程员、机加工技师、小厂工艺负责人、职业院校与培训学员。 【重要说明】 本 App 输出参考值、参考程序骨架与计算结果，不连接机床、不下发程序、不控制设备。加工前请核对图纸、工艺卡、机床参数与安全规范，试切确认后再用于生产。 隐私政策：https://cy.xyysh.top/privacy/lathecalc 用户协议：https://cy.xyysh.top/terms/lathecalc 内购说明：https://cy.xyysh.top/iap/lathecalc 使用条款（EULA）：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/ 技术支持：通过 App Store 应用页面联系我们。",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/75/3b/6e/753b6e04-489f-ba87-be33-a093670598cf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/75/3b/6e/753b6e04-489f-ba87-be33-a093670598cf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-    "sellerName": "紫红 李",
-    "artistName": "紫红 李",
-    "screenshotUrls": [
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/10/2a/ca102a22-38fc-908d-fcf6-1c74e0b5f7c6/07.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/12/41/8412411f-b7b7-ff67-3767-cf828f70fee8/09.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/88/d8/7488d8bc-80e9-4660-6d95-9da1e8b84363/01.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b0/66/6c/b0666cd7-7d55-184b-1939-741b1b50c8c0/03.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/43/e0/ec/43e0ec24-de40-777d-2c9c-78ee93c839c9/08.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/f1/6e/0ff16e14-477e-f0bb-cdd1-84bb1dc3f1ef/10.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/24/7a/4b247ae8-dabb-df48-14ab-26b2af8ca907/06.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/89/f1/5c/89f15c10-292d-26b9-c2ad-36d03e323f0e/02.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0d/2c/f3/0d2cf36a-d1c4-1e9e-bcf6-838870e1305d/04.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/76/0b/71760bbf-7aa5-a4a7-71bb-4beb86e01936/05.png/320x480bb.jpg"
-    ],
-    "ipadScreenshotUrls": [
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/e2/d1/32e2d1fd-b6d0-7f3d-dbb8-316c6b0be2ce/03.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0f/86/a8/0f86a861-f2d0-49cf-73d6-ef610be7cdfe/05.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cb/ec/ab/cbecabc3-dc1e-0fec-6457-4579558700d8/07.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b1/4e/63/b14e638e-d148-a681-df07-2ae3c78c65a8/08.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/28/e7/d5/28e7d512-5268-cf26-7405-cab573ab7d72/09.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/98/2a/f5/982af5d2-34fe-4c1e-aa47-74e242c92c2e/10.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/28/b3/00/28b300fa-7eb7-0b87-2303-8400c4d681e5/02.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e7/46/d2/e746d2bf-1c49-9d8c-0cf0-7d6ed0a5767b/06.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/0a/2e/c10a2e3a-1012-6474-2366-3c7b05e8ac20/04.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/04/7b/73/047b73fe-1112-7a62-fb31-12ae98855496/01.png/360x480bb.jpg"
-    ],
-    "_externalSourceFirstSeen": 1782330151297
-  },
-  "6756975674": {
-    "name": "SoundSentry",
-    "trackName": "SoundSentry",
-    "maxPriceInfo": {
-      "price": 38,
-      "formattedPrice": "¥38.00"
-    },
-    "minPriceInfo": {
-      "price": 15,
-      "formattedPrice": "¥15.00"
-    },
-    "history": [
-      [
-        {
-          "timestamp": 1783619650181,
-          "price": 38,
-          "formattedPrice": "¥38.00",
-          "inAppPurchases": {}
-        }
-      ],
-      [
-        {
-          "timestamp": 1782336108398,
-          "price": 15,
-          "formattedPrice": "¥15.00",
-          "inAppPurchases": {}
-        }
-      ]
-    ],
-    "trackViewUrl": "https://apps.apple.com/cn/app/soundsentry/id6756975674?uo=4",
-    "description": "专注时，让关键声音“主动找你”。 SoundSentry 会在后台监听环境音（需麦克风权限），并使用 iOS 的声音分析能力识别常见声音类别。当检测到你关心的声音（如婴儿哭声、宠物叫声、敲门声等）时，立即发送本地推送通知，帮助你在不摘耳机的情况下也能掌握家中状态。 适用场景 在家办公/学习：戴着降噪耳机也能收到提醒 婴儿看护：关注哭声、尖叫等提示 宠物看护：留意狗叫、异常动静 居家安全：敲门/警报等事件提醒 核心功能 选择你关心的声音类型：如婴儿哭声、狗叫、敲门等（具体可用类型以系统支持为准） 本地通知提醒：识别到目标声音后即时通知 隐私优先：默认在设备本地分析处理（不需要你训练模型） 权限说明 麦克风：用于监听环境音并进行声音识别 通知：用于在识别到目标声音后提醒你 （SoundSentry 不需要创建账号即可使用。） 免责声明：声音识别结果受环境噪声、距离、设备摆放等影响，建议在目标房间/区域内合理放置设备以获得更稳定效果。",
-    "fullDescription": "专注时，让关键声音“主动找你”。 SoundSentry 会在后台监听环境音（需麦克风权限），并使用 iOS 的声音分析能力识别常见声音类别。当检测到你关心的声音（如婴儿哭声、宠物叫声、敲门声等）时，立即发送本地推送通知，帮助你在不摘耳机的情况下也能掌握家中状态。 适用场景 在家办公/学习：戴着降噪耳机也能收到提醒 婴儿看护：关注哭声、尖叫等提示 宠物看护：留意狗叫、异常动静 居家安全：敲门/警报等事件提醒 核心功能 选择你关心的声音类型：如婴儿哭声、狗叫、敲门等（具体可用类型以系统支持为准） 本地通知提醒：识别到目标声音后即时通知 隐私优先：默认在设备本地分析处理（不需要你训练模型） 权限说明 麦克风：用于监听环境音并进行声音识别 通知：用于在识别到目标声音后提醒你 （SoundSentry 不需要创建账号即可使用。） 免责声明：声音识别结果受环境噪声、距离、设备摆放等影响，建议在目标房间/区域内合理放置设备以获得更稳定效果。",
-    "summaryDescription": "专注时，让关键声音“主动找你”。 SoundSentry 会在后台监听环境音（需麦克风权限），并使用 iOS 的声音分析能力识别常见声音类别。当检测到你关心的声音（如婴儿哭声、宠物叫声、敲门声等）时，立即发送本地推送通知，帮助你在不摘耳机的情况下也能掌握家中状态。 适用场景 在家办公/学习：戴着降噪耳机也能收到提醒 婴儿看护：关注哭声、尖叫等提示 宠物看护：留意狗叫、异常动静 居家安全：敲门/警报等事件提醒 核心功能 选择你关心的声音类型：如婴儿哭声、狗叫、敲门等（具体可用类型以系统支持为准） 本地通知提醒：识别到目标声音后即时通知 隐私优先：默认在设备本地分析处理（不需要你训练模型） 权限说明 麦克风：用于监听环境音并进行声音识别 通知：用于在识别到目标声音后提醒你 （SoundSentry 不需要创建账号即可使用。） 免责声明：声音识别结果受环境噪声、距离、设备摆放等影响，建议在目标房间/区域内合理放置设备以获得更稳定效果。",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/08/38/9e/08389ef8-25a1-c230-fee2-1791be0f0c9a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/08/38/9e/08389ef8-25a1-c230-fee2-1791be0f0c9a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-    "sellerName": "Kai Chen",
-    "artistName": "Kai Chen",
-    "screenshotUrls": [
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/0f/d7/b80fd74e-5f7b-9246-6039-74255b9a9771/IMG_9428.PNG/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/ef/dd/58efddae-1b1f-3222-91ad-e6ee4fe00c80/IMG_9429.PNG/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e9/c5/06/e9c50682-20ff-81bf-ca18-7c2d11eabb47/IMG_9AEEF33E1FAD-1.jpeg/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ff/24/30/ff2430c0-4650-4058-9057-89809c9d6d4f/IMG_9430.PNG/320x480bb.jpg"
-    ],
-    "_externalSourceFirstSeen": 1782336078689
-  },
-  "6780750207": {
-    "name": "纪年速查-年号干支换算2026",
-    "trackName": "纪年速查-年号干支换算2026",
-    "maxPriceInfo": {
-      "price": 3,
-      "formattedPrice": "¥3.00"
-    },
-    "minPriceInfo": {
-      "price": 1,
-      "formattedPrice": "¥1.00"
-    },
-    "history": [
-      [
-        {
-          "timestamp": 1783693075085,
-          "price": 1,
-          "formattedPrice": "¥1.00",
-          "inAppPurchases": {}
-        }
-      ],
-      [
-        {
-          "timestamp": 1782342198283,
-          "price": 3,
-          "formattedPrice": "¥3.00",
-          "inAppPurchases": {}
-        }
-      ]
-    ],
-    "trackViewUrl": "https://apps.apple.com/cn/app/%E7%BA%AA%E5%B9%B4%E9%80%9F%E6%9F%A5-%E5%B9%B4%E5%8F%B7%E5%B9%B2%E6%94%AF%E6%8D%A2%E7%AE%972026/id6780750207?uo=4",
-    "description": "纪年速查是一款面向古籍阅读、历史读书笔记和资料整理场景的离线参考工具，帮助用户快速看懂书中出现的年号、干支、朝代与公元年份。 核心功能： 1. 年号与公元互查：输入年号、皇帝、朝代或公元年份，快速定位对应年份范围。 2. 干支纪年换算：支持公元年份与干支年份互转，减少查表时间。 3. 朝代时间轴：按朝代浏览帝王、年号、起止年份，适合阅读时随手核对。 4. 阅读摘记卡：把查询结果保存为本地摘记，附书名、页码和备注。 5. 易混年份提醒：对跨年号、改元年份、同名年号进行提示，降低误记风险。 6. 本地收藏与搜索：常查条目可收藏，所有数据离线保存。 应用无需登录、无需联网、不收集个人数据，适合学生、历史读者、古籍爱好者和写作资料整理者一次性购买使用。",
-    "fullDescription": "纪年速查是一款面向古籍阅读、历史读书笔记和资料整理场景的离线参考工具，帮助用户快速看懂书中出现的年号、干支、朝代与公元年份。 核心功能： 1. 年号与公元互查：输入年号、皇帝、朝代或公元年份，快速定位对应年份范围。 2. 干支纪年换算：支持公元年份与干支年份互转，减少查表时间。 3. 朝代时间轴：按朝代浏览帝王、年号、起止年份，适合阅读时随手核对。 4. 阅读摘记卡：把查询结果保存为本地摘记，附书名、页码和备注。 5. 易混年份提醒：对跨年号、改元年份、同名年号进行提示，降低误记风险。 6. 本地收藏与搜索：常查条目可收藏，所有数据离线保存。 应用无需登录、无需联网、不收集个人数据，适合学生、历史读者、古籍爱好者和写作资料整理者一次性购买使用。",
-    "summaryDescription": "纪年速查是一款面向古籍阅读、历史读书笔记和资料整理场景的离线参考工具，帮助用户快速看懂书中出现的年号、干支、朝代与公元年份。 核心功能： 1. 年号与公元互查：输入年号、皇帝、朝代或公元年份，快速定位对应年份范围。 2. 干支纪年换算：支持公元年份与干支年份互转，减少查表时间。 3. 朝代时间轴：按朝代浏览帝王、年号、起止年份，适合阅读时随手核对。 4. 阅读摘记卡：把查询结果保存为本地摘记，附书名、页码和备注。 5. 易混年份提醒：对跨年号、改元年份、同名年号进行提示，降低误记风险。 6. 本地收藏与搜索：常查条目可收藏，所有数据离线保存。 应用无需登录、无需联网、不收集个人数据，适合学生、历史读者、古籍爱好者和写作资料整理者一次性购买使用。",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f8/94/60/f89460cb-4f9f-192c-b310-c19e1ec5d366/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f8/94/60/f89460cb-4f9f-192c-b310-c19e1ec5d366/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-    "sellerName": "Nanjing Yunxiaochuang Technology Co., Ltd",
-    "artistName": "Nanjing Yunxiaochuang Technology Co., Ltd",
-    "screenshotUrls": [
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ab/31/96/ab31966d-10e6-6c89-7364-c92052150b7c/marketing-first.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0a/bc/27/0abc2785-5eda-7df1-ef24-f04ca74d23af/01-home.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/25/3f/81/253f81ab-ed87-622e-aa13-2b04293a77cc/02-feature.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1b/e9/88/1be98809-87b1-dc61-b7ff-1987b19be253/03-settings.png/320x480bb.jpg"
-    ],
-    "_externalSourceFirstSeen": 1782342170874
-  },
-  "6782805105": {
-    "name": "放哪儿了？",
-    "trackName": "放哪儿了？",
-    "maxPriceInfo": {
-      "price": 1,
-      "formattedPrice": "¥1.00"
-    },
-    "minPriceInfo": {
-      "price": 1,
-      "formattedPrice": "¥1.00"
-    },
-    "history": [
-      [
-        {
-          "timestamp": 1782356172883,
-          "price": 1,
-          "formattedPrice": "¥1.00",
-          "inAppPurchases": {}
-        }
-      ]
-    ],
-    "trackViewUrl": "https://apps.apple.com/cn/app/%E6%94%BE%E5%93%AA%E5%84%BF%E4%BA%86/id6782805105?uo=4",
-    "description": "总是忘记东西放在哪里？ 「放哪儿了」是一款轻量、简单的物品位置记录工具。 无论是钥匙、护照、文件、充电器，还是那些平时不常用却总在需要时找不到的东西，都可以随手记录下来。 主要功能： 快速记录物品位置 添加照片辅助查找 关键词搜索 收藏常用物品 编辑与删除记录 数据备份与恢复 多主题界面 所有数据默认保存在设备本地，不上传服务器。 放这儿，我帮你记着。",
-    "fullDescription": "总是忘记东西放在哪里？ 「放哪儿了」是一款轻量、简单的物品位置记录工具。 无论是钥匙、护照、文件、充电器，还是那些平时不常用却总在需要时找不到的东西，都可以随手记录下来。 主要功能： 快速记录物品位置 添加照片辅助查找 关键词搜索 收藏常用物品 编辑与删除记录 数据备份与恢复 多主题界面 所有数据默认保存在设备本地，不上传服务器。 放这儿，我帮你记着。",
-    "summaryDescription": "总是忘记东西放在哪里？ 「放哪儿了」是一款轻量、简单的物品位置记录工具。 无论是钥匙、护照、文件、充电器，还是那些平时不常用却总在需要时找不到的东西，都可以随手记录下来。 主要功能： 快速记录物品位置 添加照片辅助查找 关键词搜索 收藏常用物品 编辑与删除记录 数据备份与恢复 多主题界面 所有数据默认保存在设备本地，不上传服务器。 放这儿，我帮你记着。",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/0b/29/e60b2908-2509-2cc3-9793-41da2b60a61b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/0b/29/e60b2908-2509-2cc3-9793-41da2b60a61b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-    "sellerName": "天悦 汤",
-    "artistName": "天悦 汤",
-    "screenshotUrls": [
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a5/fd/44/a5fd441f-ccd0-8536-cbe2-207cff0774c4/Screenshot1.PNG/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ee/41/fc/ee41fced-3926-e53e-123c-36c42eb0ec23/Screenshot2.PNG/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/c9/06/b2c906ed-6d60-e96f-bc90-38929f1d8f6f/Screenshot3.PNG/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/d5/2d/4ed52d99-0d39-5991-cbe7-74d2ae535f16/Screenshot4.PNG/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/73/72/8e/73728e24-9db7-78c5-a000-544c36efb1af/Screenshot5.PNG/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2b/f0/ff/2bf0ffc5-7f60-e09a-2f8b-87da92692749/Screenshot6.PNG/320x480bb.jpg"
-    ],
-    "_externalSourceFirstSeen": 1782356142718
-  },
-  "6774956996": {
-    "name": "习惯打卡：自律计划、目标管理与专注计时器",
-    "trackName": "习惯打卡：自律计划、目标管理与专注计时器",
-    "maxPriceInfo": {
-      "price": 0,
-      "formattedPrice": "免费",
-      "Habit Tracker Premium": "¥22.00"
-    },
-    "minPriceInfo": {
-      "price": 0,
-      "formattedPrice": "免费",
-      "Habit Tracker Premium": "¥0.00"
-    },
-    "history": [
-      [
-        {
-          "timestamp": 1790812648261,
-          "price": 0,
-          "formattedPrice": "免费",
-          "inAppPurchases": {
-            "Habit Tracker Premium": "¥22.00"
-          }
-        },
-        {
-          "timestamp": 1790796523053,
-          "price": 0,
-          "formattedPrice": "Free",
-          "inAppPurchases": {
-            "Habit Tracker Premium": "¥22.00"
-          }
-        }
-      ],
-      [
-        {
-          "timestamp": 1786114511103,
-          "price": 0,
-          "formattedPrice": "免费",
-          "inAppPurchases": {
-            "Habit Tracker Premium": "¥22.00"
-          }
-        }
-      ],
-      [
-        {
-          "timestamp": 1786012785506,
-          "price": 0,
-          "formattedPrice": "免费",
-          "inAppPurchases": {
-            "Habit Tracker Premium": "¥0.00"
-          }
-        }
-      ],
-      [
-        {
-          "timestamp": 1783693075085,
-          "price": 0,
-          "formattedPrice": "免费",
-          "inAppPurchases": {
-            "Habit Tracker Premium": "¥22.00"
-          }
-        }
-      ],
-      [
-        {
-          "timestamp": 1783538501391,
-          "price": 0,
-          "formattedPrice": "免费",
-          "inAppPurchases": {
-            "Habit Tracker Premium": "¥0.00"
-          }
-        }
-      ],
-      [
-        {
-          "timestamp": 1782483581379,
-          "price": 0,
-          "formattedPrice": "免费",
-          "inAppPurchases": {
-            "Habit Tracker Premium": "¥22.00"
-          }
-        }
-      ],
-      [
-        {
-          "timestamp": 1782356172883,
-          "price": 0,
-          "formattedPrice": "免费",
-          "inAppPurchases": {
-            "Habit Tracker Premium": "¥0.00"
-          }
-        }
-      ]
-    ],
-    "trackViewUrl": "https://apps.apple.com/cn/app/%E4%B9%A0%E6%83%AF%E6%89%93%E5%8D%A1-%E8%87%AA%E5%BE%8B%E8%AE%A1%E5%88%92-%E7%9B%AE%E6%A0%87%E7%AE%A1%E7%90%86%E4%B8%8E%E4%B8%93%E6%B3%A8%E8%AE%A1%E6%97%B6%E5%99%A8/id6774956996?uo=4",
-    "description": "用「习惯打卡」让今天有意义。这是一款简洁的每日习惯应用，帮你建立日常、达成目标、守护专注时间，并看清自己的进度。 为任何想养成或想戒掉的事情创建习惯。记录简单的打勾、次数、时长或自定义数值。按星期、分类、时段、开始日期、结束日期和自定义每周计划来安排日常。 无需翻找即可看到进度。「今天」视图在一个清爽的面板中显示每日目标、完成率、分类筛选和快速记录。在重要的完成之后添加备注，让你的历史记录不仅有打勾，还能保留结果背后的原因。 支持 Apple 健康。关联受支持的习惯，进度便会从 Apple 健康自动填入：步数、活动分钟、活动能量、睡眠、饮水、心率变异性和正念分钟。你在这里记录的数值也能写回 Apple 健康。健康数据仅在你授权后才会同步，且同步免费。 用统计、连续记录、热力图和报告把坚持变成洞察。回顾每周、每月和每年的进度，找出你状态最好的日子，比较睡眠与补水的趋势，并把心情记录与习惯完成联系起来，了解什么让你的日子更好。 在艰难的日子里守护连续记录。每完成一周就积攒一枚「连续记录护盾」，当你漏掉一天时自动使用以保住连续记录。有意休息一天也不会失去势头，或开启「假期模式」，让你离开时一切都不中断。 只在重要时提醒你。智能风险提醒会在连续记录即将中断的傍晚提示你，可选的晚间检查会列出当天尚未完成的事项。当一切都已完成时，两者都会保持安静。 用内置专注计时器保持专注。进行计时时段，自动保存深度工作的分钟数，并把专注时间关联到任何按时长记录的习惯。 用主屏幕和锁定屏幕小组件让习惯触手可及。查看进度、快速记录日常，并让每周、每月和每年的报告小组件全天可见。 为日常而打造： 养成与戒除习惯 步数、睡眠、饮水、正念等 Apple 健康同步 每日、工作日、周末和自定义计划 打勾、计数、时长和数值记录 日常、健康、健身、心智、工作等分类 步行、饮水、睡眠、冥想、阅读、锻炼、深度工作等模板 连续记录、总计、热力图和完成率 连续记录护盾、假期模式和不中断连续记录的跳过日 智能风险提醒和晚间检查 心情记录和每日奖励 自动记录的专注时段 时间和位置提醒 今天、进度和报告小组件 主题配色，Premium 提供备用应用图标 Premium 提供应用锁、导出和导入 Premium 是可选的一次性购买，解锁无限习惯、更多提醒、进阶报告、全部小组件习惯、应用锁、备份/导入和备用应用图标。 你的日常应当清晰、给人动力、易于回归。「习惯打卡」帮你看清什么有效，并一天天坚持下去。",
-    "fullDescription": "用「习惯打卡」让今天有意义。这是一款简洁的每日习惯应用，帮你建立日常、达成目标、守护专注时间，并看清自己的进度。 为任何想养成或想戒掉的事情创建习惯。记录简单的打勾、次数、时长或自定义数值。按星期、分类、时段、开始日期、结束日期和自定义每周计划来安排日常。 无需翻找即可看到进度。「今天」视图在一个清爽的面板中显示每日目标、完成率、分类筛选和快速记录。在重要的完成之后添加备注，让你的历史记录不仅有打勾，还能保留结果背后的原因。 支持 Apple 健康。关联受支持的习惯，进度便会从 Apple 健康自动填入：步数、活动分钟、活动能量、睡眠、饮水、心率变异性和正念分钟。你在这里记录的数值也能写回 Apple 健康。健康数据仅在你授权后才会同步，且同步免费。 用统计、连续记录、热力图和报告把坚持变成洞察。回顾每周、每月和每年的进度，找出你状态最好的日子，比较睡眠与补水的趋势，并把心情记录与习惯完成联系起来，了解什么让你的日子更好。 在艰难的日子里守护连续记录。每完成一周就积攒一枚「连续记录护盾」，当你漏掉一天时自动使用以保住连续记录。有意休息一天也不会失去势头，或开启「假期模式」，让你离开时一切都不中断。 只在重要时提醒你。智能风险提醒会在连续记录即将中断的傍晚提示你，可选的晚间检查会列出当天尚未完成的事项。当一切都已完成时，两者都会保持安静。 用内置专注计时器保持专注。进行计时时段，自动保存深度工作的分钟数，并把专注时间关联到任何按时长记录的习惯。 用主屏幕和锁定屏幕小组件让习惯触手可及。查看进度、快速记录日常，并让每周、每月和每年的报告小组件全天可见。 为日常而打造： 养成与戒除习惯 步数、睡眠、饮水、正念等 Apple 健康同步 每日、工作日、周末和自定义计划 打勾、计数、时长和数值记录 日常、健康、健身、心智、工作等分类 步行、饮水、睡眠、冥想、阅读、锻炼、深度工作等模板 连续记录、总计、热力图和完成率 连续记录护盾、假期模式和不中断连续记录的跳过日 智能风险提醒和晚间检查 心情记录和每日奖励 自动记录的专注时段 时间和位置提醒 今天、进度和报告小组件 主题配色，Premium 提供备用应用图标 Premium 提供应用锁、导出和导入 Premium 是可选的一次性购买，解锁无限习惯、更多提醒、进阶报告、全部小组件习惯、应用锁、备份/导入和备用应用图标。 你的日常应当清晰、给人动力、易于回归。「习惯打卡」帮你看清什么有效，并一天天坚持下去。",
-    "summaryDescription": "用「习惯打卡」让今天有意义。这是一款简洁的每日习惯应用，帮你建立日常、达成目标、守护专注时间，并看清自己的进度。 为任何想养成或想戒掉的事情创建习惯。记录简单的打勾、次数、时长或自定义数值。按星期、分类、时段、开始日期、结束日期和自定义每周计划来安排日常。 无需翻找即可看到进度。「今天」视图在一个清爽的面板中显示每日目标、完成率、分类筛选和快速记录。在重要的完成之后添加备注，让你的历史记录不仅有打勾，还能保留结果背后的原因。 支持 Apple 健康。关联受支持的习惯，进度便会从 Apple 健康自动填入：步数、活动分钟、活动能量、睡眠、饮水、心率变异性和正念分钟。你在这里记录的数值也能写回 Apple 健康。健康数据仅在你授权后才会同步，且同步免费。 用统计、连续记录、热力图和报告把坚持变成洞察。回顾每周、每月和每年的进度，找出你状态最好的日子，比较睡眠与补水的趋势，并把心情记录与习惯完成联系起来，了解什么让你的日子更好。 在艰难的日子里守护连续记录。每完成一周就积攒一枚「连续记录护盾」，当你漏掉一天时自动使用以保住连续记录。有意休息一天也不会失去势头，或开启「假期模式」，让你离开时一切都不中断。 只在重要时提醒你。智能风险提醒会在连续记录即将中断的傍晚提示你，可选的晚间检查会列出当天尚未完成的事项。当一切都已完成时，两者都会保持安静。 用内置专注计时器保持专注。进行计时时段，自动保存深度工作的分钟数，并把专注时间关联到任何按时长记录的习惯。 用主屏幕和锁定屏幕小组件让习惯触手可及。查看进度、快速记录日常，并让每周、每月和每年的报告小组件全天可见。 为日常而打造： 养成与戒除习惯 步数、睡眠、饮水、正念等 Apple 健康同步 每日、工作日、周末和自定义计划 打勾、计数、时长和数值记录 日常、健康、健身、心智、工作等分类 步行、饮水、睡眠、冥想、阅读、锻炼、深度工作等模板 连续记录、总计、热力图和完成率 连续记录护盾、假期模式和不中断连续记录的跳过日 智能风险提醒和晚间检查 心情记录和每日奖励 自动记录的专注时段 时间和位置提醒 今天、进度和报告小组件 主题配色，Premium 提供备用应用图标 Premium 提供应用锁、导出和导入 Premium 是可选的一次性购买，解锁无限习惯、更多提醒、进阶报告、全部小组件习惯、应用锁、备份/导入和备用应用图标。 你的日常应当清晰、给人动力、易于回归。「习惯打卡」帮你看清什么有效，并一天天坚持下去。",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6d/c6/74/6dc674e8-d5ce-2175-cb3a-fdaa1a853189/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6d/c6/74/6dc674e8-d5ce-2175-cb3a-fdaa1a853189/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-    "sellerName": "ANDREI RUSTI",
-    "artistName": "ANDREI RUSTI",
-    "screenshotUrls": [
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/72/2c/16/722c166a-f75a-102d-cc99-60637c46c7a0/01-today.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/5f/2a/275f2a89-940c-13c2-500e-40f10b8bae65/02-insights.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/83/80/3f838078-a857-a824-d2a3-6fe3986a97c8/03-widget-progress.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/d1/ed/c1d1eddc-6db3-0dfa-42f9-e3d1142b1ec4/04-stats.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/98/a4/d398a424-778c-6991-e2b0-566ac33a63fb/05-weekly-report.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5e/68/d3/5e68d35d-7cbf-dd56-787a-b378a9141a13/06-focus.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fa/c7/07/fac70702-2d87-7c8c-bdce-93b054c051a4/07-widget-reports.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/78/58/cd/7858cd27-220f-390b-509e-abba5451ec8a/08-mood-report.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/42/02/91/420291a4-b740-8544-9f06-1052d0d08fdf/09-sleep-hydration-report.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/3e/bd/fb3ebdbd-1266-8bf7-7e1e-6a4f5c3f0be4/10-widget-yearly.png/320x480bb.jpg"
-    ],
-    "ipadScreenshotUrls": [
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4c/27/1a/4c271a67-9f05-b480-22a7-3fa641d70784/01-today.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/d1/7e/0ed17ee9-b384-86ff-6104-d99daf6dc491/02-insights.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/61/f9/b3/61f9b39e-2fc9-cc0d-7843-72c11b37263f/03-widget-progress.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/be/a5/e9/bea5e998-20f7-721c-8f88-3b0d0be8e998/04-stats.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a6/ad/4e/a6ad4e3a-c6b2-f164-9292-a0aec8267c97/05-weekly-report.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ce/bc/56/cebc5660-055f-de7d-73c1-b38f258aef6b/06-focus.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/86/39/1b8639f6-2f6b-b7ab-f269-091054bfabd3/07-widget-reports.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/c8/59/36c8599f-fe8d-54c3-8995-8de95824ff45/08-mood-report.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/48/05/7f/48057ffc-9322-65b6-3f6d-bd1480538125/09-sleep-hydration-report.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/04/27/6704279e-cce9-3bb0-7e39-8078e827bb3c/10-widget-yearly.png/360x480bb.jpg"
-    ],
-    "_externalSource": "OODATA",
-    "_externalSourceFirstSeen": 1782356172815
-  },
-  "6778545735": {
-    "name": "Spokn: Expenses & Reminders",
-    "trackName": "Spokn: Expenses & Reminders",
-    "maxPriceInfo": {
-      "price": 0,
-      "formattedPrice": "免费",
-      "Spokn Yearly": "¥148.00",
-      "Spokn Monthly Pro": "¥28.00",
-      "Spokn Lifetime": "¥328.00"
-    },
-    "minPriceInfo": {
-      "price": 0,
-      "formattedPrice": "免费",
-      "Spokn Yearly": "¥148.00",
-      "Spokn Monthly Pro": "¥28.00",
-      "Spokn Lifetime": "¥0.00"
-    },
-    "history": [
-      [
-        {
-          "timestamp": 1790812648261,
-          "price": 0,
-          "formattedPrice": "免费",
-          "inAppPurchases": {
-            "Spokn Lifetime": "¥328.00",
-            "Spokn Yearly": "¥148.00",
-            "Spokn Monthly Pro": "¥28.00"
-          }
-        },
-        {
-          "timestamp": 1790796523053,
-          "price": 0,
-          "formattedPrice": "Free",
-          "inAppPurchases": {
-            "Spokn Lifetime": "¥328.00",
-            "Spokn Yearly": "¥148.00",
-            "Spokn Monthly Pro": "¥28.00"
-          }
-        }
-      ],
-      [
-        {
-          "timestamp": 1782397605237,
-          "price": 0,
-          "formattedPrice": "免费",
-          "inAppPurchases": {
-            "Spokn Lifetime": "¥328.00",
-            "Spokn Yearly": "¥148.00",
-            "Spokn Monthly Pro": "¥28.00"
-          }
-        },
-        {
-          "timestamp": 1782356172883,
-          "price": 0,
-          "formattedPrice": "免费",
-          "inAppPurchases": {
-            "Spokn Yearly": "¥148.00",
-            "Spokn Monthly Pro": "¥28.00",
-            "Spokn Lifetime": "¥0.00"
-          }
-        }
-      ]
-    ],
-    "trackViewUrl": "https://apps.apple.com/cn/app/spokn-expenses-reminders/id6778545735?uo=4",
-    "description": "Spokn: Voice Budget Expenses & Reminders 18 Languages: English, Spanish, German, French, Japanese, Chinese, Vietnamese, Korean, Russian, Portuguese, Hindi, Arabic, Bengali, Urdu, and Indonesian. *NEW: Italian, Turkish, and Dutch. Take control of your finances and schedule hands-free with Spokn, the ultimate voice-activated budget planner and reminder assistant. Designed for speed, convenience, and complete privacy, Spokn allows you to log transactions, track monthly budgets, and set tasks simply by speaking. SMART VOICE LOGGING Say goodbye to tedious manual entries. Just tell Spokn what you spent or what you need to remember. Our on-device voice recognition instantly converts your words into structured budget expenses and reminder tasks. Say things like: \"Hey Siri, Open Spokn.... Start\" \"Spent 9 dollars on coffee\" \"Set a reminder to call mom tomorrow at 3 PM\" \"Groceries 80 dollars and remind me to prep dinner at 6 PM\" SEAMLESS CALENDAR INTEGRATION Keep your schedule perfectly aligned. Spokn allows you to manually or automatically export reminders directly to your system calendar (i.e., iCloud, Google Calendar, Outlook) and view upcoming calendar events directly inside your timeline. SECURE, 100% LOCAL DATA STORAGE Your privacy is our top priority. Spokn stores all financial logs, reminder descriptions, and personalized settings locally on your device using Apple's SwiftData framework. We do not collect, transmit, or share your data or voice transcripts with external servers. PREMIUM BUDGETING & VISUALIZATION Unlock monthly budget progress meters, dynamic color-coding, recurring expense schedulers, and detailed visual charts of your spending habits to stay on top of your financial health. Streamline your daily routines with the power of your voice. Download Spokn today! Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/ Privacy Policy: https://spokn.codetundra.com/privacy",
-    "fullDescription": "Spokn: Voice Budget Expenses & Reminders 18 Languages: English, Spanish, German, French, Japanese, Chinese, Vietnamese, Korean, Russian, Portuguese, Hindi, Arabic, Bengali, Urdu, and Indonesian. *NEW: Italian, Turkish, and Dutch. Take control of your finances and schedule hands-free with Spokn, the ultimate voice-activated budget planner and reminder assistant. Designed for speed, convenience, and complete privacy, Spokn allows you to log transactions, track monthly budgets, and set tasks simply by speaking. SMART VOICE LOGGING Say goodbye to tedious manual entries. Just tell Spokn what you spent or what you need to remember. Our on-device voice recognition instantly converts your words into structured budget expenses and reminder tasks. Say things like: \"Hey Siri, Open Spokn.... Start\" \"Spent 9 dollars on coffee\" \"Set a reminder to call mom tomorrow at 3 PM\" \"Groceries 80 dollars and remind me to prep dinner at 6 PM\" SEAMLESS CALENDAR INTEGRATION Keep your schedule perfectly aligned. Spokn allows you to manually or automatically export reminders directly to your system calendar (i.e., iCloud, Google Calendar, Outlook) and view upcoming calendar events directly inside your timeline. SECURE, 100% LOCAL DATA STORAGE Your privacy is our top priority. Spokn stores all financial logs, reminder descriptions, and personalized settings locally on your device using Apple's SwiftData framework. We do not collect, transmit, or share your data or voice transcripts with external servers. PREMIUM BUDGETING & VISUALIZATION Unlock monthly budget progress meters, dynamic color-coding, recurring expense schedulers, and detailed visual charts of your spending habits to stay on top of your financial health. Streamline your daily routines with the power of your voice. Download Spokn today! Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/ Privacy Policy: https://spokn.codetundra.com/privacy",
-    "summaryDescription": "Spokn: Voice Budget Expenses & Reminders 18 Languages: English, Spanish, German, French, Japanese, Chinese, Vietnamese, Korean, Russian, Portuguese, Hindi, Arabic, Bengali, Urdu, and Indonesian. *NEW: Italian, Turkish, and Dutch. Take control of your finances and schedule hands-free with Spokn, the ultimate voice-activated budget planner and reminder assistant. Designed for speed, convenience, and complete privacy, Spokn allows you to log transactions, track monthly budgets, and set tasks simply by speaking. SMART VOICE LOGGING Say goodbye to tedious manual entries. Just tell Spokn what you spent or what you need to remember. Our on-device voice recognition instantly converts your words into structured budget expenses and reminder tasks. Say things like: \"Hey Siri, Open Spokn.... Start\" \"Spent 9 dollars on coffee\" \"Set a reminder to call mom tomorrow at 3 PM\" \"Groceries 80 dollars and remind me to prep dinner at 6 PM\" SEAMLESS CALENDAR INTEGRATION Keep your schedule perfectly aligned. Spokn allows you to manually or automatically export reminders directly to your system calendar (i.e., iCloud, Google Calendar, Outlook) and view upcoming calendar events directly inside your timeline. SECURE, 100% LOCAL DATA STORAGE Your privacy is our top priority. Spokn stores all financial logs, reminder descriptions, and personalized settings locally on your device using Apple's SwiftData framework. We do not collect, transmit, or share your data or voice transcripts with external servers. PREMIUM BUDGETING & VISUALIZATION Unlock monthly budget progress meters, dynamic color-coding, recurring expense schedulers, and detailed visual charts of your spending habits to stay on top of your financial health. Streamline your daily routines with the power of your voice. Download Spokn today! Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/ Privacy Policy: https://spokn.codetundra.com/privacy",
-    "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/71/1c/6f/711c6f5d-b991-ca07-aa36-f801e4a7ae88/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
-    "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/71/1c/6f/711c6f5d-b991-ca07-aa36-f801e4a7ae88/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-    "sellerName": "Code Tundra, LLC",
-    "artistName": "Code Tundra, LLC",
-    "screenshotUrls": [
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f6/a1/28/f6a128f8-5170-f22b-d989-b429552d9f29/1-1.2.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/6d/a7/5a6da7cb-f8c2-9592-62e7-b2ab3aa2a45c/2-1.2.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/29/1c/6c291ca2-b41b-790a-911e-72b7b60cf017/ChatGPT_Image_Jul_22_U002c_2026_at_05_47_34_PM.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e3/bc/5d/e3bc5dd5-b64c-ec22-a524-3f4fed591152/3-1.3.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/70/f3/c170f336-15ef-906c-ad98-fcf2c7a9e77e/4-1.2.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/8d/1d/2d8d1d4a-db39-a7f1-588d-8ccbcc527c19/8-1.2.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/ab/8c/a2ab8c41-4f3a-5d2f-5b75-829cff4c9916/5-1.2.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7b/2f/66/7b2f660f-d04d-23c4-fcc0-3456caad01a7/6-1.2.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2c/a6/18/2ca6183f-8bb2-079d-974d-f370102f4b72/7-1.2.png/320x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ec/66/a6/ec66a6b3-d996-9ac9-8d04-3bde63acf1c9/9-1.2.png/320x480bb.jpg"
-    ],
-    "ipadScreenshotUrls": [
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fa/3e/e3/fa3ee349-fe95-6acc-9774-69289e6537ef/i1-1.2.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/59/c3/72/59c372cd-f938-a5c4-b381-aceec9320054/i2.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/bc/5f/27bc5fd5-afa7-3f4d-c5e4-a1604f1f132c/i3.png/360x480bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e4/21/a6/e421a642-498e-db2d-c904-86178be61805/i4.png/360x480bb.jpg"
-    ],
-    "_externalSource": "OODATA",
-    "_externalSourceFirstSeen": 1782356172815
   }
 }
