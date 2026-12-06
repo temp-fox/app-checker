@@ -2,6 +2,175 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 511271604,
+      "name": {
+        "cn": "File Explorer (File Manager)"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796527106094,
+      "_discountType": "iap"
+    },
+    {
+      "id": 797165837,
+      "name": {
+        "cn": "Disk Mounter"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796527106094,
+      "_discountType": "iap"
+    },
+    {
+      "id": 797168636,
+      "name": {
+        "cn": "Disk Mounter Professional"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796527106094,
+      "_discountType": "app"
+    },
+    {
+      "id": 853360967,
+      "name": {
+        "cn": "Albumbook - 书本式相册"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796527106094,
+      "_discountType": "iap"
+    },
+    {
+      "id": 853365825,
+      "name": {
+        "cn": "File Explorer Professional"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796527106094,
+      "_discountType": "app"
+    },
+    {
+      "id": 1268068641,
+      "name": {
+        "cn": "Grade 5 the Easy Way"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796527056159,
+      "_discountType": "app"
+    },
+    {
+      "id": 1348204124,
+      "name": {
+        "cn": "成人涂色书：数字填色与曼陀罗涂色、像素画和花卉绘画创作"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796527106094,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6758200136,
+      "name": {
+        "cn": "OpnexCast"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796527047925,
+      "_discountType": "app"
+    },
+    {
+      "id": 6797721740,
+      "name": {
+        "cn": "捕蚊探测器 - 蚊虫识别扫描"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796527047925,
+      "_discountType": "app"
+    },
+    {
+      "id": 6836531573,
+      "name": {
+        "cn": "小渔歌本"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796527106094,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6827597714,
+      "name": {
+        "cn": "iDisc - 本地音乐播放器"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796527106094,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6802810027,
+      "name": {
+        "cn": "Kids Learn: Animals"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796527106094,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6838701492,
+      "name": {
+        "cn": "留白印 MatInk - 相机参数水印与照片边框"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796527106094,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6823909290,
+      "name": {
+        "cn": "Pixau - 照片编辑器"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796527106094,
+      "_discountType": "app"
+    },
+    {
+      "id": 6836077594,
+      "name": {
+        "cn": "Oakwarden"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796527106094,
+      "_discountType": "app"
+    },
+    {
       "id": 301376851,
       "name": {
         "cn": "AudioZoo"
@@ -147967,7 +148136,8 @@
         "cn": "oMoiD Brain Train"
       },
       "addType": "auto",
-      "addSource": "paid-top"
+      "addSource": "paid-top",
+      "_shouldBePaid": true
     },
     {
       "id": 6745633599,
