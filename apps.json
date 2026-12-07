@@ -2,6 +2,172 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 592445564,
+      "name": {
+        "cn": "Mega Photo Glasses: Real-Time Camera Effects"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796594096804,
+      "_discountType": "app"
+    },
+    {
+      "id": 594745648,
+      "name": {
+        "cn": "超级音乐转换器"
+      },
+      "addType": "external",
+      "addSource": "GoFans",
+      "_shouldBePaid": true,
+      "_externalSource": "GoFans",
+      "_externalSourceFirstSeen": 1796594153590,
+      "_discountType": "app"
+    },
+    {
+      "id": 1130216129,
+      "name": {
+        "cn": "电池医生 - 延长电池寿命小提示"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796594091278,
+      "_discountType": "app"
+    },
+    {
+      "id": 1473397251,
+      "name": {
+        "cn": "Gradient Image Generator"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796594091278,
+      "_discountType": "app"
+    },
+    {
+      "id": 1613351901,
+      "name": {
+        "cn": "球星体育Pro－足球比分与赛程"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796594093968,
+      "_discountType": "app"
+    },
+    {
+      "id": 6832134304,
+      "name": {
+        "cn": "安啦旅行安全助手"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796594094059,
+      "_discountType": "app"
+    },
+    {
+      "id": 6820398112,
+      "name": {
+        "cn": "闪念备忘"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796594096972,
+      "_discountType": "app"
+    },
+    {
+      "id": 6768189534,
+      "name": {
+        "cn": "VOV Timer - 转盘计时与番茄钟"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796594096972,
+      "_discountType": "app"
+    },
+    {
+      "id": 6822176574,
+      "name": {
+        "cn": "清风提词"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796594096804,
+      "_discountType": "app"
+    },
+    {
+      "id": 6788190708,
+      "name": {
+        "cn": "灵感构图相机 - 美学几何与网格辅助"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796594096804,
+      "_discountType": "app"
+    },
+    {
+      "id": 6761233280,
+      "name": {
+        "cn": "Goopasha"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796594096804,
+      "_discountType": "app"
+    },
+    {
+      "id": 6448981475,
+      "name": {
+        "cn": "BLEASS Voices"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796594099910,
+      "_discountType": "app"
+    },
+    {
+      "id": 6786613128,
+      "name": {
+        "cn": "戒烟行动"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796594102630,
+      "_discountType": "app"
+    },
+    {
+      "id": 6819036226,
+      "name": {
+        "cn": "嘭嘭口算-小学数学速算天天练"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796594105403,
+      "_discountType": "app"
+    },
+    {
+      "id": 6821333379,
+      "name": {
+        "cn": "Norsk dict - 挪威语双语词典"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796594105403,
+      "_discountType": "app"
+    },
+    {
       "id": 649820710,
       "name": {
         "cn": "Stark 彈力繩"
@@ -4308,8 +4474,8 @@
       "name": {
         "cn": "菲林测光表｜Reelmeter"
       },
-      "addType": "external",
-      "addSource": "OODATA",
+      "addType": "auto",
+      "addSource": "paid-top",
       "_shouldBePaid": true,
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1792270200089,
@@ -36041,8 +36207,8 @@
       "name": {
         "cn": "CompassOne"
       },
-      "addType": "external",
-      "addSource": "OODATA",
+      "addType": "auto",
+      "addSource": "paid-top",
       "_shouldBePaid": true,
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1786379426349,
