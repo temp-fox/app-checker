@@ -2,6 +2,399 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 335934852,
+      "name": {
+        "cn": "Puking Sounds"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796656935496,
+      "_discountType": "app"
+    },
+    {
+      "id": 464783893,
+      "name": {
+        "cn": "SampleTank"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796656930229,
+      "_discountType": "app"
+    },
+    {
+      "id": 590346598,
+      "name": {
+        "cn": "ПДД. Знаки"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796656927536,
+      "_discountType": "app"
+    },
+    {
+      "id": 842599374,
+      "name": {
+        "cn": "大学英语四级词汇随身速记手册 -疯狂背单词"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796656935620,
+      "_discountType": "app"
+    },
+    {
+      "id": 1179274552,
+      "name": {
+        "cn": "圣诞雪 (Xmas snow)"
+      },
+      "addType": "external",
+      "addSource": "GoFans",
+      "_shouldBePaid": true,
+      "_externalSource": "GoFans",
+      "_externalSourceFirstSeen": 1796656982029,
+      "_discountType": "app"
+    },
+    {
+      "id": 1451330223,
+      "name": {
+        "cn": "3D Virtual Cell"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796656935620,
+      "_discountType": "app"
+    },
+    {
+      "id": 1534484174,
+      "name": {
+        "cn": "Inssatem - 颜文字&花式字体"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796656924657,
+      "_discountType": "app"
+    },
+    {
+      "id": 6753620051,
+      "name": {
+        "cn": "BackupFlow: NAS与SFTP自动备份"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796656921963,
+      "_discountType": "app"
+    },
+    {
+      "id": 6842789354,
+      "name": {
+        "cn": "Chapters: Life Projects"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796656927598,
+      "_discountType": "app"
+    },
+    {
+      "id": 6755764059,
+      "name": {
+        "cn": "Tally: Tap Counter"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796656927598,
+      "_discountType": "app"
+    },
+    {
+      "id": 6840829007,
+      "name": {
+        "cn": "PaperInk: Handwriting Notes"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796656927598,
+      "_discountType": "app"
+    },
+    {
+      "id": 6807374179,
+      "name": {
+        "cn": "占住"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796656927598,
+      "_discountType": "app"
+    },
+    {
+      "id": 6823146007,
+      "name": {
+        "cn": "对词 · 声控提词器"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796656927584,
+      "_discountType": "app"
+    },
+    {
+      "id": 6818329288,
+      "name": {
+        "cn": "Pragmatic Audio PEQ"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796656930229,
+      "_discountType": "app"
+    },
+    {
+      "id": 6840818860,
+      "name": {
+        "cn": "奶蛙 for Watch - 专为手表设计的奶蛙萌宠互动软件"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796656935496,
+      "_discountType": "app"
+    },
+    {
+      "id": 6802923072,
+      "name": {
+        "cn": "二吃一:民间四子棋"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796656935496,
+      "_discountType": "app"
+    },
+    {
+      "id": 6809528484,
+      "name": {
+        "cn": "查查吧 - 韩语词典，变形活用查询， 韩语活用词典"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796656935620,
+      "_discountType": "app"
+    },
+    {
+      "id": 6814701938,
+      "name": {
+        "cn": "植物学家 - botanist"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796656935620,
+      "_discountType": "app"
+    },
+    {
+      "id": 6796002326,
+      "name": {
+        "cn": "爱三字经"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796656935620,
+      "_discountType": "app"
+    },
+    {
+      "id": 6784276840,
+      "name": {
+        "cn": "英语词缀记忆卡专业版2026"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796656935620,
+      "_discountType": "app"
+    },
+    {
+      "id": 6762019362,
+      "name": {
+        "cn": "Get Good: Docker"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796656935620,
+      "_discountType": "app"
+    },
+    {
+      "id": 6776916016,
+      "name": {
+        "cn": "启动台"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796656982029,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6816806372,
+      "name": {
+        "cn": "ImgClean：手机存储空间清理"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796656982029,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6761017044,
+      "name": {
+        "cn": "Lumenicer · Video Light Panel"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796656982029,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6810971366,
+      "name": {
+        "cn": "小清单打卡"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796656982029,
+      "_discountType": "iap",
+      "_shouldBePaid": true
+    },
+    {
+      "id": 6469003435,
+      "name": {
+        "cn": "Premium Offline Music Player"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796656982029,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6760659387,
+      "name": {
+        "cn": "Meeting Clock: Cost Calculator"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796656982029,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6761785249,
+      "name": {
+        "cn": "呼吸训练: BreathMAX"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796656982029,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6759605794,
+      "name": {
+        "cn": "Chord Pro"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796656982029,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6779093875,
+      "name": {
+        "cn": "ShowMe Screen · 无线投屏接收器"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796656982029,
+      "_discountType": "app"
+    },
+    {
+      "id": 6767223800,
+      "name": {
+        "cn": "My Saved Places 我的地点"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796656982029,
+      "_discountType": "app"
+    },
+    {
+      "id": 6758878814,
+      "name": {
+        "cn": "Random Intervals"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796656982029,
+      "_discountType": "app"
+    },
+    {
+      "id": 6837374612,
+      "name": {
+        "cn": "晚安小夜灯"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796656982029,
+      "_discountType": "app"
+    },
+    {
+      "id": 6452399901,
+      "name": {
+        "cn": "Latch"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796656982029,
+      "_discountType": "app"
+    },
+    {
+      "id": 6768023295,
+      "name": {
+        "cn": "Starlight Watch Faces"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796656982029,
+      "_discountType": "app"
+    },
+    {
       "id": 592445564,
       "name": {
         "cn": "Mega Photo Glasses: Real-Time Camera Effects"
