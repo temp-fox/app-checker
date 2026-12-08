@@ -2,6 +2,546 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 288511764,
+      "name": {
+        "cn": "Ledger - Track & Budget"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754397120,
+      "_discountType": "app"
+    },
+    {
+      "id": 414546485,
+      "name": {
+        "cn": "Display Maestro"
+      },
+      "addType": "external",
+      "addSource": "GoFans",
+      "_shouldBePaid": true,
+      "_externalSource": "GoFans",
+      "_externalSourceFirstSeen": 1796754444291,
+      "_discountType": "app"
+    },
+    {
+      "id": 424832949,
+      "name": {
+        "cn": "White Noise Ambience"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754394190,
+      "_discountType": "app"
+    },
+    {
+      "id": 791467318,
+      "name": {
+        "cn": "Vargo Anesthesia Mega App"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754399991,
+      "_discountType": "app"
+    },
+    {
+      "id": 840265543,
+      "name": {
+        "cn": "币圈(精)-比特币山寨币行情大全"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754397120,
+      "_discountType": "app"
+    },
+    {
+      "id": 1275090999,
+      "name": {
+        "cn": "Polite Camera"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754387721,
+      "_discountType": "app"
+    },
+    {
+      "id": 1456153507,
+      "name": {
+        "cn": "Miximum: Smart Playlist Maker"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754390474,
+      "_discountType": "app"
+    },
+    {
+      "id": 1485967421,
+      "name": {
+        "cn": "My Nervous System Anatomy"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754397032,
+      "_discountType": "app"
+    },
+    {
+      "id": 1524811594,
+      "name": {
+        "cn": "Image Compare+"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754387721,
+      "_discountType": "app"
+    },
+    {
+      "id": 1542541641,
+      "name": {
+        "cn": "睪丸测量计"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754399991,
+      "_discountType": "app"
+    },
+    {
+      "id": 1560068353,
+      "name": {
+        "cn": "股利輕鬆算"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754397120,
+      "_discountType": "app"
+    },
+    {
+      "id": 1577277178,
+      "name": {
+        "cn": "python入门教程大全"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754397032,
+      "_discountType": "app"
+    },
+    {
+      "id": 6747822298,
+      "name": {
+        "cn": "ElevenLabsTTS-iOS"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754379123,
+      "_discountType": "app"
+    },
+    {
+      "id": 6758012076,
+      "name": {
+        "cn": "溜了么"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754379123,
+      "_discountType": "app"
+    },
+    {
+      "id": 6743531035,
+      "name": {
+        "cn": "问道紫微"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754379123,
+      "_discountType": "app"
+    },
+    {
+      "id": 6821003253,
+      "name": {
+        "cn": "退税计算"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754379123,
+      "_discountType": "app"
+    },
+    {
+      "id": 6746954769,
+      "name": {
+        "cn": "SwingDraw: 高尔夫挥杆分析"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754382466,
+      "_discountType": "app"
+    },
+    {
+      "id": 6813760931,
+      "name": {
+        "cn": "通胜 2027"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754385136,
+      "_discountType": "app"
+    },
+    {
+      "id": 6496971172,
+      "name": {
+        "cn": "Coloured To Do List"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754385136,
+      "_discountType": "app"
+    },
+    {
+      "id": 6802221803,
+      "name": {
+        "cn": "VocalNote AI"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754387527,
+      "_discountType": "app"
+    },
+    {
+      "id": 6826452879,
+      "name": {
+        "cn": "DualSpatial"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754387721,
+      "_discountType": "app"
+    },
+    {
+      "id": 6760979268,
+      "name": {
+        "cn": "ExifArmor：照片元数据"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754387721,
+      "_discountType": "app"
+    },
+    {
+      "id": 6760001369,
+      "name": {
+        "cn": "Sup2Srt"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754387721,
+      "_discountType": "app"
+    },
+    {
+      "id": 6840615681,
+      "name": {
+        "cn": "指尖钢琴-手表演奏家"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754390474,
+      "_discountType": "app"
+    },
+    {
+      "id": 6792402261,
+      "name": {
+        "cn": "Syxloom: MIDI SysEx"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754390474,
+      "_discountType": "app"
+    },
+    {
+      "id": 6799763543,
+      "name": {
+        "cn": "Sonic Vine"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754390474,
+      "_discountType": "app"
+    },
+    {
+      "id": 6790067256,
+      "name": {
+        "cn": "Astra Fields"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754390474,
+      "_discountType": "app"
+    },
+    {
+      "id": 6839855113,
+      "name": {
+        "cn": "小地方-记录与安放"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754394318,
+      "_discountType": "app"
+    },
+    {
+      "id": 6829116506,
+      "name": {
+        "cn": "PAPI LIFE - 宠物生活日记"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754394318,
+      "_discountType": "app"
+    },
+    {
+      "id": 6789844083,
+      "name": {
+        "cn": "神機時鐘 Cyber Timer"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754394318,
+      "_discountType": "app"
+    },
+    {
+      "id": 6822513668,
+      "name": {
+        "cn": "Relax Pack: Heat Vibrate Music"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754394318,
+      "_discountType": "app"
+    },
+    {
+      "id": 6842747128,
+      "name": {
+        "cn": "HeatGrid：活动热力图"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754394190,
+      "_discountType": "app"
+    },
+    {
+      "id": 6769501341,
+      "name": {
+        "cn": "HealthLog - Companion App"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754394190,
+      "_discountType": "app"
+    },
+    {
+      "id": 6790760119,
+      "name": {
+        "cn": "HealthPost: Health Webhook API"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754394190,
+      "_discountType": "app"
+    },
+    {
+      "id": 6817586769,
+      "name": {
+        "cn": "Quitting-戒断打卡与戒断记录"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754394190,
+      "_discountType": "app"
+    },
+    {
+      "id": 6794871790,
+      "name": {
+        "cn": "Sleep Goblin：小恶魔催睡"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754394190,
+      "_discountType": "app"
+    },
+    {
+      "id": 6784160614,
+      "name": {
+        "cn": "晨晚秤-双时点体重记录"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754394190,
+      "_discountType": "app"
+    },
+    {
+      "id": 6822789179,
+      "name": {
+        "cn": "Fold & Squish: 蝴蝶对印画"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754397125,
+      "_discountType": "app"
+    },
+    {
+      "id": 6839571330,
+      "name": {
+        "cn": "Moon Sweepers!"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754397125,
+      "_discountType": "app"
+    },
+    {
+      "id": 6761057388,
+      "name": {
+        "cn": "手表修仙模拟器：修仙传手表游戏"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754397125,
+      "_discountType": "app"
+    },
+    {
+      "id": 6814493987,
+      "name": {
+        "cn": "FishinggoWatch"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754397125,
+      "_discountType": "app"
+    },
+    {
+      "id": 6826877128,
+      "name": {
+        "cn": "Relics：迷你电脑博物馆"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754397125,
+      "_discountType": "app"
+    },
+    {
+      "id": 6755515199,
+      "name": {
+        "cn": "木魚咚咚"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754397125,
+      "_discountType": "app"
+    },
+    {
+      "id": 6799431765,
+      "name": {
+        "cn": "文绉绉 甪端"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754397032,
+      "_discountType": "app"
+    },
+    {
+      "id": 6816664826,
+      "name": {
+        "cn": "文物会说话"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754397032,
+      "_discountType": "app"
+    },
+    {
+      "id": 6823581126,
+      "name": {
+        "cn": "学生成绩记录(家长版)"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754397032,
+      "_discountType": "app"
+    },
+    {
+      "id": 6738851542,
+      "name": {
+        "cn": "Dictationly"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754397032,
+      "_discountType": "app"
+    },
+    {
+      "id": 6737445154,
+      "name": {
+        "cn": "WriteGuide"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754397032,
+      "_discountType": "app"
+    },
+    {
+      "id": 6811308523,
+      "name": {
+        "cn": "Viewer DUO"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796754399948,
+      "_discountType": "app"
+    },
+    {
       "id": 381525762,
       "name": {
         "cn": "MusicMath"
@@ -17820,7 +18360,8 @@
       "addSource": "OODATA",
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1789880478161,
-      "_discountType": "iap"
+      "_discountType": "iap",
+      "_shouldBePaid": true
     },
     {
       "id": 6790036392,
@@ -44583,8 +45124,8 @@
       "name": {
         "cn": "应用心愿单"
       },
-      "addType": "external",
-      "addSource": "OODATA",
+      "addType": "auto",
+      "addSource": "paid-top",
       "_shouldBePaid": true,
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1784860157074,
