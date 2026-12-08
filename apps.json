@@ -2,6 +2,231 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 381525762,
+      "name": {
+        "cn": "MusicMath"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796706227544,
+      "_discountType": "app"
+    },
+    {
+      "id": 1040059652,
+      "name": {
+        "cn": "郭德纲相声：全部离线收听，德云社最新相声合集"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796706224568,
+      "_discountType": "app"
+    },
+    {
+      "id": 1312754655,
+      "name": {
+        "cn": "Saved 3"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796706232887,
+      "_discountType": "app"
+    },
+    {
+      "id": 1441912309,
+      "name": {
+        "cn": "Tichu Counter: Score & Stats"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796706297969,
+      "_discountType": "app"
+    },
+    {
+      "id": 1472755143,
+      "name": {
+        "cn": "ABC Dinos Premium: Reading"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796706297969,
+      "_discountType": "app"
+    },
+    {
+      "id": 1609336401,
+      "name": {
+        "cn": "到点闹钟-工作日调休与轮班排班"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796706297969,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6786558255,
+      "name": {
+        "cn": "Engoo英语角"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796706219202,
+      "_discountType": "app"
+    },
+    {
+      "id": 6827519217,
+      "name": {
+        "cn": "玩么 - 兴趣结伴线下搭子"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796706221810,
+      "_discountType": "app"
+    },
+    {
+      "id": 6467968256,
+      "name": {
+        "cn": "TenderTalk AI Video Calls"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796706221810,
+      "_discountType": "app"
+    },
+    {
+      "id": 6824223086,
+      "name": {
+        "cn": "Hold Pedal"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796706227544,
+      "_discountType": "app"
+    },
+    {
+      "id": 6761028926,
+      "name": {
+        "cn": "Melodica Air"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796706227544,
+      "_discountType": "app"
+    },
+    {
+      "id": 6819150080,
+      "name": {
+        "cn": "Duo Aquarium"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796706232910,
+      "_discountType": "app"
+    },
+    {
+      "id": 6811050795,
+      "name": {
+        "cn": "高中数学学与练"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796706232737,
+      "_discountType": "app"
+    },
+    {
+      "id": 6833490876,
+      "name": {
+        "cn": "相册整理·相册瘦身 - Poca"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796706297969,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6818431589,
+      "name": {
+        "cn": "Photo Clean: 照片清理"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796706297969,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6792434331,
+      "name": {
+        "cn": "iHappyParty"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796706297969,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6831527108,
+      "name": {
+        "cn": "走路计步器·每日爬山打卡 - Peakaday"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796706297969,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6812360078,
+      "name": {
+        "cn": "7Player"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796706297969,
+      "_discountType": "app"
+    },
+    {
+      "id": 6824633517,
+      "name": {
+        "cn": "Drowsmith"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796706297969,
+      "_discountType": "app"
+    },
+    {
+      "id": 6836590816,
+      "name": {
+        "cn": "EchoDay-手表全天录音私人智能体"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796706297969,
+      "_discountType": "app"
+    },
+    {
       "id": 335934852,
       "name": {
         "cn": "Puking Sounds"
@@ -49526,8 +49751,8 @@
       "name": {
         "cn": "CurrenX ·"
       },
-      "addType": "external",
-      "addSource": "OODATA",
+      "addType": "auto",
+      "addSource": "paid-top",
       "_shouldBePaid": true,
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1784081253179,
