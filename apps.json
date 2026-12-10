@@ -2,6 +2,403 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 447699264,
+      "name": {
+        "cn": "性聊天"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849989127,
+      "_discountType": "app"
+    },
+    {
+      "id": 512295906,
+      "name": {
+        "cn": "Navajo Code Talkers Language"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849989253,
+      "_discountType": "app"
+    },
+    {
+      "id": 560913934,
+      "name": {
+        "cn": "FlashFace Woman"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849989128,
+      "_discountType": "app"
+    },
+    {
+      "id": 586097063,
+      "name": {
+        "cn": "Piano Companion PRO"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849983436,
+      "_discountType": "app"
+    },
+    {
+      "id": 668425190,
+      "name": {
+        "cn": "File Time"
+      },
+      "addType": "external",
+      "addSource": "GoFans",
+      "_shouldBePaid": true,
+      "_externalSource": "GoFans",
+      "_externalSourceFirstSeen": 1796850057773,
+      "_discountType": "app"
+    },
+    {
+      "id": 989442029,
+      "name": {
+        "cn": "系统状态"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849980159,
+      "_discountType": "app"
+    },
+    {
+      "id": 1154488717,
+      "name": {
+        "cn": "English Collocation Sentence"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849980023,
+      "_discountType": "app"
+    },
+    {
+      "id": 1439667243,
+      "name": {
+        "cn": "爱声律"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849980023,
+      "_discountType": "app"
+    },
+    {
+      "id": 6812205911,
+      "name": {
+        "cn": "装箱计算器"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849974335,
+      "_discountType": "app"
+    },
+    {
+      "id": 6799326935,
+      "name": {
+        "cn": "实时天气-随天气而动的预报体验"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849974297,
+      "_discountType": "app"
+    },
+    {
+      "id": 6829128531,
+      "name": {
+        "cn": "车工绘图"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849974022,
+      "_discountType": "app"
+    },
+    {
+      "id": 6740006545,
+      "name": {
+        "cn": "Watch Sailing Timer"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849976998,
+      "_discountType": "app"
+    },
+    {
+      "id": 6824746986,
+      "name": {
+        "cn": "别发呆：AI 专注番茄钟"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849980159,
+      "_discountType": "app"
+    },
+    {
+      "id": 6785681273,
+      "name": {
+        "cn": "浮日"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849980159,
+      "_discountType": "app"
+    },
+    {
+      "id": 6840405723,
+      "name": {
+        "cn": "TaskGlade 个人任务管理"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849980159,
+      "_discountType": "app"
+    },
+    {
+      "id": 6797455078,
+      "name": {
+        "cn": "如画 Lumira"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849980436,
+      "_discountType": "app"
+    },
+    {
+      "id": 6813501935,
+      "name": {
+        "cn": "Warp Lens"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849980436,
+      "_discountType": "app"
+    },
+    {
+      "id": 6804634550,
+      "name": {
+        "cn": "SeeBoth · 飓风相机 · 前后双摄"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849980436,
+      "_discountType": "app"
+    },
+    {
+      "id": 6761760067,
+      "name": {
+        "cn": "Russian Topo Maps Pro"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849983163,
+      "_discountType": "app"
+    },
+    {
+      "id": 6838226550,
+      "name": {
+        "cn": "琴声入心 · SoundRefine"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849983436,
+      "_discountType": "app"
+    },
+    {
+      "id": 6836218540,
+      "name": {
+        "cn": "钢琴手表"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849983436,
+      "_discountType": "app"
+    },
+    {
+      "id": 6813570885,
+      "name": {
+        "cn": "musicinkloop：涂鸦变音乐"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849983436,
+      "_discountType": "app"
+    },
+    {
+      "id": 6799144050,
+      "name": {
+        "cn": "CRUX: Synth & Sampler"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849983436,
+      "_discountType": "app"
+    },
+    {
+      "id": 6760512110,
+      "name": {
+        "cn": "NostEcho"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849983436,
+      "_discountType": "app"
+    },
+    {
+      "id": 6842333339,
+      "name": {
+        "cn": "奶猫喂养"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849985967,
+      "_discountType": "app"
+    },
+    {
+      "id": 6826754249,
+      "name": {
+        "cn": "良辰"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849985967,
+      "_discountType": "app"
+    },
+    {
+      "id": 6755899033,
+      "name": {
+        "cn": "Christmas Twinkle"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849985967,
+      "_discountType": "app"
+    },
+    {
+      "id": 6796370454,
+      "name": {
+        "cn": "跟拍练"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849986585,
+      "_discountType": "app"
+    },
+    {
+      "id": 6786560572,
+      "name": {
+        "cn": "汇率计算器-实时汇率换算美元欧元人民币日元旅行助手"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849989329,
+      "_discountType": "app"
+    },
+    {
+      "id": 6839088232,
+      "name": {
+        "cn": "我带过的最差一届"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849989127,
+      "_discountType": "app"
+    },
+    {
+      "id": 6821710782,
+      "name": {
+        "cn": "Satisfy: ASMR Fidget Toys"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849989127,
+      "_discountType": "app"
+    },
+    {
+      "id": 6804428265,
+      "name": {
+        "cn": "小牛历险记：小牛犊的迁徙与冒险"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849989128,
+      "_discountType": "app"
+    },
+    {
+      "id": 6809646822,
+      "name": {
+        "cn": "初中语文基础"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849989253,
+      "_discountType": "app"
+    },
+    {
+      "id": 6826016808,
+      "name": {
+        "cn": "3D动物园-口袋里的动物世界"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849989253,
+      "_discountType": "app"
+    },
+    {
+      "id": 6814120753,
+      "name": {
+        "cn": "RPN 48"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849989253,
+      "_discountType": "app"
+    },
+    {
+      "id": 6780218438,
+      "name": {
+        "cn": "等高线地形图判读练习2026"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796849989253,
+      "_discountType": "app"
+    },
+    {
       "id": 315980140,
       "name": {
         "cn": "Ham Morse"
@@ -13584,7 +13981,8 @@
       "addSource": "paid-top",
       "_shouldBePaid": true,
       "_externalSourceFirstSeen": 1790746817483,
-      "_discountType": "app"
+      "_discountType": "app",
+      "allowNotification": false
     },
     {
       "id": 6804756968,
