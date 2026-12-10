@@ -38,6 +38,7 @@ jobs:
         env:
           TEST_APP_LIMIT: '2'
           # 冒烟测试只验证流程能跑通，不消耗代理池和翻译接口配额
+          TRANSLATE_PROVIDER: 'google'
           TRANSLATE_PROXY_ENABLED: 'false'
           TRANSLATE_PROXY_DIRECT_FALLBACK: 'false'
 

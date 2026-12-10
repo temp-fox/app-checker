@@ -34,6 +34,10 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           DING_TALK_BOT_TOKEN: ${{ secrets.DING_TALK_BOT_TOKEN }}
+          TRANSLATE_PROVIDER: ${{ vars.TRANSLATE_PROVIDER }}
+          AI_TRANSLATE_BASE_URL: ${{ secrets.AI_TRANSLATE_BASE_URL }}
+          AI_TRANSLATE_MODEL: ${{ vars.AI_TRANSLATE_MODEL }}
+          AI_TRANSLATE_API_KEY: ${{ secrets.AI_TRANSLATE_API_KEY }}
 
       - name: commit the all info
         id: commit_msg
