@@ -76,6 +76,7 @@ declare global {
     inAppPurchases: Record<string, string>
     inAppPurchasesTimes: number
     inAppPurchasesFailed?: boolean
+    _inAppPurchasesCheckedAt?: number
     _externalSource?: string
     _shouldBePaid?: boolean
     _externalSourceFirstSeen?: number
@@ -119,6 +120,7 @@ declare global {
     artistName?: string
     _externalSource?: string
     _externalSourceFirstSeen?: number
+    _inAppPurchasesCheckedAt?: number
   }
 
   type StorageAppInfo = Record<string, StorageAppInfoItem>

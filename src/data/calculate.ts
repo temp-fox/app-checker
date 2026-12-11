@@ -368,7 +368,10 @@ export default function calculateLatestRegionStorageAppInfoAndRegionDiscountsInf
           ...(appInfo.ipadScreenshotUrls?.length > 0 && { ipadScreenshotUrls: appInfo.ipadScreenshotUrls }),
           // 保存外部来源标记
           ...(externalSource && { _externalSource: externalSource }),
-          ...(externalSourceFirstSeen && { _externalSourceFirstSeen: externalSourceFirstSeen })
+          ...(externalSourceFirstSeen && { _externalSourceFirstSeen: externalSourceFirstSeen }),
+          ...((appInfo._inAppPurchasesCheckedAt || currentStorageAppInfo?._inAppPurchasesCheckedAt) && {
+            _inAppPurchasesCheckedAt: appInfo._inAppPurchasesCheckedAt || currentStorageAppInfo?._inAppPurchasesCheckedAt,
+          }),
         }
       })
     }

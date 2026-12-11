@@ -62,12 +62,17 @@ function getUrl(region: Region, chart: ChartType, genreId?: number) {
   return `https://itunes.apple.com/${region}/rss/${chart}/limit=${limit}/json`
 }
 
+type FetchAppsResult = {
+  apps: AppTopInfo[]
+  success: boolean
+}
+
 async function fetchApps(
   region: Region,
   config: ChartConfig,
   genreName?: string,
   genreId?: number,
-): Promise<AppTopInfo[]> {
+): Promise<FetchAppsResult> {
   const res: AppTopInfo[] = []
   const displayName = genreName ?? `${config.label}总榜`
   const addSource = genreName ? config.addSourceGenre : config.addSourceAll
@@ -84,37 +89,36 @@ async function fetchApps(
     // 检查响应状态
     if (!response.ok) {
       console.error(`  ✗ ${displayName}: HTTP ${response.status} ${response.statusText}`)
-      return res
+      return { apps: res, success: false }
     }
 
     const tempRes = (await response.json()) as AppTopInfoResponse
 
-    // 检查是否有 entry 数组
-    if (tempRes.feed?.entry && Array.isArray(tempRes.feed.entry)) {
-      tempRes.feed.entry.forEach((appInfo) => {
-        const name = appInfo['im:name'].label
-        const id = appInfo['id'].attributes['im:id']
-
-        if (name && id) {
-          res.push({
-            id,
-            name,
-            addSource,
-            _shouldBePaid: config.shouldBePaid,
-            _discountType: config.discountType,
-            _externalSourceFirstSeen: Date.now(),
-          })
-        }
-      })
-    } else {
-      // 该分类可能没有应用，静默处理
+    if (!tempRes.feed || !Array.isArray(tempRes.feed.entry)) {
+      throw new Error('invalid RSS response: missing feed.entry array')
     }
 
+    tempRes.feed.entry.forEach((appInfo) => {
+      const name = appInfo['im:name']?.label
+      const id = appInfo['id']?.attributes?.['im:id']
+
+      if (name && id) {
+        res.push({
+          id,
+          name,
+          addSource,
+          _shouldBePaid: config.shouldBePaid,
+          _discountType: config.discountType,
+          _externalSourceFirstSeen: Date.now(),
+        })
+      }
+    })
+
+    return { apps: res, success: true }
   } catch (error) {
     console.error(`  ✗ ${displayName} 获取失败:`, error)
+    return { apps: res, success: false }
   }
-
-  return res
 }
 
 // 延迟函数
@@ -137,7 +141,8 @@ export async function getAppTopInfo(
   for (const config of chartConfigs) {
     // —— 总榜 ——
     console.log(`获取${config.label}总榜（前 ${limit} 名）`)
-    const allChartApps = await fetchApps(region, config)
+    const allChartResult = await fetchApps(region, config)
+    const allChartApps = allChartResult.apps
     let allTotal = allChartApps.length
     let allNew = 0
     allChartApps.forEach((app) => {
@@ -169,9 +174,12 @@ export async function getAppTopInfo(
 
       const batchResults = await Promise.all(batchPromises)
 
-      batchResults.forEach((apps, idx) => {
-        if (apps.length === 0) {
+      batchResults.forEach((result, idx) => {
+        const apps = result.apps
+        if (!result.success) {
           failedGenres.push(batch[idx][0])
+        } else if (apps.length === 0) {
+          console.log(`  ${batch[idx][0]}: 请求成功，榜单为空`)
         }
         genreTotal += apps.length
         apps.forEach((app) => {

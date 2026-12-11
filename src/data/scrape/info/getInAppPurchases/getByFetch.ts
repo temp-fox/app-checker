@@ -76,5 +76,6 @@ export default async function getInAppPurchases(
   return {
     inAppPurchases: inAppPurchasesRes,
     times,
+    checkedAt: Date.now(),
   }
 }

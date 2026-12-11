@@ -8,5 +8,6 @@ export type GetInAppPurchasesProps = {
 export type GetInAppPurchasesResult = {
   inAppPurchases: AppInfo['inAppPurchases']
   times: number
+  checkedAt?: number
   failed?: boolean
 }

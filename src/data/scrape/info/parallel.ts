@@ -405,6 +405,7 @@ export default async function getRegionAppInfo(
               return Promise.resolve({
                 inAppPurchases: cachedData.inAppPurchases,
                 times: cachedData.inAppPurchasesTimes,
+                checkedAt: cachedData.inAppPurchasesCheckedAt,
                 failed: false,
               })
             }
@@ -415,6 +416,7 @@ export default async function getRegionAppInfo(
               return Promise.resolve({
                 inAppPurchases: {},
                 times: 0,
+                checkedAt: Date.now(),
                 failed: false,
               })
             }
@@ -442,12 +444,13 @@ export default async function getRegionAppInfo(
         if (iapFailedCount > 0) console.log(`  └─ ⚠️ 内购爬取失败（超时/被封/页面异常）: ${iapFailedCount} 个`)
 
         res[region] = appInfos.reduce((res, appInfo, j) => {
-          const { inAppPurchases, times, failed } = inAppPurchasesArr[j]
+          const { inAppPurchases, times, checkedAt, failed } = inAppPurchasesArr[j]
           res.push({
             ...appInfo,
             inAppPurchases,
             inAppPurchasesTimes: times,
             inAppPurchasesFailed: failed,
+            ...(checkedAt ? { _inAppPurchasesCheckedAt: checkedAt } : {}),
           })
           return res
         }, [] as AppInfo[])

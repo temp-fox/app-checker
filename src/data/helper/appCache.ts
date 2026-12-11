@@ -5,11 +5,14 @@
 
 import { getStorageAppInfo } from '../storage'
 
-const CACHE_VALID_HOURS = 4 // 缓存有效期：4小时（CI 每2h运行，最多跨2个周期）
+const CACHE_VALID_HOURS = 4 // 元数据缓存有效期：4小时
 const CACHE_VALID_MS = CACHE_VALID_HOURS * 60 * 60 * 1000
+const IAP_CACHE_VALID_HOURS = 12 // 内购价格更新频率低于 App Store 基础价格，单独延长缓存以减少重复页面抓取
+const IAP_CACHE_VALID_MS = IAP_CACHE_VALID_HOURS * 60 * 60 * 1000
 
 export interface CachedAppInfo {
   timestamp: number
+  inAppPurchasesCheckedAt?: number
   price: number
   formattedPrice: string
   inAppPurchases: Record<string, string>
@@ -39,6 +42,13 @@ export function getStorageCached(region: string): StorageAppInfo {
   _storageCache = (result[region as any] || {}) as StorageAppInfo
   _storageCacheRegion = region
   return _storageCache as StorageAppInfo
+}
+
+export function isInAppPurchasesCacheValid(
+  checkedAt?: number,
+  now = Date.now(),
+): boolean {
+  return !!checkedAt && now - checkedAt <= IAP_CACHE_VALID_MS
 }
 
 export function isAppMetadataCacheValid(timestamp?: number): boolean {
@@ -77,13 +87,15 @@ export function getCachedAppInfo(appId: number, region: string): CachedAppInfo |
       return null
     }
 
-    if (!isAppMetadataCacheValid(latestRecord.timestamp)) {
+    const checkedAt = appData._inAppPurchasesCheckedAt
+    if (!isInAppPurchasesCacheValid(checkedAt)) {
       return null
     }
 
-    // 返回缓存的应用信息
+    // 内购检查时间独立于价格变更历史：价格长期不变时仍能有效复用缓存。
     return {
       timestamp: latestRecord.timestamp,
+      inAppPurchasesCheckedAt: checkedAt,
       price: latestRecord.price,
       formattedPrice: latestRecord.formattedPrice,
       inAppPurchases: latestRecord.inAppPurchases,
