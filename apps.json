@@ -2,6 +2,231 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 549033688,
+      "name": {
+        "cn": "SpeakerAngle"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796968539912,
+      "_discountType": "app"
+    },
+    {
+      "id": 995780261,
+      "name": {
+        "cn": "Wordsprout English Pro"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796968553721,
+      "_discountType": "app"
+    },
+    {
+      "id": 1191733600,
+      "name": {
+        "cn": "Traime：出行时间"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796968611045,
+      "_discountType": "app"
+    },
+    {
+      "id": 1248159328,
+      "name": {
+        "cn": "Clickers"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796968611045,
+      "_discountType": "app"
+    },
+    {
+      "id": 1509205035,
+      "name": {
+        "cn": "Learn Burmese: Vocabulary"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796968553721,
+      "_discountType": "app"
+    },
+    {
+      "id": 6830509802,
+      "name": {
+        "cn": "Plusmark: The Nice Counter"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796968539912,
+      "_discountType": "app"
+    },
+    {
+      "id": 6834532136,
+      "name": {
+        "cn": "绘动面捕"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796968539912,
+      "_discountType": "app"
+    },
+    {
+      "id": 6759923005,
+      "name": {
+        "cn": "猫上有钱"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796968542563,
+      "_discountType": "app"
+    },
+    {
+      "id": 6791637234,
+      "name": {
+        "cn": "iWrote: Markdown Writer App"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796968545247,
+      "_discountType": "app"
+    },
+    {
+      "id": 6813769658,
+      "name": {
+        "cn": "爱扁鹊：难经研读工坊"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1796968550658,
+      "_discountType": "app"
+    },
+    {
+      "id": 6842735470,
+      "name": {
+        "cn": "友档 - 好友档案与人情记录"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796968611045,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6829508846,
+      "name": {
+        "cn": "Phone Storage Cleaner: Shiny"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796968611045,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6758022427,
+      "name": {
+        "cn": "Unplug: App Blocker & Focus"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796968611045,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6801816247,
+      "name": {
+        "cn": "Dustly：家务打扫规划"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796968611045,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6762017677,
+      "name": {
+        "cn": "336：戒烟戒电子烟 14天尼古丁戒断助手"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796968611045,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6819013299,
+      "name": {
+        "cn": "Moments: 照片清理"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796968611045,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6741904178,
+      "name": {
+        "cn": "Chair Yoga for Seniors: SitFit"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796968611045,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6781721738,
+      "name": {
+        "cn": "Focus Dim"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796968611045,
+      "_discountType": "app"
+    },
+    {
+      "id": 6835432692,
+      "name": {
+        "cn": "墨稿 · Markdown 编辑器"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796968611045,
+      "_discountType": "app"
+    },
+    {
+      "id": 6756573331,
+      "name": {
+        "cn": ".jot"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1796968611045,
+      "_discountType": "app"
+    },
+    {
       "id": 470476048,
       "name": {
         "cn": "Sleep Bug Pro"
