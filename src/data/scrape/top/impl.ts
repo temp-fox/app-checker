@@ -94,11 +94,17 @@ async function fetchApps(
 
     const tempRes = (await response.json()) as AppTopInfoResponse
 
-    if (!tempRes.feed || !Array.isArray(tempRes.feed.entry)) {
-      throw new Error('invalid RSS response: missing feed.entry array')
+    if (!tempRes.feed) {
+      throw new Error('invalid RSS response: missing feed object')
     }
 
-    tempRes.feed.entry.forEach((appInfo) => {
+    const entries = tempRes.feed.entry
+    if (entries !== undefined && !Array.isArray(entries)) {
+      throw new Error('invalid RSS response: feed.entry is not an array')
+    }
+
+    const validEntries = entries || []
+    validEntries.forEach((appInfo) => {
       const name = appInfo['im:name']?.label
       const id = appInfo['id']?.attributes?.['im:id']
 
