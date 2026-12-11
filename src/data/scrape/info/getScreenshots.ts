@@ -514,57 +514,142 @@ export async function getAppMetadataByAmpApi(
   return result
 }
 
+const SCREENSHOT_LOOKUP_BATCH_SIZE = 200
+const SCREENSHOT_LOOKUP_MAX_ATTEMPTS = 3
+const SCREENSHOT_LOOKUP_TIMEOUT_MS = 15_000
+const SCREENSHOT_LOOKUP_RETRY_DELAY_MS = 1_000
+const SCREENSHOT_LOOKUP_REGIONS: Record<Region, Region[]> = {
+  cn: ['cn', 'hk', 'us'],
+  hk: ['hk', 'cn', 'us'],
+  mo: ['mo', 'hk', 'us'],
+  tw: ['tw', 'hk', 'us'],
+  us: ['us', 'cn', 'hk'],
+  tr: ['tr', 'us', 'cn'],
+  pt: ['pt', 'us', 'cn'],
+}
+
+type ScreenshotLookupFetch = typeof nodeFetch
+
+function hasScreenshots(item: any): boolean {
+  return (Array.isArray(item?.screenshotUrls) && item.screenshotUrls.length > 0) ||
+    (Array.isArray(item?.ipadScreenshotUrls) && item.ipadScreenshotUrls.length > 0)
+}
+
 /**
- * Fallback: Batch-fetch screenshots via iTunes Search /lookup API.
- * This API sometimes returns screenshotUrls as direct links.
- * Used when amp-api fails to return screenshots for certain apps.
+ * Fallback: Batch-fetch screenshots via the public iTunes Lookup API.
+ * Try the requested storefront first, then a small set of nearby/global stores
+ * for IDs that are unavailable there or have no screenshot metadata.
  */
 export async function getScreenshotsByLookup(
   appIds: Array<string | number>,
   region: Region,
+  fetchImpl: ScreenshotLookupFetch = nodeFetch,
 ): Promise<Map<number, ScreenshotResult>> {
   const result = new Map<number, ScreenshotResult>()
+  const countryStats: Record<string, { queried: number; hits: number }> = {}
+  const lookupRegions = SCREENSHOT_LOOKUP_REGIONS[region]
+  const appIdBatches: Array<Array<string | number>> = []
 
-  // iTunes lookup API supports up to 200 IDs per request
-  const batchSize = 200
-  for (let i = 0; i < appIds.length; i += batchSize) {
-    const batchIds = appIds.slice(i, i + batchSize)
-    const idsParam = batchIds.join(',')
-    const url = `https://itunes.apple.com/lookup?id=${idsParam}&country=${region}`
+  for (let i = 0; i < appIds.length; i += SCREENSHOT_LOOKUP_BATCH_SIZE) {
+    appIdBatches.push(appIds.slice(i, i + SCREENSHOT_LOOKUP_BATCH_SIZE))
+  }
 
-    try {
-      const response = await nodeFetch(url, {
-        headers: {
-          Accept: 'application/json',
-          'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)',
-        },
-      })
+  let stopAfterServiceError = false
 
-      if (!response.ok) continue
+  for (const country of lookupRegions) {
+    if (stopAfterServiceError) break
 
-      const json = (await response.json()) as any
-      const results = json?.results
-      if (!Array.isArray(results)) continue
+    for (const batch of appIdBatches) {
+      const unresolvedIds = batch.filter((id) => !result.has(Number(id)))
+      if (unresolvedIds.length === 0) continue
 
-      for (const item of results) {
-        const id = item.trackId
-        if (!id) continue
+      countryStats[country] ||= { queried: 0, hits: 0 }
+      countryStats[country].queried += unresolvedIds.length
+      const idsParam = unresolvedIds.join(',')
+      const url = `https://itunes.apple.com/lookup?id=${idsParam}&country=${country}`
+      let json: any = null
+      let lastStatus = 0
+      let lastError = ''
 
-        const screenshotUrls: string[] = Array.isArray(item.screenshotUrls)
-          ? item.screenshotUrls
-          : []
-        const ipadScreenshotUrls: string[] = Array.isArray(item.ipadScreenshotUrls)
-          ? item.ipadScreenshotUrls
-          : []
+      for (let attempt = 1; attempt <= SCREENSHOT_LOOKUP_MAX_ATTEMPTS; attempt++) {
+        const controller = new AbortController()
+        const timeoutId = setTimeout(
+          () => controller.abort(),
+          SCREENSHOT_LOOKUP_TIMEOUT_MS,
+        )
 
-        if (screenshotUrls.length > 0 || ipadScreenshotUrls.length > 0) {
-          result.set(id, { screenshotUrls, ipadScreenshotUrls })
+        try {
+          const response = await fetchImpl(url, {
+            headers: {
+              Accept: 'application/json',
+              'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)',
+            },
+            signal: controller.signal,
+          })
+
+          if (!response.ok) {
+            lastStatus = response.status
+            lastError = `HTTP ${response.status}`
+            if (
+              attempt < SCREENSHOT_LOOKUP_MAX_ATTEMPTS &&
+              (response.status === 429 || response.status >= 500)
+            ) {
+              await sleep(SCREENSHOT_LOOKUP_RETRY_DELAY_MS * attempt)
+              continue
+            }
+            break
+          }
+
+          json = await response.json()
+          lastError = ''
+          break
+        } catch (error) {
+          lastError = String((error as Error)?.message || error)
+          if (attempt < SCREENSHOT_LOOKUP_MAX_ATTEMPTS) {
+            await sleep(SCREENSHOT_LOOKUP_RETRY_DELAY_MS * attempt)
+          }
+        } finally {
+          clearTimeout(timeoutId)
         }
       }
-    } catch (error) {
-      console.warn(`iTunes lookup 截图降级失败 (batch ${i / batchSize + 1}):`, error)
+
+      if (!Array.isArray(json?.results)) {
+        console.warn(
+          `iTunes lookup 截图回退失败 (${country}, ${unresolvedIds.length} IDs): ${lastError || `invalid response${lastStatus ? ` HTTP ${lastStatus}` : ''}`}`,
+        )
+        if (lastStatus === 429 || lastStatus >= 500) {
+          stopAfterServiceError = true
+          break
+        }
+        continue
+      }
+
+      for (const item of json.results) {
+        const id = Number(item?.trackId)
+        if (!Number.isFinite(id) || !hasScreenshots(item)) continue
+
+        const screenshotUrls = Array.isArray(item.screenshotUrls)
+          ? item.screenshotUrls
+          : []
+        const ipadScreenshotUrls = Array.isArray(item.ipadScreenshotUrls)
+          ? item.ipadScreenshotUrls
+          : []
+        result.set(id, { screenshotUrls, ipadScreenshotUrls })
+        countryStats[country].hits++
+      }
     }
   }
+
+  const stats = lookupRegions
+    .map((country) => {
+      const countryStat = countryStats[country]
+      return countryStat
+        ? `${country}: 查询 ${countryStat.queried}, 补图 ${countryStat.hits}`
+        : ''
+    })
+    .filter(Boolean)
+    .join(' | ')
+  console.log(`iTunes lookup 截图回退统计: ${stats || '无待查询应用'}`)
 
   return result
 }
