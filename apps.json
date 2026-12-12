@@ -2,6 +2,593 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 284700702,
+      "name": {
+        "cn": "iRetroPhone - Rotary Dialer"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797087026659,
+      "_discountType": "app"
+    },
+    {
+      "id": 323373347,
+      "name": {
+        "cn": "Password Manager Data Vault"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797087018101,
+      "_discountType": "app"
+    },
+    {
+      "id": 525409249,
+      "name": {
+        "cn": "Java程序员面试大全"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797087017814,
+      "_discountType": "app"
+    },
+    {
+      "id": 785838210,
+      "name": {
+        "cn": "歌曲调性检测 | 乐理"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797087021006,
+      "_discountType": "app"
+    },
+    {
+      "id": 945633106,
+      "name": {
+        "cn": "Cozmic Zoom"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797087026645,
+      "_discountType": "app"
+    },
+    {
+      "id": 1037609930,
+      "name": {
+        "cn": "C-System CBA Accordion Tutor"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797087021006,
+      "_discountType": "app"
+    },
+    {
+      "id": 1080772571,
+      "name": {
+        "cn": "Acana Textile Care"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797087017814,
+      "_discountType": "app"
+    },
+    {
+      "id": 1228488616,
+      "name": {
+        "cn": "护士考试大全"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797087029811,
+      "_discountType": "app"
+    },
+    {
+      "id": 1317670884,
+      "name": {
+        "cn": "Scuba Calendar"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797087015306,
+      "_discountType": "app"
+    },
+    {
+      "id": 1494959592,
+      "name": {
+        "cn": "AI卡路里计算器 One"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797087092638,
+      "_discountType": "iap"
+    },
+    {
+      "id": 1613900092,
+      "name": {
+        "cn": "闪电龟-好玩又好用的生成纯色图片"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797087023705,
+      "_discountType": "app"
+    },
+    {
+      "id": 1660442751,
+      "name": {
+        "cn": "Vocal Tune PRO"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797087021006,
+      "_discountType": "app"
+    },
+    {
+      "id": 6787944505,
+      "name": {
+        "cn": "CheckFlow:门店巡检检查表 点检"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797087012352,
+      "_discountType": "app"
+    },
+    {
+      "id": 6793513369,
+      "name": {
+        "cn": "Arraytide: netCDF Explorer"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797087012465,
+      "_discountType": "app"
+    },
+    {
+      "id": 6752542780,
+      "name": {
+        "cn": "Quaver 节奏练习｜节拍器与鼓机"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797087012375,
+      "_discountType": "app"
+    },
+    {
+      "id": 6820041850,
+      "name": {
+        "cn": "小白药箱-家里药箱，一目了然"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797087012375,
+      "_discountType": "app"
+    },
+    {
+      "id": 6790952504,
+      "name": {
+        "cn": "Lidhra: Debrid Downloader"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797087012375,
+      "_discountType": "app"
+    },
+    {
+      "id": 6795057750,
+      "name": {
+        "cn": "文件管理-es文件管理器"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797087018101,
+      "_discountType": "app"
+    },
+    {
+      "id": 6775932532,
+      "name": {
+        "cn": "租赁押金台账2026"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797087018101,
+      "_discountType": "app"
+    },
+    {
+      "id": 6801799964,
+      "name": {
+        "cn": "iY2K"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797087018170,
+      "_discountType": "app"
+    },
+    {
+      "id": 6818719570,
+      "name": {
+        "cn": "Ataraxia –– Noise Sculptor"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797087021006,
+      "_discountType": "app"
+    },
+    {
+      "id": 6820855070,
+      "name": {
+        "cn": "迷雾地图 FogMap：点亮你的世界"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797087023705,
+      "_discountType": "app"
+    },
+    {
+      "id": 6845091929,
+      "name": {
+        "cn": "团团踩点"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797087023705,
+      "_discountType": "app"
+    },
+    {
+      "id": 6844805430,
+      "name": {
+        "cn": "无鸦运动 - 运动健康专家"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797087023942,
+      "_discountType": "app"
+    },
+    {
+      "id": 6808968565,
+      "name": {
+        "cn": "无鸦心率 - 心跳检测"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797087023942,
+      "_discountType": "app"
+    },
+    {
+      "id": 6804448837,
+      "name": {
+        "cn": "简衡"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797087023942,
+      "_discountType": "app"
+    },
+    {
+      "id": 6845463976,
+      "name": {
+        "cn": "Put Out The Sun!"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797087026658,
+      "_discountType": "app"
+    },
+    {
+      "id": 6819582057,
+      "name": {
+        "cn": "电车声浪 - EV Engine Sound"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797087026659,
+      "_discountType": "app"
+    },
+    {
+      "id": 6820909313,
+      "name": {
+        "cn": "一模一样小岛 - 找相同配对"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797087026645,
+      "_discountType": "app"
+    },
+    {
+      "id": 6833451550,
+      "name": {
+        "cn": "Seeora - 实况拼图·九宫格切图·裸眼3D照片书"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797087092638,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6815899323,
+      "name": {
+        "cn": "Kokoro Ryo - 语音日记与日程"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797087092638,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6816061418,
+      "name": {
+        "cn": "提词器：看稿录视频与口播提示"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797087092638,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6776691961,
+      "name": {
+        "cn": "足迹世界 - 走过的路，点亮你的世界"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797087092638,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6815191227,
+      "name": {
+        "cn": "TodoSub - 订阅管理"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797087092638,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6752590613,
+      "name": {
+        "cn": "WiFi Speed Test & Scanner: WSQ"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797087092638,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6787339001,
+      "name": {
+        "cn": "ZIP & RAR Extractor - ZipZ"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797087092638,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6785374058,
+      "name": {
+        "cn": "Scan to PDF - ScanTap"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797087092638,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6753932020,
+      "name": {
+        "cn": "Sound & Decibel Meter - dBScan"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797087092638,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6755372851,
+      "name": {
+        "cn": "Voice Changer & Modulator: EQO"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797087092638,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6755668026,
+      "name": {
+        "cn": "Video Reverser - FlipVid"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797087092638,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6752006550,
+      "name": {
+        "cn": "Reverse Audio & Play - RevPlay"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797087092638,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6757689682,
+      "name": {
+        "cn": "Weight Loss Tracker - WellFit"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797087092638,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6753737987,
+      "name": {
+        "cn": "Newborn Baby Tracker - BabyQ"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797087092638,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6836932159,
+      "name": {
+        "cn": "模拟养娃：趣味攒钱·养成存钱罐"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797087092638,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6739714423,
+      "name": {
+        "cn": "修图调色·电影胶片滤镜: Cinetune"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797087092638,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6749329943,
+      "name": {
+        "cn": "Offline Music Player Pro"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797087092638,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6819392966,
+      "name": {
+        "cn": "RENN: VHS 复古相机 & 滤镜特效"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797087092638,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6762233250,
+      "name": {
+        "cn": "Flashcards Pro+: SRS"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797087092638,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6805253423,
+      "name": {
+        "cn": "Keepr: Photo Organizer & Vault"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797087092638,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6818821403,
+      "name": {
+        "cn": "枝序"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797087092638,
+      "_discountType": "app"
+    },
+    {
+      "id": 6804615232,
+      "name": {
+        "cn": "MomentWalls：片刻艺术壁纸"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797087092638,
+      "_discountType": "app"
+    },
+    {
+      "id": 6758924395,
+      "name": {
+        "cn": "CutCat: App 截图制作器"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797087092638,
+      "_discountType": "app"
+    },
+    {
+      "id": 6757536481,
+      "name": {
+        "cn": "WrapsShop"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797087092638,
+      "_discountType": "app"
+    },
+    {
       "id": 533447500,
       "name": {
         "cn": "LP Old Norse"
