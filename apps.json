@@ -2,6 +2,392 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 533447500,
+      "name": {
+        "cn": "LP Old Norse"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031937012,
+      "_discountType": "app"
+    },
+    {
+      "id": 562857405,
+      "name": {
+        "cn": "PDF转换器专家"
+      },
+      "addType": "external",
+      "addSource": "GoFans",
+      "_shouldBePaid": true,
+      "_externalSource": "GoFans",
+      "_externalSourceFirstSeen": 1797031980133,
+      "_discountType": "app"
+    },
+    {
+      "id": 915761815,
+      "name": {
+        "cn": "iFretless Brass"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031931345,
+      "_discountType": "app"
+    },
+    {
+      "id": 955064947,
+      "name": {
+        "cn": "iHerd: Border Collie Magazine"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031941980,
+      "_discountType": "app"
+    },
+    {
+      "id": 1419897009,
+      "name": {
+        "cn": "Ad blocker - 广告拦截器"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031928578,
+      "_discountType": "app"
+    },
+    {
+      "id": 1535485326,
+      "name": {
+        "cn": "GRE Math Knight"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031937012,
+      "_discountType": "app"
+    },
+    {
+      "id": 1644672889,
+      "name": {
+        "cn": "Stylophone"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031931345,
+      "_discountType": "app"
+    },
+    {
+      "id": 6841737465,
+      "name": {
+        "cn": "动漫共和国—海量热门番名迷踪"
+      },
+      "addType": "auto",
+      "addSource": "paid-top-all",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031920248,
+      "_discountType": "app"
+    },
+    {
+      "id": 6834208481,
+      "name": {
+        "cn": "新意CRM"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031922856,
+      "_discountType": "app"
+    },
+    {
+      "id": 6809170182,
+      "name": {
+        "cn": "云相册 - 让相册库回到你手里"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031923023,
+      "_discountType": "app"
+    },
+    {
+      "id": 6745995956,
+      "name": {
+        "cn": "Video to Photo Sequence"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031925591,
+      "_discountType": "app"
+    },
+    {
+      "id": 6787284780,
+      "name": {
+        "cn": "PlateGuide"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031928578,
+      "_discountType": "app"
+    },
+    {
+      "id": 6840939420,
+      "name": {
+        "cn": "精品日历 - 高颜值无广告"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031928578,
+      "_discountType": "app"
+    },
+    {
+      "id": 6748193583,
+      "name": {
+        "cn": "剪切板+ 连续复制粘贴键盘"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031928578,
+      "_discountType": "app"
+    },
+    {
+      "id": 6839985712,
+      "name": {
+        "cn": "片场时间"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031928578,
+      "_discountType": "app"
+    },
+    {
+      "id": 6839846234,
+      "name": {
+        "cn": "Phemo 一日万言"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031928578,
+      "_discountType": "app"
+    },
+    {
+      "id": 6816742620,
+      "name": {
+        "cn": "PromptWatch Teleprompter"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031928578,
+      "_discountType": "app"
+    },
+    {
+      "id": 6829391113,
+      "name": {
+        "cn": "真視"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031928556,
+      "_discountType": "app"
+    },
+    {
+      "id": 6827122813,
+      "name": {
+        "cn": "Hyperstereo"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031928556,
+      "_discountType": "app"
+    },
+    {
+      "id": 6806732072,
+      "name": {
+        "cn": "Wheel View"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031928556,
+      "_discountType": "app"
+    },
+    {
+      "id": 6802656206,
+      "name": {
+        "cn": "PixBox – Photo File Manager"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031928556,
+      "_discountType": "app"
+    },
+    {
+      "id": 6818691216,
+      "name": {
+        "cn": "泊迹 - 自动记录停车位置"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031931371,
+      "_discountType": "app"
+    },
+    {
+      "id": 6775906542,
+      "name": {
+        "cn": "调音器 · Baro"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031931345,
+      "_discountType": "app"
+    },
+    {
+      "id": 6834489323,
+      "name": {
+        "cn": "Vespertine"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031931345,
+      "_discountType": "app"
+    },
+    {
+      "id": 6788885672,
+      "name": {
+        "cn": "Attempo"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031931345,
+      "_discountType": "app"
+    },
+    {
+      "id": 6792789164,
+      "name": {
+        "cn": "释放岗位"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031934196,
+      "_discountType": "app"
+    },
+    {
+      "id": 6817344675,
+      "name": {
+        "cn": "Bindette: 有声书制作工具"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031934196,
+      "_discountType": "app"
+    },
+    {
+      "id": 6823412732,
+      "name": {
+        "cn": "DreamCue 清醒梦练习"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031934169,
+      "_discountType": "app"
+    },
+    {
+      "id": 6815635082,
+      "name": {
+        "cn": "Needle In A Haystack Simulator"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031937036,
+      "_discountType": "app"
+    },
+    {
+      "id": 6836679395,
+      "name": {
+        "cn": "数字工厂：编程闯关"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031937012,
+      "_discountType": "app"
+    },
+    {
+      "id": 6838645957,
+      "name": {
+        "cn": "儿童专注力训练 - 专业高效提高专注力"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031937012,
+      "_discountType": "app"
+    },
+    {
+      "id": 6813385953,
+      "name": {
+        "cn": "词核 - 离线英语背单词与词汇学习"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031937012,
+      "_discountType": "app"
+    },
+    {
+      "id": 6805137163,
+      "name": {
+        "cn": "作伴 - 学习搭子 陪学监督"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031937012,
+      "_discountType": "app"
+    },
+    {
+      "id": 6791703726,
+      "name": {
+        "cn": "德州扑克教练"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031937012,
+      "_discountType": "app"
+    },
+    {
+      "id": 6753140307,
+      "name": {
+        "cn": "TrimPDF: Margin Crop Viewer"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797031939653,
+      "_discountType": "app"
+    },
+    {
       "id": 549033688,
       "name": {
         "cn": "SpeakerAngle"
@@ -6672,7 +7058,8 @@
       "addSource": "paid-top",
       "_shouldBePaid": true,
       "_externalSourceFirstSeen": 1796341884673,
-      "_discountType": "app"
+      "_discountType": "app",
+      "allowNotification": false
     },
     {
       "id": 6802308517,
@@ -14907,7 +15294,8 @@
       "addSource": "paid-top",
       "_shouldBePaid": true,
       "_externalSourceFirstSeen": 1790746817483,
-      "_discountType": "app"
+      "_discountType": "app",
+      "allowNotification": false
     },
     {
       "id": 6804756535,
@@ -14918,7 +15306,8 @@
       "addSource": "paid-top",
       "_shouldBePaid": true,
       "_externalSourceFirstSeen": 1790746817483,
-      "_discountType": "app"
+      "_discountType": "app",
+      "allowNotification": false
     },
     {
       "id": 6804756267,
@@ -36805,7 +37194,8 @@
       "_shouldBePaid": true,
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1786680413477,
-      "_discountType": "app"
+      "_discountType": "app",
+      "allowNotification": false
     },
     {
       "id": 6799132221,
