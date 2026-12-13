@@ -1,10 +1,13 @@
-import nodeFetch from 'node-fetch'
 import { getCachedAppMetadata } from '../../helper/appCache'
+import { fetchJsonWithTimeout } from '../../utils'
 
 /**
  * https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/Searching.html#//apple_ref/doc/uid/TP40017632-CH5-SW1
  */
 const BASE_URL = 'https://itunes.apple.com/lookup'
+const LOOKUP_TIMEOUT_MS = 20_000
+const LOOKUP_MAX_ATTEMPTS = 3
+const LOOKUP_RETRY_DELAY_MS = 1_500
 
 interface GetAppInfoOptions {
   preferCache?: boolean
@@ -62,31 +65,54 @@ export async function fetchAppInfoByLookup(
   region: Region,
   log: string,
 ): Promise<RequestAppInfo[]> {
-  let res: RequestAppInfo[] = []
-  try {
-    const tempRes = (await nodeFetch(getUrl(appIds, region), {
-      method: 'GET',
-      headers: {
-        Accept: '*/*',
-      },
-    }).then((res) => res.json())) as ResponseResult
+  for (let attempt = 1; attempt <= LOOKUP_MAX_ATTEMPTS; attempt++) {
+    try {
+      const { ok, status, statusText, data, rawText } =
+        await fetchJsonWithTimeout<ResponseResult>(
+          getUrl(appIds, region),
+          {
+            method: 'GET',
+            headers: {
+              Accept: '*/*',
+            },
+          },
+          LOOKUP_TIMEOUT_MS,
+        )
 
-    const errorMessage = tempRes.errorMessage
+      if (!ok) {
+        const retryable = status === 429 || status >= 500
+        if (retryable && attempt < LOOKUP_MAX_ATTEMPTS) {
+          console.warn(
+            `${log} getAppInfo HTTP ${status} ${statusText}，第 ${attempt}/${LOOKUP_MAX_ATTEMPTS} 次重试`,
+          )
+          await new Promise((r) => setTimeout(r, LOOKUP_RETRY_DELAY_MS * attempt))
+          continue
+        }
+        console.error(
+          `${log} getAppInfo HTTP ${status} ${statusText}: ${rawText.slice(0, 120)}`,
+        )
+        return []
+      }
 
-    if (errorMessage) {
-      throw errorMessage
-    }
+      if (data?.errorMessage) {
+        throw new Error(data.errorMessage)
+      }
 
-    res = (tempRes as ResponseResult).results
-  } catch (error) {
-    console.error('getAppInfo request error:', error)
-    const errorMsg = typeof error === 'string' ? error : error?.toString?.() || ''
-    if (errorMsg.includes('SyntaxError: Unexpected token < in JSON at position 0')) {
-      res = await fetchAppInfoByLookup(appIds, region, log)
+      return Array.isArray(data?.results) ? data.results : []
+    } catch (error) {
+      const errMsg = error instanceof Error ? error.message : String(error)
+      if (attempt < LOOKUP_MAX_ATTEMPTS) {
+        console.warn(
+          `${log} getAppInfo 请求异常（第 ${attempt}/${LOOKUP_MAX_ATTEMPTS} 次）: ${errMsg}`,
+        )
+        await new Promise((r) => setTimeout(r, LOOKUP_RETRY_DELAY_MS * attempt))
+        continue
+      }
+      console.error(`${log} getAppInfo request error:`, error)
     }
   }
 
-  return res
+  return []
 }
 
 export default async function getAppInfo(

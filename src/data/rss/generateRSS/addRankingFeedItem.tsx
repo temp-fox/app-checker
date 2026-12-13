@@ -55,18 +55,23 @@ export default function addRankingFeedItem(props: {
 
   const { allCount, manualCount, autoCount, externalCount, disabledCount } =
     getCount(appConfig)
-  const storageAppInfo = regionStorageAppInfo[region]
-  const regionAppIds = Object.keys(storageAppInfo)
+  const storageAppInfo = regionStorageAppInfo[region] || {}
+  const regionAppIdSet = new Set(Object.keys(storageAppInfo))
   const { regionAppConfig, disableApps, idDisableMap } = appConfig.reduce(
     (res, item) => {
       const { id, allowNotification, addType } = item
-      const isInclude = regionAppIds.includes(`${id}`)
+      const isInclude = regionAppIdSet.has(`${id}`)
 
       if (isInclude) {
         res.regionAppConfig.push(item)
         if (allowNotification === false) {
           const appInfo = storageAppInfo[id]
-          res.disableApps.push({ id, name: appInfo.name, addType, addSource: item.addSource })
+          res.disableApps.push({
+            id,
+            name: appInfo?.name || t('获取名称失败'),
+            addType,
+            addSource: item.addSource,
+          })
           res.idDisableMap[id] = true
         }
       }
@@ -92,14 +97,14 @@ export default function addRankingFeedItem(props: {
     disabledCount: regionDisabledCount,
   } = getCount(regionAppConfig)
 
-  const monthlyDiscountStats = regionMonthlyDiscountStats[region]
+  const monthlyDiscountStats = regionMonthlyDiscountStats[region] || {}
 
   const sortMonthlyDiscountStats = Object.entries(monthlyDiscountStats)
     .sort(([, { all: count1 }], [, { all: count2 }]) => {
       return count2 - count1
     })
     .map(([appId, stats]) => {
-      const { all, price, inAppPurchase } = stats
+      const { all, price, inAppPurchase = {} } = stats || { all: 0, price: 0, inAppPurchase: {} }
       const appInfo = storageAppInfo[appId]
       const inAppPurchasesInfo: Array<{ name: string; count: number }> =
         Object.entries(inAppPurchase)
@@ -108,7 +113,7 @@ export default function addRankingFeedItem(props: {
 
       return {
         appId,
-        name: appInfo.name || t('获取名称失败'),
+        name: appInfo?.name || t('获取名称失败'),
         all,
         price,
         inAppPurchasesInfo,

@@ -8,8 +8,8 @@ import { OODataParser } from './parsers/oodata'
 import { WarmDayParser } from './parsers/warmday'
 import { ITHomeParser } from './parsers/ithome'
 import type { IParser, ParseResult, ExternalAppInfo } from './types'
-import { writeFileSync, readFileSync, existsSync } from 'fs'
-import { join } from 'path'
+import { writeFileSync, readFileSync, existsSync, mkdirSync } from 'fs'
+import { join, resolve } from 'path'
 import { getTodayCacheFileName, getChinaDateStr } from './utils'
 
 /**
@@ -38,13 +38,13 @@ class ExternalCache {
   private cacheFile: string
   private cachedAppIds: Set<string>
   
-  constructor(baseDir: string = '.') {
-    this.cacheDir = join(baseDir, 'src', 'data', 'scrape', 'external', '.cache')
+  constructor(cacheDir: string = resolve(__dirname, '.cache')) {
+    this.cacheDir = cacheDir
     this.cacheFile = join(this.cacheDir, getTodayCacheFileName())
     this.cachedAppIds = new Set()
     this.loadCache()
   }
-  
+
   /**
    * 加载今天的缓存
    */
@@ -52,8 +52,7 @@ class ExternalCache {
     try {
       // 创建缓存目录
       if (!existsSync(this.cacheDir)) {
-        const fs = require('fs')
-        fs.mkdirSync(this.cacheDir, { recursive: true })
+        mkdirSync(this.cacheDir, { recursive: true })
       }
       
       if (existsSync(this.cacheFile)) {

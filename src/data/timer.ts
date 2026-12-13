@@ -1,40 +1,46 @@
-import { isEmpty } from 'lodash'
-
 const state: Record<
   string,
   {
     start: number
     end: number
+    accumulatedMs: number
+    running: boolean
   }
 > = {}
 
 function start(key: string) {
-  if (!isEmpty(state[key])) {
-    console.error(`${key}已经开始`)
+  const timestamp = Date.now()
+  const existing = state[key]
+  if (existing && existing.running) {
+    console.warn(`${key}已经在运行，重置本次开始时间`)
+    existing.start = timestamp
     return
   }
-  const timestamp = Date.now()
   console.info(`${key} 开始`)
 
   state[key] = {
     start: timestamp,
     end: timestamp,
+    accumulatedMs: existing ? existing.accumulatedMs : 0,
+    running: true,
   }
 }
 
 function end(key: string) {
-  if (isEmpty(state[key])) {
+  const existing = state[key]
+  if (!existing || !existing.running) {
     console.error(`${key}并未开始`)
     return
   }
   console.info(`${key} 结束`)
-  state[key].end = Date.now()
+  const now = Date.now()
+  existing.end = now
+  existing.accumulatedMs += Math.max(0, now - existing.start)
+  existing.running = false
 }
 
-function getDistance(start: number, end: number) {
-  const difference = end - start
-
-  if (difference === 0) return `0s`
+function getDistance(difference: number) {
+  if (difference <= 0) return `0s`
 
   // 将差值转换为小时、分钟和秒
   const hours = Math.floor(difference / (1000 * 60 * 60))
@@ -60,8 +66,11 @@ function getDistance(start: number, end: number) {
 
 function summarize() {
   const sum = Object.entries(state).reduce((res, [key, time]) => {
-    res[key] = getDistance(time.start, time.end)
-    console.info(`${key} 耗时：${getDistance(time.start, time.end)}`)
+    const totalMs = time.running
+      ? time.accumulatedMs + Math.max(0, Date.now() - time.start)
+      : time.accumulatedMs
+    res[key] = getDistance(totalMs)
+    console.info(`${key} 耗时：${res[key]}`)
     return res
   }, {})
 

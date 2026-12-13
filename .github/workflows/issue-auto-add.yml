@@ -7,19 +7,26 @@ on:
 env:
   TZ: Asia/Shanghai
 
+concurrency:
+  group: issue-auto-add-main
+  cancel-in-progress: false
+
 jobs:
   process-issue:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
     permissions:
       issues: write
       contents: write
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Setup Node.js
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v4
         with:
-          node-version: '18'
+          node-version: '20'
 
       - name: Install dependencies
         run: npm i -g pnpm && pnpm i --no-frozen-lockfile
@@ -28,7 +35,7 @@ jobs:
         uses: actions/github-script@v6
         with:
           script: |
-            github.rest.issues.createComment({
+            await github.rest.issues.createComment({
               issue_number: context.issue.number,
               owner: context.repo.owner,
               repo: context.repo.repo,
@@ -53,25 +60,46 @@ jobs:
         id: commit
         if: success()
         run: |
-          if git status -s | grep -q .; then
+          set -euo pipefail
+          if git status -s -- apps.json | grep -q .; then
             git add apps.json
-            git commit -m "feat: 从 Issue #${{ github.event.issue.number }} 添加应用" || true
+            git commit -m "feat: 从 Issue #${{ github.event.issue.number }} 添加应用"
             echo "has_changes=true" >> $GITHUB_OUTPUT
           else
             echo "has_changes=false" >> $GITHUB_OUTPUT
           fi
 
       - name: Push changes
-        if: steps.commit.outputs.has_changes == 'true'
+        id: push
+        if: success() && steps.commit.outputs.has_changes == 'true'
         run: |
-          git pull --rebase origin main || true
-          git push origin main
+          set -euo pipefail
+          max_attempts=5
+          attempt=1
+          while [ "$attempt" -le "$max_attempts" ]; do
+            echo "Push attempt ${attempt}/${max_attempts}"
+            git fetch origin main
+            if ! git rebase -X theirs origin/main; then
+              git rebase --abort || true
+              exit 1
+            fi
+            if git push origin HEAD:main; then
+              echo "Push succeeded"
+              exit 0
+            fi
+            attempt=$((attempt + 1))
+            sleep $((attempt * 2))
+          done
+          echo "Exhausted ${max_attempts} push attempts"
+          exit 1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Post Result Comment
         if: always()
         uses: actions/github-script@v6
+        env:
+          PUSH_OUTCOME: ${{ steps.push.outcome }}
         with:
           script: |
             const fs = require('fs')
@@ -82,6 +110,14 @@ jobs:
               result = {
                 status: 'error',
                 error: '脚本执行异常，未生成结果文件',
+                addedApps: [], failedApps: [], existingApps: []
+              }
+            }
+
+            if (process.env.PUSH_OUTCOME === 'failure') {
+              result = {
+                status: 'error',
+                error: '写入 apps.json 后推送仓库失败，请稍后重试',
                 addedApps: [], failedApps: [], existingApps: []
               }
             }

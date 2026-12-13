@@ -5,14 +5,15 @@
  */
 
 import crypto from 'crypto'
-import fetch from 'node-fetch'
 import type { IParser, ParseResult, ExternalAppInfo } from '../types'
 import { extractAppId, isValidAppStoreUrl } from '../utils'
+import { fetchJsonWithTimeout } from '../../../utils'
 
-// Bmob API 配置
-const SECRET_KEY = 'fbd32102704c8b1f'
-const SECURITY_CODE = '9Y~[]aX5m[kSbN*w'
+// Bmob API 配置（支持环境变量覆盖）
+const SECRET_KEY = process.env.WARMDAY_BMOB_SECRET_KEY || 'fbd32102704c8b1f'
+const SECURITY_CODE = process.env.WARMDAY_BMOB_SECURITY_CODE || '9Y~[]aX5m[kSbN*w'
 const SERVER_VERSION = 10
+const FETCH_TIMEOUT_MS = 15_000
 
 interface WarmDayAppExt {
   title?: string
@@ -153,13 +154,17 @@ export class WarmDayParser implements IParser {
     const qs = new URLSearchParams(params).toString()
     const fullUrl = baseUrl + route + (qs ? '?' + qs : '')
 
-    const response = await fetch(fullUrl, { headers })
+    const response = await fetchJsonWithTimeout<any>(
+      fullUrl,
+      { headers },
+      FETCH_TIMEOUT_MS,
+    )
 
     if (!response.ok) {
       throw new Error(`Bmob API HTTP ${response.status}: ${response.statusText}`)
     }
 
-    return response.json()
+    return response.data
   }
 
   /**

@@ -4,21 +4,11 @@
  * 每日限免应用 RSS 源
  */
 
-import fetch from 'node-fetch'
 import type { IParser, ParseResult, ExternalAppInfo } from '../types'
-import { extractAppId, isValidAppStoreUrl, normalizeAppStoreUrl } from '../utils'
+import { extractAppId } from '../utils'
+import { fetchJsonWithTimeout, fetchTextWithTimeout } from '../../../utils'
 
-const FETCH_TIMEOUT_MS = 10000
-
-function fetchWithTimeout(url: string, init: Parameters<typeof fetch>[1] = {}, timeout = FETCH_TIMEOUT_MS) {
-  const controller = new AbortController()
-  const timeoutId = setTimeout(() => controller.abort(), timeout)
-
-  return fetch(url, {
-    ...init,
-    signal: controller.signal,
-  }).finally(() => clearTimeout(timeoutId))
-}
+const FETCH_TIMEOUT_MS = 10_000
 
 export class OODataParser implements IParser {
   private readonly SOURCE_NAME = 'OODATA'
@@ -40,17 +30,21 @@ export class OODataParser implements IParser {
       console.log(`[${this.SOURCE_NAME}] 开始抓取: ${url}`)
       
       // 1. 获取 RSS XML
-      const response = await fetch(url, {
-        headers: {
-          'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',
-        }
-      })
-      
+      const response = await fetchTextWithTimeout(
+        url,
+        {
+          headers: {
+            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',
+          },
+        },
+        FETCH_TIMEOUT_MS,
+      )
+
       if (!response.ok) {
         throw new Error(`HTTP ${response.status}: ${response.statusText}`)
       }
-      
-      const xmlText = await response.text()
+
+      const xmlText = response.text
 
       // 2. 按 <item> 逐条解析，只处理最近 24 小时内的条目
       const items = xmlText.match(/<item>[\s\S]*?<\/item>/gi) || []
@@ -195,13 +189,13 @@ export class OODataParser implements IParser {
     try {
       // 查询全球 iTunes API（不限制国家）
       const apiUrl = `https://itunes.apple.com/lookup?id=${appId}`
-      const response = await fetchWithTimeout(apiUrl)
-      
-      if (!response.ok) {
+      const response = await fetchJsonWithTimeout<any>(apiUrl, {}, FETCH_TIMEOUT_MS)
+
+      if (!response.ok || !response.data) {
         return null
       }
-      
-      const data = await response.json() as any
+
+      const data = response.data
       
       // 检查应用是否存在
       if (!data.results || data.results.length === 0) {

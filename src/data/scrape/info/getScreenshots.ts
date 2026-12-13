@@ -1,5 +1,9 @@
 import nodeFetch from 'node-fetch'
 import { chromium, Browser } from 'playwright'
+import { fetchJsonWithTimeout, fetchTextWithTimeout } from '../../utils'
+
+const AMP_API_TIMEOUT_MS = 15_000
+const PAGE_FALLBACK_TIMEOUT_MS = 15_000
 
 export interface ScreenshotResult {
   screenshotUrls: string[]
@@ -19,6 +23,8 @@ const EMPTY_RESULT: ScreenshotResult = {
 
 // Module-level token cache — keyed by region.
 const tokenCache = new Map<Region, string>()
+// 同进程内已尝试失败的地区不再重复启动浏览器，避免反复阻塞或刷屏报错
+const tokenFailedRegions = new Set<Region>()
 
 // Shared Playwright browser instance for token extraction.
 let tokenBrowser: Browser | null = null
@@ -34,25 +40,33 @@ const TOKEN_ACQUIRE_TIMEOUT_MS = 45_000
  * headed to any amp-api URL.  The caller wires this into a Promise.race so a
  * total-deadline is always enforced.
  */
-function raceTokenOnPage(page: any, url: string, timeoutMs: number): Promise<string> {
-  return new Promise<string>((resolve, reject) => {
-    const timer = setTimeout(() => reject(new Error('timeout')), timeoutMs)
+function raceTokenOnPage(page: any, url: string, timeoutMs: number): Promise<string | null> {
+  return new Promise<string | null>((resolve) => {
+    let settled = false
+
+    const finish = (token: string | null) => {
+      if (settled) return
+      settled = true
+      clearTimeout(timer)
+      page.removeListener('request', onRequest)
+      resolve(token)
+    }
+
+    const timer = setTimeout(() => finish(null), timeoutMs)
 
     const onRequest = (request: any) => {
       const reqUrl = request.url()
       if (reqUrl.includes('amp-api') || reqUrl.includes('amp-api-edge') || reqUrl.includes('amp-api-search-edge')) {
         const auth = request.headers()['authorization']
         if (auth && auth.startsWith('Bearer ')) {
-          clearTimeout(timer)
-          page.removeListener('request', onRequest)
-          resolve(auth.slice(7))
+          finish(auth.slice(7))
         }
       }
     }
 
     page.on('request', onRequest)
 
-    // Start navigation — fire-and-forget; the timeout guards against failure.
+    // 发起导航；不阻塞监听，超时或失败由 finish 统一收敛
     page.goto(url, { waitUntil: 'domcontentloaded', timeout: Math.min(timeoutMs, 25_000) }).catch(() => {})
   })
 }
@@ -159,22 +173,29 @@ export async function initAmpApiToken(region: Region): Promise<boolean> {
   if (tokenCache.has(region)) {
     return true
   }
+  if (tokenFailedRegions.has(region)) {
+    return false
+  }
 
-  const race = extractTokenFromBrowser(region)
+  const race = extractTokenFromBrowser(region).catch((error) => {
+    console.warn(`amp-api: token 获取异常 (${region}):`, error)
+    return null
+  })
   const timeout = sleep(TOKEN_ACQUIRE_TIMEOUT_MS).then(() => null)
 
   try {
     const token = await Promise.race([race, timeout])
     if (token) {
       tokenCache.set(region, token)
-      console.log(`amp-api: token 获取成功 (${region}, Playwright, ${token.slice(0, 40)}...)`)
+      console.log(`amp-api: token 获取成功 (${region}, Playwright)`)
       return true
     }
   } catch (error) {
     console.warn(`amp-api: token 获取异常 (${region}):`, error)
   }
 
-  console.warn(`amp-api: ${TOKEN_ACQUIRE_TIMEOUT_MS / 1000}s 内未获取到 token (${region})，跳过 amp-api`)
+  tokenFailedRegions.add(region)
+  console.warn(`amp-api: ${TOKEN_ACQUIRE_TIMEOUT_MS / 1000}s 内未获取到 token (${region})，本轮后续跳过 amp-api`)
   return false
 }
 
@@ -376,29 +397,31 @@ export async function getScreenshotsByAmpApi(
 
   for (let attempt = 0; attempt <= maxRetries; attempt++) {
     try {
-      const response = await nodeFetch(url, {
-        headers: {
-          Authorization: `Bearer ${token}`,
-          Origin: 'https://apps.apple.com',
-          Accept: 'application/json',
-          'User-Agent': 'Mozilla/5.0',
+      const { ok, status, data: json, rawText } = await fetchJsonWithTimeout<any>(
+        url,
+        {
+          headers: {
+            Authorization: `Bearer ${token}`,
+            Origin: 'https://apps.apple.com',
+            Accept: 'application/json',
+            'User-Agent': 'Mozilla/5.0',
+          },
         },
-      })
+        AMP_API_TIMEOUT_MS,
+      )
 
-      if (!response.ok) {
-        const text = await response.text()
-        if (text.includes('API capacity exceeded') && attempt < maxRetries) {
+      if (!ok) {
+        if (rawText.includes('API capacity exceeded') && attempt < maxRetries) {
           console.warn(
             `amp-api: API 容量超限，${3}s 后重试 (${attempt + 1}/${maxRetries})`,
           )
           await new Promise((resolve) => setTimeout(resolve, 3000))
           continue
         }
-        console.warn(`amp-api: HTTP ${response.status} - ${text.slice(0, 200)}`)
+        console.warn(`amp-api: HTTP ${status} - ${rawText.slice(0, 200)}`)
         return result
       }
 
-      const json = (await response.json()) as any
       const data = json?.data
       if (!Array.isArray(data)) return result
 
@@ -454,29 +477,31 @@ export async function getAppMetadataByAmpApi(
 
   for (let attempt = 0; attempt <= maxRetries; attempt++) {
     try {
-      const response = await nodeFetch(url, {
-        headers: {
-          Authorization: `Bearer ${token}`,
-          Origin: 'https://apps.apple.com',
-          Accept: 'application/json',
-          'User-Agent': 'Mozilla/5.0',
+      const { ok, status, data: json, rawText } = await fetchJsonWithTimeout<any>(
+        url,
+        {
+          headers: {
+            Authorization: `Bearer ${token}`,
+            Origin: 'https://apps.apple.com',
+            Accept: 'application/json',
+            'User-Agent': 'Mozilla/5.0',
+          },
         },
-      })
+        AMP_API_TIMEOUT_MS,
+      )
 
-      if (!response.ok) {
-        const text = await response.text()
-        if (text.includes('API capacity exceeded') && attempt < maxRetries) {
+      if (!ok) {
+        if (rawText.includes('API capacity exceeded') && attempt < maxRetries) {
           console.warn(
             `amp-api: API 容量超限，${3}s 后重试 (${attempt + 1}/${maxRetries})`,
           )
           await new Promise((resolve) => setTimeout(resolve, 3000))
           continue
         }
-        console.warn(`amp-api: HTTP ${response.status} - ${text.slice(0, 200)}`)
+        console.warn(`amp-api: HTTP ${status} - ${rawText.slice(0, 200)}`)
         return result
       }
 
-      const json = (await response.json()) as any
       const data = json?.data
       if (!Array.isArray(data)) return result
 
@@ -664,12 +689,21 @@ export async function getScreenshotsByAppStorePage(
     const url = `https://apps.apple.com/${region}/app/id${appId}`
 
     try {
-      const html = await nodeFetch(url, {
-        headers: {
-          Accept: 'text/html',
-          'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)',
+      const { ok, status, text: html } = await fetchTextWithTimeout(
+        url,
+        {
+          headers: {
+            Accept: 'text/html',
+            'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)',
+          },
         },
-      }).then((res) => res.text())
+        PAGE_FALLBACK_TIMEOUT_MS,
+      )
+
+      if (!ok) {
+        console.warn(`App Store 页面截图兜底返回 HTTP ${status} (${region}/${appId})`)
+        continue
+      }
 
       const screenshotUrls = extractPageScreenshots(html, 'product_media_phone_')
       const ipadScreenshotUrls = extractPageScreenshots(html, 'product_media_pad_')

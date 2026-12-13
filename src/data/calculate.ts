@@ -33,23 +33,24 @@ function getNormalizedDescriptions(appInfo: Pick<AppInfo, 'description' | 'fullD
 }
 
 export function getPrice(priceStrProp: string, region: Region) {
+  if (typeof priceStrProp !== 'string') return 0
   let priceStr = priceStrProp
   const lower = priceStr.toLowerCase().trim()
 
   // "付费"/"paid" 表示"原本是付费应用"，不是具体价格，返回 -1（哨兵值）
   if (lower === '付费' || lower === 'paid') return -1
 
-  // eg: '1.234,56' = 1234.56
+  // eg: '1.234.567,89' = 1234567.89
   if (['tr', 'pt'].includes(region)) {
     priceStr = priceStr
-      .replace('.', 'dot')
-      .replace(',', '.')
-      .replace('dot', ',')
+      .replace(/\./g, '')
+      .replace(/,/g, '.')
+  } else {
+    priceStr = priceStr.replace(/,/g, '')
   }
 
-  priceStr = priceStr.replace(',', '')
   const regexp = /[^0-9]*([0-9]+(\.[0-9]+)?)[^0-9]*/
-  const [full, numberStr] = priceStr.match(regexp) || ['', '']
+  const [, numberStr] = priceStr.match(regexp) || ['', '']
   if (numberStr === '') {
     // 不含数字且不是"付费"→ 各语言的"免费"（免费/free/Gratis/Ücretsiz...），视为 0
     return 0
@@ -251,10 +252,13 @@ export default function calculateLatestRegionStorageAppInfoAndRegionDiscountsInf
         if (!oldAppInfo) {
           timeStorageAppInfo.unshift(newAppInfo)
           dateStorageAppInfo.unshift(timeStorageAppInfo)
-          minPriceInfo = maxPriceInfo = {
+          const initialPriceInfo = {
             ...pick(appInfo, ['price', 'formattedPrice']),
             ...appInfo.inAppPurchases,
           } as any
+          // 拆分为独立对象，避免同轮内 max/min 更新互相污染
+          minPriceInfo = { ...initialPriceInfo }
+          maxPriceInfo = { ...initialPriceInfo }
 
           // 首次发现：传递外部来源标记
           discounts = getDiscounts(
@@ -371,6 +375,9 @@ export default function calculateLatestRegionStorageAppInfoAndRegionDiscountsInf
           ...(externalSourceFirstSeen && { _externalSourceFirstSeen: externalSourceFirstSeen }),
           ...((appInfo._inAppPurchasesCheckedAt || currentStorageAppInfo?._inAppPurchasesCheckedAt) && {
             _inAppPurchasesCheckedAt: appInfo._inAppPurchasesCheckedAt || currentStorageAppInfo?._inAppPurchasesCheckedAt,
+          }),
+          ...(appInfo.inAppPurchasesFailed && appInfo._inAppPurchasesCheckedAt && {
+            _inAppPurchasesFailedAt: appInfo._inAppPurchasesCheckedAt,
           }),
         }
       })

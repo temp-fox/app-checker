@@ -77,6 +77,7 @@ declare global {
     inAppPurchasesTimes: number
     inAppPurchasesFailed?: boolean
     _inAppPurchasesCheckedAt?: number
+    _inAppPurchasesFailedAt?: number
     _externalSource?: string
     _shouldBePaid?: boolean
     _externalSourceFirstSeen?: number
@@ -121,6 +122,7 @@ declare global {
     _externalSource?: string
     _externalSourceFirstSeen?: number
     _inAppPurchasesCheckedAt?: number
+    _inAppPurchasesFailedAt?: number
   }
 
   type StorageAppInfo = Record<string, StorageAppInfoItem>

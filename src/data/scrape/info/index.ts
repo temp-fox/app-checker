@@ -9,8 +9,11 @@ export default async function (
   regions: Region[],
 ) {
   const hour = dayjs().tz(regionTimezoneMap.cn).hour()
-  const limitCounts = [2, 3, 4, 5, 6]
-  const limitCount = limitCounts[Math.floor(Math.random() * limitCounts.length)]
+  const envConcurrency = Number(process.env.SCRAPE_CONCURRENCY)
+  const limitCount =
+    Number.isFinite(envConcurrency) && envConcurrency >= 1
+      ? Math.min(Math.floor(envConcurrency), 12)
+      : 5
   let scrapeType: InAppPurchasesScrapeType = 'fetch'
 
   if (hour % 4 === 0) {

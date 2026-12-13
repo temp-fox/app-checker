@@ -17,8 +17,8 @@ const CHINA_TZ = 'Asia/Shanghai'
  * @returns App ID，如果未找到则返回 null
  */
 export function extractAppId(url: string): string | null {
-  // 匹配模式：id 后跟 9-10 位数字
-  const match = url.match(/id(\d{9,10})/)
+  // 匹配模式：id 后跟至少 6 位数字（兼容早期老应用和未来超 10 位新应用）
+  const match = url.match(/id(\d{6,})/)
   return match ? match[1] : null
 }
 

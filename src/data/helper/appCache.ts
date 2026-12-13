@@ -7,8 +7,6 @@ import { getStorageAppInfo } from '../storage'
 
 const CACHE_VALID_HOURS = 4 // 元数据缓存有效期：4小时
 const CACHE_VALID_MS = CACHE_VALID_HOURS * 60 * 60 * 1000
-const IAP_CACHE_VALID_HOURS = 12 // 内购价格更新频率低于 App Store 基础价格，单独延长缓存以减少重复页面抓取
-const IAP_CACHE_VALID_MS = IAP_CACHE_VALID_HOURS * 60 * 60 * 1000
 
 export interface CachedAppInfo {
   timestamp: number
@@ -17,6 +15,7 @@ export interface CachedAppInfo {
   formattedPrice: string
   inAppPurchases: Record<string, string>
   inAppPurchasesTimes: number
+  failed?: boolean
 }
 
 export interface CachedAppMetadata extends CachedAppInfo {
@@ -42,13 +41,6 @@ export function getStorageCached(region: string): StorageAppInfo {
   _storageCache = (result[region as any] || {}) as StorageAppInfo
   _storageCacheRegion = region
   return _storageCache as StorageAppInfo
-}
-
-export function isInAppPurchasesCacheValid(
-  checkedAt?: number,
-  now = Date.now(),
-): boolean {
-  return !!checkedAt && now - checkedAt <= IAP_CACHE_VALID_MS
 }
 
 export function isAppMetadataCacheValid(timestamp?: number): boolean {
@@ -88,11 +80,11 @@ export function getCachedAppInfo(appId: number, region: string): CachedAppInfo |
     }
 
     const checkedAt = appData._inAppPurchasesCheckedAt
-    if (!isInAppPurchasesCacheValid(checkedAt)) {
+    if (!checkedAt || checkedAt > Date.now() + 5 * 60 * 1000) {
       return null
     }
 
-    // 内购检查时间独立于价格变更历史：价格长期不变时仍能有效复用缓存。
+    // 轮询分片决定何时刷新；其他分片返回最近一次结果以维持完整历史数据。
     return {
       timestamp: latestRecord.timestamp,
       inAppPurchasesCheckedAt: checkedAt,
@@ -100,6 +92,9 @@ export function getCachedAppInfo(appId: number, region: string): CachedAppInfo |
       formattedPrice: latestRecord.formattedPrice,
       inAppPurchases: latestRecord.inAppPurchases,
       inAppPurchasesTimes: latestRecord.inAppPurchasesTimes,
+      failed: !!appData._inAppPurchasesFailedAt &&
+        appData._inAppPurchasesFailedAt >= checkedAt &&
+        appData._inAppPurchasesFailedAt <= Date.now() + 5 * 60 * 1000,
     }
   } catch (error) {
     // 缓存读取失败时，忽略错误继续执行
