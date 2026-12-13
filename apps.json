@@ -2,6 +2,138 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 1406093405,
+      "name": {
+        "cn": "French Etymological Dictionary"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797143278726,
+      "_discountType": "app"
+    },
+    {
+      "id": 6834804346,
+      "name": {
+        "cn": "热点时刻"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797143273317,
+      "_discountType": "app"
+    },
+    {
+      "id": 6757280702,
+      "name": {
+        "cn": "Loopback：内网服务浏览器"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797143273317,
+      "_discountType": "app"
+    },
+    {
+      "id": 6842975567,
+      "name": {
+        "cn": "视频控制器 for Safari"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797143273317,
+      "_discountType": "app"
+    },
+    {
+      "id": 6844387347,
+      "name": {
+        "cn": "WishFor"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797143283943,
+      "_discountType": "app"
+    },
+    {
+      "id": 6761713992,
+      "name": {
+        "cn": "Offline Survival Kit"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797143283943,
+      "_discountType": "app"
+    },
+    {
+      "id": 6797932334,
+      "name": {
+        "cn": "小诺凯格尔训练助手"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797143284141,
+      "_discountType": "app"
+    },
+    {
+      "id": 6786335510,
+      "name": {
+        "cn": "来记个账"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797143287058,
+      "_discountType": "app"
+    },
+    {
+      "id": 6504522968,
+      "name": {
+        "cn": "认知卡片看图识物 - 动物、蔬菜水果交通工具等卡片朗读"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797143286777,
+      "_discountType": "app"
+    },
+    {
+      "id": 6821253319,
+      "name": {
+        "cn": "BronchoSimulator"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797143286777,
+      "_discountType": "app"
+    },
+    {
+      "id": 6814349188,
+      "name": {
+        "cn": "日积月累 - 英语固定搭配"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797143286777,
+      "_discountType": "app"
+    },
+    {
+      "id": 6497166760,
+      "name": {
+        "cn": "跟AI学新概念"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797143286777,
+      "_discountType": "app"
+    },
+    {
       "id": 284700702,
       "name": {
         "cn": "iRetroPhone - Rotary Dialer"
@@ -15905,7 +16037,8 @@
       "addSource": "paid-top",
       "_shouldBePaid": true,
       "_externalSourceFirstSeen": 1790746817483,
-      "_discountType": "app"
+      "_discountType": "app",
+      "allowNotification": false
     },
     {
       "id": 6796268290,
@@ -32184,7 +32317,8 @@
       "_shouldBePaid": true,
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1787713397703,
-      "_discountType": "app"
+      "_discountType": "app",
+      "allowNotification": false
     },
     {
       "id": 6790817785,
