@@ -3,7 +3,9 @@
  * 通过 iTunes Search API 搜索特定关键词，筛选高评分付费应用加入追踪
  */
 
-import nodeFetch from 'node-fetch'
+import { fetchJsonWithTimeout } from '../../utils'
+
+const SEARCH_TIMEOUT_MS = 15_000
 
 const SEARCH_KEYWORDS = ['pro', '专业', 'professional', 'premium', 'plus', '高级']
 
@@ -45,19 +47,22 @@ export async function searchKeywordApps(region: Region): Promise<AppTopInfo[]> {
     try {
       const url = `https://itunes.apple.com/search?term=${encodeURIComponent(keyword)}&country=${region}&media=software&limit=200`
 
-      const response = await nodeFetch(url, {
-        headers: {
-          'User-Agent': 'iTunes/12.0 (Macintosh; OS X 10.15) AppleWebKit/600.1.25',
+      const { ok, status, data } = await fetchJsonWithTimeout<ITunesSearchResult>(
+        url,
+        {
+          headers: {
+            'User-Agent': 'iTunes/12.0 (Macintosh; OS X 10.15) AppleWebKit/600.1.25',
+          },
         },
-      })
+        SEARCH_TIMEOUT_MS,
+      )
 
-      if (!response.ok) {
-        console.log(`  关键词 "${keyword}": HTTP ${response.status}`)
+      if (!ok) {
+        console.log(`  关键词 "${keyword}": HTTP ${status}`)
         continue
       }
 
-      const data = (await response.json()) as ITunesSearchResult
-      const results = data.results || []
+      const results = data?.results || []
 
       // 严格过滤
       let paidCount = 0

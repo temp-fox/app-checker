@@ -5,8 +5,8 @@
 
 import fs from 'fs'
 import path from 'path'
-import fetch from 'node-fetch'
-import { extractAppId, isValidAppStoreUrl } from '../scrape/external/utils'
+import { extractAppId } from '../scrape/external/utils'
+import { fetchJsonWithTimeout } from '../utils'
 
 // ==================== 类型定义 ====================
 
@@ -50,40 +50,10 @@ interface AppConfig {
   _discountType?: 'app' | 'iap' | 'unknown'
 }
 
-interface IssueStorageAppInfoItem {
-  trackId: number
-  trackName: string
-  price: number
-  formattedPrice: string
-  currency?: string
-  timestamp: number
-  maxPriceInfo?: {
-    price: number
-    formattedPrice: string
-    timestamp: number
-  }
-  minPriceInfo?: {
-    price: number
-    formattedPrice: string
-    timestamp: number
-  }
-  _manualAdd?: boolean
-  _issueNumber?: number
-}
-
 // ==================== 配置 ====================
 
-const FETCH_TIMEOUT_MS = 15000
-
-function fetchWithTimeout(url: string, init: Parameters<typeof fetch>[1] = {}, timeout = FETCH_TIMEOUT_MS) {
-  const controller = new AbortController()
-  const timeoutId = setTimeout(() => controller.abort(), timeout)
-
-  return fetch(url, {
-    ...init,
-    signal: controller.signal,
-  }).finally(() => clearTimeout(timeoutId))
-}
+const FETCH_TIMEOUT_MS = 15_000
+const APPS_CONFIG_PATH = path.resolve(__dirname, '../../../apps.json')
 
 // 过滤关键词（与 oodata.ts 保持一致）
 const BLOCKED_KEYWORDS = [
@@ -113,12 +83,12 @@ const SUPPORTED_REGIONS = ['cn', 'us', 'hk', 'tw', 'mo', 'tr', 'pt']
 function extractAppStoreLinks(text: string): string[] {
   const links: string[] = []
 
-  // 匹配各种格式的 App Store 链接
+  // 匹配各种格式的 App Store 链接（兼容 6 位及以上 App ID）
   const patterns = [
-    /https?:\/\/apps\.apple\.com\/[a-z]{2}\/app\/[^\/\s]+\/id(\d{9,10})/gi,
-    /https?:\/\/itunes\.apple\.com\/[a-z]{2}\/app\/[^\/\s]+\/id(\d{9,10})/gi,
-    /https?:\/\/apps\.apple\.com\/app\/id(\d{9,10})/gi,
-    /https?:\/\/itunes\.apple\.com\/app\/id(\d{9,10})/gi,
+    /https?:\/\/apps\.apple\.com\/[a-z]{2}\/app\/[^\/\s]+\/id(\d{6,})/gi,
+    /https?:\/\/itunes\.apple\.com\/[a-z]{2}\/app\/[^\/\s]+\/id(\d{6,})/gi,
+    /https?:\/\/apps\.apple\.com\/app\/id(\d{6,})/gi,
+    /https?:\/\/itunes\.apple\.com\/app\/id(\d{6,})/gi,
   ]
 
   for (const pattern of patterns) {
@@ -141,20 +111,24 @@ async function validateApp(appId: string, region: string = 'cn'): Promise<Valida
   try {
     // 查询 iTunes API
     const apiUrl = `https://itunes.apple.com/lookup?id=${appId}&country=${region}&entity=software`
-    const response = await fetchWithTimeout(apiUrl, {
-      headers: {
-        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
-      }
-    })
+    const response = await fetchJsonWithTimeout<any>(
+      apiUrl,
+      {
+        headers: {
+          'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',
+        },
+      },
+      FETCH_TIMEOUT_MS,
+    )
 
     if (!response.ok) {
       return {
         valid: false,
-        reason: `iTunes API 请求失败: HTTP ${response.status}`
+        reason: `iTunes API 请求失败: HTTP ${response.status}`,
       }
     }
 
-    const data = await response.json() as any
+    const data = response.data || {}
 
     // 检查应用是否存在
     if (!data.results || data.results.length === 0) {
@@ -234,43 +208,21 @@ async function validateApp(appId: string, region: string = 'cn'): Promise<Valida
  * 读取现有的 apps.json 配置
  */
 function readAppsConfig(): { appConfig: AppConfig[]; $schema: string } {
-  try {
-    const configPath = path.join(__dirname, '../../apps.json')
-    const content = fs.readFileSync(configPath, 'utf-8')
-    return JSON.parse(content)
-  } catch (error) {
-    console.error('读取 apps.json 失败:', (error as Error).message)
-    return { appConfig: [], $schema: '' }
+  const content = fs.readFileSync(APPS_CONFIG_PATH, 'utf-8')
+  const parsed = JSON.parse(content)
+  if (!Array.isArray(parsed.appConfig)) {
+    throw new Error(`apps.json 格式异常：缺少 appConfig 数组 (${APPS_CONFIG_PATH})`)
   }
+  return parsed
 }
 
 /**
- * 保存 apps.json 配置
+ * 保存 apps.json 配置（原子写入，避免异常中断损坏文件）
  */
 function saveAppsConfig(config: { appConfig: AppConfig[]; $schema: string }): void {
-  try {
-    const configPath = path.join(__dirname, '../../apps.json')
-    fs.writeFileSync(configPath, JSON.stringify(config, null, 2), 'utf-8')
-  } catch (error) {
-    console.error('保存 apps.json 失败:', (error as Error).message)
-  }
-}
-
-/**
- * 读取存储数据
- */
-function readRegionStorage(region: string): Record<string, IssueStorageAppInfoItem> {
-  try {
-    const storagePath = path.join(__dirname, `../storage/${region}.json`)
-    if (!fs.existsSync(storagePath)) {
-      return {}
-    }
-    const content = fs.readFileSync(storagePath, 'utf-8')
-    return JSON.parse(content)
-  } catch (error) {
-    console.warn(`读取 ${region}.json 存储失败:`, (error as Error).message)
-    return {}
-  }
+  const tmpPath = `${APPS_CONFIG_PATH}.tmp`
+  fs.writeFileSync(tmpPath, JSON.stringify(config, null, 2), 'utf-8')
+  fs.renameSync(tmpPath, APPS_CONFIG_PATH)
 }
 
 /**
@@ -316,76 +268,6 @@ function addAppToConfig(appInfo: ItunesAppResult, issueNumber?: number): boolean
 
   console.log(`✅ 已添加应用到 apps.json: ${appInfo.trackName} (ID: ${appId})`)
   return true
-}
-
-/**
- * 添加或更新历史价格记录
- */
-function updatePriceHistory(
-  appInfo: ItunesAppResult,
-  region: string,
-  issueNumber?: number
-): void {
-  const storage = readRegionStorage(region)
-  const appId = String(appInfo.trackId)
-  const timestamp = Date.now()
-
-  const existingInfo = storage[appId]
-
-  if (!existingInfo) {
-    // 新应用，创建初始记录
-    storage[appId] = {
-      trackId: appInfo.trackId,
-      trackName: appInfo.trackName,
-      price: appInfo.price,
-      formattedPrice: appInfo.formattedPrice,
-      currency: appInfo.currency,
-      timestamp,
-      maxPriceInfo: {
-        price: appInfo.price,
-        formattedPrice: appInfo.formattedPrice,
-        timestamp,
-      },
-      minPriceInfo: {
-        price: appInfo.price,
-        formattedPrice: appInfo.formattedPrice,
-        timestamp,
-      },
-      _manualAdd: true,
-      _issueNumber: issueNumber,
-    }
-  } else {
-    // 更新现有记录
-    existingInfo.price = appInfo.price
-    existingInfo.formattedPrice = appInfo.formattedPrice
-    existingInfo.timestamp = timestamp
-    existingInfo._manualAdd = true
-    existingInfo._issueNumber = issueNumber
-
-    // 更新最高/最低价格记录
-    if (appInfo.price > (existingInfo.maxPriceInfo?.price || 0)) {
-      existingInfo.maxPriceInfo = {
-        price: appInfo.price,
-        formattedPrice: appInfo.formattedPrice,
-        timestamp,
-      }
-    }
-    if (appInfo.price < (existingInfo.minPriceInfo?.price || Infinity)) {
-      existingInfo.minPriceInfo = {
-        price: appInfo.price,
-        formattedPrice: appInfo.formattedPrice,
-        timestamp,
-      }
-    }
-  }
-
-  // 保存存储数据
-  try {
-    const storagePath = path.join(__dirname, `../storage/${region}.json`)
-    fs.writeFileSync(storagePath, JSON.stringify(storage, null, 2), 'utf-8')
-  } catch (error) {
-    console.warn(`保存 ${region}.json 存储失败:`, (error as Error).message)
-  }
 }
 
 /**
@@ -443,7 +325,7 @@ export async function processIssueRequest(
       const appInfo = validation.appInfo
       console.log(`✅ ${appInfo.trackName} (ID: ${appId}) - 验证通过`)
       if (addAppToConfig(appInfo, issueNumber)) {
-        updatePriceHistory(appInfo, region, issueNumber)
+        // 价格历史由定时主流程通过分片存储统一初始化与维护，不再写入不兼容的旧版 cn.json
         addedApps.push({ name: appInfo.trackName, id: appInfo.trackId, formattedPrice: appInfo.formattedPrice })
       }
     } else {

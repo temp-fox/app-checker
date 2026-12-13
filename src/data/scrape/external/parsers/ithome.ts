@@ -4,12 +4,13 @@
  * 通过 API 获取 iOS 限免应用列表
  */
 
-import fetch from 'node-fetch'
 import * as cheerio from 'cheerio'
 import type { IParser, ParseResult, ExternalAppInfo } from '../types'
 import { extractAppId, isWithinDays } from '../utils'
+import { fetchJsonWithTimeout, fetchTextWithTimeout } from '../../../utils'
 
 const API_URL = 'https://napi.ithome.com/api/appdiscount/getdiscountapps'
+const FETCH_TIMEOUT_MS = 15_000
 
 interface ITHomeAppItem {
   name?: string
@@ -111,11 +112,15 @@ export class ITHomeParser implements IParser {
    * 获取 session cookie 和 data-token
    */
   private async getSessionAndToken(pageUrl: string): Promise<{ cookie: string; token: string }> {
-    const response = await fetch(pageUrl, {
-      headers: {
-        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
+    const response = await fetchTextWithTimeout(
+      pageUrl,
+      {
+        headers: {
+          'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
+        },
       },
-    })
+      FETCH_TIMEOUT_MS,
+    )
 
     if (!response.ok) {
       throw new Error(`获取页面失败: HTTP ${response.status}`)
@@ -135,7 +140,7 @@ export class ITHomeParser implements IParser {
     }
 
     // 提取 data-token
-    const html = await response.text()
+    const html = response.text
     const $ = cheerio.load(html)
     const token = $('[data-token]').attr('data-token') || ''
 
@@ -163,13 +168,17 @@ export class ITHomeParser implements IParser {
       headers['Token'] = token
     }
 
-    const response = await fetch(API_URL, { headers })
+    const response = await fetchJsonWithTimeout<any>(
+      API_URL,
+      { headers },
+      FETCH_TIMEOUT_MS,
+    )
 
     if (!response.ok) {
       throw new Error(`API 请求失败: HTTP ${response.status}`)
     }
 
-    const json = await response.json() as any
+    const json = response.data
 
     // 处理两种可能的响应格式
     if (Array.isArray(json)) {

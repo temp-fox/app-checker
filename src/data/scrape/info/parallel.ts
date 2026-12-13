@@ -3,7 +3,7 @@ import pLimit from 'p-limit'
 import { start, end } from '../../timer'
 import { buildSummaryDescription, sanitizeDescription } from '../../calculate'
 import getAppInfo from './getAppInfo'
-import { getCachedAppInfo, getCachedAppMetadata, getCachedScreenshots, shouldUseCache } from '../../helper/appCache'
+import { getCachedAppMetadata, getCachedScreenshots } from '../../helper/appCache'
 import {
   getByFetch,
   getByPlayWright,
@@ -347,14 +347,28 @@ export default async function getRegionAppInfo(
       const region = regions[i]
       const label = `【${i + 1}/${regions.length}】（${region}）`
 
+      const lookupLimit = pLimit(
+        Number(process.env.ITUNES_LOOKUP_CONCURRENCY) >= 1
+          ? Math.min(6, Math.floor(Number(process.env.ITUNES_LOOKUP_CONCURRENCY)))
+          : 3,
+      )
+      let lookupBatchCount = 0
       const appInfos = (
         await Promise.all(
-          chunkAppIds.map((appIds, i) => {
-            const label2 = `${label}【${i + 1}/${chunkAppIds.length}】`
-            return getAppInfo(appIds, region, `${label2}getAppInfo`, {
-              preferCache: true,
-            })
-          }),
+          chunkAppIds.map((appIds, i) =>
+            lookupLimit(async () => {
+              const label2 = `${label}【${i + 1}/${chunkAppIds.length}】`
+              // 限制 Lookup 请求并发，防止 Apple 限流；基础价格仍实时查询
+              const result = await getAppInfo(appIds, region, `${label2}getAppInfo`, {
+                preferCache: false,
+              })
+              lookupBatchCount++
+              if (lookupBatchCount < chunkAppIds.length) {
+                await new Promise((resolve) => setTimeout(resolve, 200))
+              }
+              return result
+            }),
+          ),
         )
       ).reduce((res, appInfos) => {
         res.push(...appInfos)
@@ -384,30 +398,24 @@ export default async function getRegionAppInfo(
           console.warn(`${label} amp-api 元数据: 跳过（token 获取失败），所有应用走原有爬取路径`)
         }
 
-        let cacheHitCount = 0
-        let cacheMissCount = 0
+        let scrapeCount = 0
         let skipCount = 0
+        let budgetSkippedCount = 0
+        let budgetWarned = false
         let appMetadataCacheHitCount = 0
+        const envBudgetMinutes = Number(process.env.IAP_SCRAPE_BUDGET_MINUTES)
+        const iapScrapeBudgetMs =
+          (Number.isFinite(envBudgetMinutes) && envBudgetMinutes > 0
+            ? envBudgetMinutes
+            : 180) *
+          60 *
+          1000
+        const iapScrapeDeadline = Date.now() + iapScrapeBudgetMs
 
         const inAppPurchasesArr: GetInAppPurchasesResult[] = await Promise.all(
           appInfos.map((appInfo, j) => {
             if (getCachedAppMetadata(appInfo.trackId, region)) {
               appMetadataCacheHitCount++
-            }
-
-            let cachedData = null
-            if (shouldUseCache(appInfo.trackId)) {
-              cachedData = getCachedAppInfo(appInfo.trackId, region)
-            }
-
-            if (cachedData) {
-              cacheHitCount++
-              return Promise.resolve({
-                inAppPurchases: cachedData.inAppPurchases,
-                times: cachedData.inAppPurchasesTimes,
-                checkedAt: cachedData.inAppPurchasesCheckedAt,
-                failed: false,
-              })
             }
 
             const metadata = appMetadataMap.get(appInfo.trackId)
@@ -421,16 +429,32 @@ export default async function getRegionAppInfo(
               })
             }
 
-            cacheMissCount++
-            return limit(() =>
-              scrapeImpl({
+            return limit(() => {
+              if (Date.now() > iapScrapeDeadline) {
+                budgetSkippedCount++
+                if (!budgetWarned) {
+                  budgetWarned = true
+                  console.warn(
+                    `${label} 内购抓取达到时间预算上限（${Math.round(
+                      iapScrapeBudgetMs / 60_000,
+                    )} 分钟），跳过剩余应用以保障流程正常收尾`,
+                  )
+                }
+                return {
+                  inAppPurchases: {},
+                  times: 0,
+                  failed: true,
+                }
+              }
+              scrapeCount++
+              return scrapeImpl({
                 appInfo,
                 region,
                 log: `${label}【${j + 1}/${appInfos.length}】【${
                   appInfo.trackName
                 }】【by ${scrapeType}】`,
-              }),
-            )
+              })
+            })
           }),
         )
 
@@ -438,9 +462,10 @@ export default async function getRegionAppInfo(
         console.log(`${label} 内购价格获取统计:`)
         console.log(`  ├─ 基础信息缓存命中: ${appMetadataCacheHitCount} 个`)
         console.log(`  ├─ iTunes API 返回基础信息: ${appInfos.length} 个应用`)
-        console.log(`  ├─ 内购数据缓存复用（无需重新爬取）: ${cacheHitCount} 个`)
+        console.log(`  ├─ 内购缓存复用: 0 个（本轮全量查询）`)
+        console.log(`  ├─ 内购数据查询: ${scrapeCount} 个应用`)
         console.log(`  ├─ 确认无内购跳过（amp-api 判定）: ${skipCount} 个`)
-        console.log(`  ├─ 需要爬取内购价格: ${cacheMissCount} 个`)
+        if (budgetSkippedCount > 0) console.log(`  ├─ ⏱ 超出时间预算跳过（保留历史内购）: ${budgetSkippedCount} 个`)
         if (iapFailedCount > 0) console.log(`  └─ ⚠️ 内购爬取失败（超时/被封/页面异常）: ${iapFailedCount} 个`)
 
         res[region] = appInfos.reduce((res, appInfo, j) => {
@@ -451,6 +476,7 @@ export default async function getRegionAppInfo(
             inAppPurchasesTimes: times,
             inAppPurchasesFailed: failed,
             ...(checkedAt ? { _inAppPurchasesCheckedAt: checkedAt } : {}),
+            ...(failed && checkedAt ? { _inAppPurchasesFailedAt: checkedAt } : {}),
           })
           return res
         }, [] as AppInfo[])

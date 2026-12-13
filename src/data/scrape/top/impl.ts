@@ -1,5 +1,7 @@
-import nodeFetch from 'node-fetch'
 import { searchKeywordApps } from './keywordSearch'
+import { fetchJsonWithTimeout } from '../../utils'
+
+const CHART_FETCH_TIMEOUT_MS = 15_000
 
 // 自定义配置：每个分类前200名（API 最大限制）
 const limit = 200
@@ -78,23 +80,26 @@ async function fetchApps(
   const addSource = genreName ? config.addSourceGenre : config.addSourceAll
 
   try {
-    const response = await nodeFetch(getUrl(region, config.chart, genreId), {
-      method: 'GET',
-      headers: {
-        Accept: '*/*',
-        'User-Agent': 'iTunes/12.0 (Macintosh; OS X 10.15) AppleWebKit/600.1.25',
-      },
-    })
+    const { ok, status, statusText, data: tempRes } =
+      await fetchJsonWithTimeout<AppTopInfoResponse>(
+        getUrl(region, config.chart, genreId),
+        {
+          method: 'GET',
+          headers: {
+            Accept: '*/*',
+            'User-Agent': 'iTunes/12.0 (Macintosh; OS X 10.15) AppleWebKit/600.1.25',
+          },
+        },
+        CHART_FETCH_TIMEOUT_MS,
+      )
 
     // 检查响应状态
-    if (!response.ok) {
-      console.error(`  ✗ ${displayName}: HTTP ${response.status} ${response.statusText}`)
+    if (!ok) {
+      console.error(`  ✗ ${displayName}: HTTP ${status} ${statusText}`)
       return { apps: res, success: false }
     }
 
-    const tempRes = (await response.json()) as AppTopInfoResponse
-
-    if (!tempRes.feed) {
+    if (!tempRes?.feed) {
       throw new Error('invalid RSS response: missing feed object')
     }
 

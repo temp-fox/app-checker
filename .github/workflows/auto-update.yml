@@ -15,6 +15,7 @@ concurrency:
 jobs:
   generate:
     runs-on: ubuntu-24.04
+    timeout-minutes: 330
     if: github.ref == 'refs/heads/main'
     steps:
       - uses: actions/checkout@v4
@@ -33,6 +34,7 @@ jobs:
         run: npm run rss
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ vars.TELEGRAM_CHAT_ID }}
           DING_TALK_BOT_TOKEN: ${{ secrets.DING_TALK_BOT_TOKEN }}
           TRANSLATE_PROVIDER: ${{ vars.TRANSLATE_PROVIDER }}
           AI_TRANSLATE_BASE_URL: ${{ secrets.AI_TRANSLATE_BASE_URL }}
@@ -42,9 +44,9 @@ jobs:
       - name: commit the all info
         id: commit_msg
         run: |
-          if git status -s | grep -q .; then
+          if git status -s -- apps.json rss src/data/storage | grep -q .; then
             echo "Changes detected, committing..."
-            git status -s
+            git status -s -- apps.json rss src/data/storage
             echo "check_result=success" >> $GITHUB_OUTPUT
           else
             echo "No changes to commit"
@@ -52,7 +54,7 @@ jobs:
           fi
           git config --global user.email "temp-fox@users.noreply.github.com"
           git config --global user.name "temp-fox"
-          git add .
+          git add -A -- apps.json rss src/data/storage
           git commit -m 'chore: automatic update of GitHub workflow'
 
       - name: git pull and push
@@ -112,6 +114,7 @@ jobs:
           cp apps.json app-checker-page/data/apps.json
           cp src/data/storage/rss.json app-checker-page/data/rss.json
           if ls src/data/storage/cn-0.json >/dev/null 2>&1; then
+            rm -f app-checker-page/data/cn-*.json
             cp src/data/storage/cn-*.json src/data/storage/cn-index.json app-checker-page/data/
           elif [ -f src/data/storage/cn.json ]; then
             cp src/data/storage/cn.json app-checker-page/data/cn.json
@@ -153,10 +156,10 @@ jobs:
             return 1
           }
 
-          if git status -s -- data/apps.json data/rss.json data/cn-index.json data/cn-*.json data/daily-stats.json | grep -q .; then
+          if git status -s -- data/apps.json data/rss.json data/cn-index.json 'data/cn-*.json' data/daily-stats.json | grep -q .; then
             git config user.email "temp-fox@users.noreply.github.com"
             git config user.name "temp-fox"
-            git add data/apps.json data/rss.json data/cn-index.json data/cn-*.json data/daily-stats.json
+            git add -A -- data/apps.json data/rss.json data/cn-index.json 'data/cn-*.json' data/daily-stats.json
             git commit -m "chore: sync upstream data from ${GITHUB_SHA}"
             push_with_rebase_retry main
           else

@@ -3,22 +3,12 @@
  * 网站：https://gofans.cn/
  */
 
-import fetch from 'node-fetch'
 import * as cheerio from 'cheerio'
 import type { IParser, ParseResult, ExternalAppInfo } from '../types'
 import { extractAppId, isValidAppStoreUrl, normalizeAppStoreUrl } from '../utils'
+import { fetchTextWithTimeout } from '../../../utils'
 
-const FETCH_TIMEOUT_MS = 10000
-
-function fetchWithTimeout(url: string, init: Parameters<typeof fetch>[1] = {}, timeout = FETCH_TIMEOUT_MS) {
-  const controller = new AbortController()
-  const timeoutId = setTimeout(() => controller.abort(), timeout)
-
-  return fetch(url, {
-    ...init,
-    signal: controller.signal,
-  }).finally(() => clearTimeout(timeoutId))
-}
+const FETCH_TIMEOUT_MS = 10_000
 
 export class GoFansParser implements IParser {
   private readonly SOURCE_NAME = 'GoFans'
@@ -28,19 +18,23 @@ export class GoFansParser implements IParser {
       console.log(`[${this.SOURCE_NAME}] 开始抓取: ${url}`)
       
       // 1. 获取首页 HTML
-      const response = await fetch(url, {
-        headers: {
-          'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
-          'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
-          'Accept-Language': 'zh-CN,zh;q=0.9,en;q=0.8',
-        }
-      })
-      
+      const response = await fetchTextWithTimeout(
+        url,
+        {
+          headers: {
+            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
+            'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+            'Accept-Language': 'zh-CN,zh;q=0.9,en;q=0.8',
+          },
+        },
+        FETCH_TIMEOUT_MS,
+      )
+
       if (!response.ok) {
         throw new Error(`HTTP ${response.status}: ${response.statusText}`)
       }
-      
-      const html = await response.text()
+
+      const html = response.text
       const $ = cheerio.load(html)
       
       // 2. 提取应用详情页链接
@@ -114,17 +108,21 @@ export class GoFansParser implements IParser {
    */
   private async parseDetailPage(url: string): Promise<ExternalAppInfo | null> {
     try {
-      const response = await fetchWithTimeout(url, {
-        headers: {
-          'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',
+      const response = await fetchTextWithTimeout(
+        url,
+        {
+          headers: {
+            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',
+          },
         },
-      })
-      
+        FETCH_TIMEOUT_MS,
+      )
+
       if (!response.ok) {
         return null
       }
-      
-      const html = await response.text()
+
+      const html = response.text
       const $ = cheerio.load(html)
       
       // 查找 App Store 链接

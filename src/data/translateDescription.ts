@@ -5,6 +5,8 @@ import { buildSummaryDescription, sanitizeDescription } from './calculate'
 const TRANSLATE_TIMEOUT_MS = 15_000
 const TRANSLATE_MAX_ATTEMPTS = 3
 const TRANSLATE_RETRY_DELAY_MS = 1_000
+const MAX_PROXY_ATTEMPTS_PER_TEXT = 5
+const MAX_CONSECUTIVE_PROXY_FAILURES = 20
 const GOOGLE_TRANSLATE_MAX_CHARS = 600
 const MYMEMORY_TRANSLATE_MAX_CHARS = 500
 const PROXY_LIST_URLS = [
@@ -64,7 +66,21 @@ class ProxyProvider {
     return this.allowDirectFallback
   }
 
+  get circuitOpen() {
+    return this.consecutiveFailures >= MAX_CONSECUTIVE_PROXY_FAILURES
+  }
+
   next(): ProxyEntry | null {
+    if (this.circuitOpen) {
+      if (!this.exhaustedLogged) {
+        this.exhaustedLogged = true
+        console.warn(
+          `[translate] 代理连续失败达到 ${MAX_CONSECUTIVE_PROXY_FAILURES} 次，触发熔断并停止继续尝试代理`,
+        )
+      }
+      return null
+    }
+
     while (this.cursor < this.proxies.length) {
       const proxy = this.proxies[this.cursor]
       this.cursor++
@@ -364,7 +380,9 @@ export function needsTranslation(text: string): boolean {
   const chineseCharCount = (normalized.match(/[\u4e00-\u9fff]/g) || []).length
   if (chineseCharCount === 0) return true
 
-  return asciiLetterCount >= 8
+  // \u542b\u4e2d\u6587\u65f6\u907f\u514d\u56e0\u54c1\u724c\u8bcd\u6216\u578b\u53f7\u8bef\u5224\uff0c\u4ec5\u5728\u82f1\u6587\u5360\u6bd4\u660e\u663e\u8fc7\u9ad8\u65f6\u89e6\u53d1\u7ffb\u8bd1
+  const totalLetters = asciiLetterCount + chineseCharCount
+  return asciiLetterCount >= 20 && asciiLetterCount / totalLetters > 0.6
 }
 
 export async function translateText(
@@ -396,12 +414,20 @@ export async function translateText(
   let myMemoryError = ''
 
   for (let attempt = 1; attempt <= TRANSLATE_MAX_ATTEMPTS; attempt++) {
+    let proxyAttempts = 0
     while (true) {
-      const proxy = options.proxyProvider?.next()
+      const proxy =
+        proxyAttempts < MAX_PROXY_ATTEMPTS_PER_TEXT
+          ? options.proxyProvider?.next()
+          : null
       const canUseDirect =
         !options.proxyProvider || options.proxyProvider.directFallbackEnabled
 
       if (!proxy && !canUseDirect) break
+
+      if (proxy) {
+        proxyAttempts++
+      }
 
       try {
         const translated = await translateByGoogle(googleText, proxy)
@@ -413,10 +439,21 @@ export async function translateText(
         if (proxy) {
           options.proxyProvider?.markFailure(proxy, error)
           if (
-            isProxyRetryableError(error) ||
-            options.proxyProvider?.directFallbackEnabled
-          )
+            proxyAttempts < MAX_PROXY_ATTEMPTS_PER_TEXT &&
+            !options.proxyProvider?.circuitOpen &&
+            (isProxyRetryableError(error) ||
+              options.proxyProvider?.directFallbackEnabled)
+          ) {
             continue
+          }
+          // 若代理已达单条上限或熔断，但允许直连回退，则再尝试一次直连
+          if (options.proxyProvider?.directFallbackEnabled) {
+            try {
+              return await translateByGoogle(googleText, null)
+            } catch (directError) {
+              googleError = summarizeErrorMessage(directError)
+            }
+          }
         }
 
         break

@@ -10,7 +10,10 @@ on:
 
 jobs:
   cleanup:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      BEFORE_DATE: ${{ inputs.before_date }}
     steps:
       - name: Delete workflow runs
         uses: actions/github-script@v6
@@ -20,8 +23,17 @@ jobs:
             const owner = context.repo.owner
             const repo = context.repo.repo
             const currentRunId = context.runId
-            const inputDate = '${{ inputs.before_date }}'
-            const beforeDate = inputDate ? new Date(inputDate + 'T00:00:00Z') : null
+            const inputDate = (process.env.BEFORE_DATE || '').trim()
+            let beforeDate = null
+            if (inputDate) {
+              if (!/^\d{4}-\d{2}-\d{2}$/.test(inputDate)) {
+                throw new Error(`Invalid before_date format: ${inputDate} (expected YYYY-MM-DD)`)
+              }
+              beforeDate = new Date(`${inputDate}T00:00:00Z`)
+              if (Number.isNaN(beforeDate.getTime())) {
+                throw new Error(`Invalid calendar date: ${inputDate}`)
+              }
+            }
             console.log(beforeDate
               ? `Deleting workflow runs created before ${beforeDate.toISOString().split('T')[0]}`
               : 'Deleting all workflow runs')
@@ -31,11 +43,12 @@ jobs:
             let scanned = 0
             let eligible = 0
             let reportedTotal = null
+            let page = 1
             while (true) {
               const { data } = await github.rest.actions.listWorkflowRunsForRepo({
                 owner, repo,
                 per_page: 100,
-                page: 1
+                page
               })
               if (reportedTotal === null) {
                 reportedTotal = data.total_count
@@ -67,8 +80,11 @@ jobs:
               }
 
               if (deletedThisPage === 0) {
-                if (remainingEligibleOnPage === 0) break
-                throw new Error(`Unable to delete ${remainingEligibleOnPage} eligible workflow runs from the first page`)
+                if (remainingEligibleOnPage > 0) {
+                  throw new Error(`Unable to delete ${remainingEligibleOnPage} eligible workflow runs on page ${page}`)
+                }
+                if (data.workflow_runs.length < 100) break
+                page++
               }
             }
             console.log(`Done. Scanned ${scanned} runs, eligible ${eligible}. Deleted ${deleted} workflow runs, skipped ${skipped}`)
@@ -80,12 +96,18 @@ jobs:
           script: |
             const owner = context.repo.owner
             const repo = context.repo.repo
-            const inputDate = '${{ inputs.before_date }}'
+            const inputDate = (process.env.BEFORE_DATE || '').trim()
             if (!inputDate) {
               console.log('No date provided. Skipping issues cleanup')
               return
             }
-            const beforeDate = new Date(inputDate + 'T00:00:00Z')
+            if (!/^\d{4}-\d{2}-\d{2}$/.test(inputDate)) {
+              throw new Error(`Invalid before_date format: ${inputDate} (expected YYYY-MM-DD)`)
+            }
+            const beforeDate = new Date(`${inputDate}T00:00:00Z`)
+            if (Number.isNaN(beforeDate.getTime())) {
+              throw new Error(`Invalid calendar date: ${inputDate}`)
+            }
             console.log(`Deleting issues created before ${beforeDate.toISOString().split('T')[0]}`)
 
             let deleted = 0
@@ -99,6 +121,7 @@ jobs:
                 since: '2000-01-01T00:00:00Z'
               })
               if (issues.data.length === 0) break
+              let deletedThisPage = 0
               for (const issue of issues.data) {
                 if (issue.pull_request) continue
                 const createdAt = new Date(issue.created_at)
@@ -109,12 +132,15 @@ jobs:
                   }
                   await github.rest.issues.delete({ owner, repo, issue_number: issue.number })
                   deleted++
+                  deletedThisPage++
                 } catch (e) {
                   console.log(`Failed to delete issue #${issue.number}: ${e.message}`)
                 }
               }
-              if (issues.data.length < 100) break
-              page++
+              if (deletedThisPage === 0) {
+                if (issues.data.length < 100) break
+                page++
+              }
             }
             console.log(`Done. Deleted ${deleted} issues`)
 
@@ -125,12 +151,18 @@ jobs:
           script: |
             const owner = context.repo.owner
             const repo = context.repo.repo
-            const inputDate = '${{ inputs.before_date }}'
+            const inputDate = (process.env.BEFORE_DATE || '').trim()
             if (!inputDate) {
               console.log('No date provided. Skipping deployments cleanup')
               return
             }
-            const beforeDate = new Date(inputDate + 'T00:00:00Z')
+            if (!/^\d{4}-\d{2}-\d{2}$/.test(inputDate)) {
+              throw new Error(`Invalid before_date format: ${inputDate} (expected YYYY-MM-DD)`)
+            }
+            const beforeDate = new Date(`${inputDate}T00:00:00Z`)
+            if (Number.isNaN(beforeDate.getTime())) {
+              throw new Error(`Invalid calendar date: ${inputDate}`)
+            }
             console.log(`Deleting deployments created before ${beforeDate.toISOString().split('T')[0]}`)
 
             let deleted = 0
@@ -142,6 +174,7 @@ jobs:
                 page
               })
               if (data.length === 0) break
+              let deletedThisPage = 0
               for (const deployment of data) {
                 const createdAt = new Date(deployment.created_at)
                 if (createdAt >= beforeDate) continue
@@ -156,11 +189,14 @@ jobs:
                     deployment_id: deployment.id
                   })
                   deleted++
+                  deletedThisPage++
                 } catch (e) {
                   console.log(`Failed to delete deployment ${deployment.id}: ${e.message}`)
                 }
               }
-              if (data.length < 100) break
-              page++
+              if (deletedThisPage === 0) {
+                if (data.length < 100) break
+                page++
+              }
             }
             console.log(`Done. Deleted ${deleted} deployments`)

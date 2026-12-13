@@ -187,15 +187,20 @@ async function controller() {
     regions,
   )
 
+  // Step I: 先注入外部 app 数据（已单独查询，不重复请求 API），再判空避免丢弃已抓取的外部应用
+  if (mainRegion && externalRegionAppInfo[mainRegion]?.length > 0) {
+    if (!regionAppInfo[mainRegion]) regionAppInfo[mainRegion] = []
+    const existingIdsInMain = new Set(regionAppInfo[mainRegion].map((a) => a.trackId))
+    externalRegionAppInfo[mainRegion].forEach((extApp) => {
+      if (!existingIdsInMain.has(extApp.trackId)) {
+        regionAppInfo[mainRegion].push(extApp)
+      }
+    })
+  }
+
   if (Object.keys(regionAppInfo).length === 0) {
     console.info('No data captured, program execution has ended')
     return
-  }
-
-  // Step I: 注入外部 app 数据（已单独查询，不重复请求 API）
-  if (mainRegion && externalRegionAppInfo[mainRegion]?.length > 0) {
-    if (!regionAppInfo[mainRegion]) regionAppInfo[mainRegion] = []
-    regionAppInfo[mainRegion].push(...externalRegionAppInfo[mainRegion])
   }
 
   // 从 appConfig 恢复各来源的元数据标签到 appInfo（含注入的外部 app）
