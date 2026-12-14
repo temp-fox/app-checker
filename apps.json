@@ -2,6 +2,554 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 342450791,
+      "name": {
+        "cn": "사주대전 - 종합 운세"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797205783873,
+      "_discountType": "app"
+    },
+    {
+      "id": 423209888,
+      "name": {
+        "cn": "记录生活"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797205852941,
+      "_discountType": "app"
+    },
+    {
+      "id": 863115817,
+      "name": {
+        "cn": "Nyan Flappy"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797205852941,
+      "_discountType": "app"
+    },
+    {
+      "id": 1168405157,
+      "name": {
+        "cn": "暖暖的"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797205778141,
+      "_discountType": "app"
+    },
+    {
+      "id": 1471125513,
+      "name": {
+        "cn": "Shortcuts in Menu Bar"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797205852941,
+      "_discountType": "app"
+    },
+    {
+      "id": 1529731553,
+      "name": {
+        "cn": "CT 护照测验 \"腹部\" / 剖面解剖/ MRI"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797205790037,
+      "_discountType": "app"
+    },
+    {
+      "id": 1545424870,
+      "name": {
+        "cn": "TouchDirector PiP"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797205778141,
+      "_discountType": "app"
+    },
+    {
+      "id": 6825007486,
+      "name": {
+        "cn": "ChipID by Renová"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797205772640,
+      "_discountType": "app"
+    },
+    {
+      "id": 6763530364,
+      "name": {
+        "cn": "小白学街舞"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797205775216,
+      "_discountType": "app"
+    },
+    {
+      "id": 6737738432,
+      "name": {
+        "cn": "Machinist Pocket Pal"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797205777957,
+      "_discountType": "app"
+    },
+    {
+      "id": 6814650600,
+      "name": {
+        "cn": "LITO: 物品管理"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797205778030,
+      "_discountType": "app"
+    },
+    {
+      "id": 6788418261,
+      "name": {
+        "cn": "RDPWatch"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797205778030,
+      "_discountType": "app"
+    },
+    {
+      "id": 6814618345,
+      "name": {
+        "cn": "Pocket Director: Remote Camera"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797205778141,
+      "_discountType": "app"
+    },
+    {
+      "id": 6835152477,
+      "name": {
+        "cn": "Splativerse"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797205778141,
+      "_discountType": "app"
+    },
+    {
+      "id": 6816387897,
+      "name": {
+        "cn": "Movie Editor"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797205778141,
+      "_discountType": "app"
+    },
+    {
+      "id": 6803168248,
+      "name": {
+        "cn": "光匣 LumaVault"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797205778141,
+      "_discountType": "app"
+    },
+    {
+      "id": 6843376933,
+      "name": {
+        "cn": "大步向前-步行徒步导航"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797205781325,
+      "_discountType": "app"
+    },
+    {
+      "id": 6833003470,
+      "name": {
+        "cn": "REP2000"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797205780832,
+      "_discountType": "app"
+    },
+    {
+      "id": 6780097813,
+      "name": {
+        "cn": "TruePitch Vocal"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797205780832,
+      "_discountType": "app"
+    },
+    {
+      "id": 6767040541,
+      "name": {
+        "cn": "Reharmonizator"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797205780832,
+      "_discountType": "app"
+    },
+    {
+      "id": 6844401831,
+      "name": {
+        "cn": "奶蛙电子圣诞树 - 交互式3D惊喜礼物"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797205783873,
+      "_discountType": "app"
+    },
+    {
+      "id": 6760375139,
+      "name": {
+        "cn": "Commonplace Quote"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797205783873,
+      "_discountType": "app"
+    },
+    {
+      "id": 6757146157,
+      "name": {
+        "cn": "Today's Next - Silent. Present"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797205783873,
+      "_discountType": "app"
+    },
+    {
+      "id": 6836383745,
+      "name": {
+        "cn": "宝宝辅食手账-辅食日记打卡"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797205784701,
+      "_discountType": "app"
+    },
+    {
+      "id": 6829469592,
+      "name": {
+        "cn": "压扁了 · 看透了"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797205787398,
+      "_discountType": "app"
+    },
+    {
+      "id": 6779999133,
+      "name": {
+        "cn": "化学方程式配平练习2026"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797205787499,
+      "_discountType": "app"
+    },
+    {
+      "id": 6784568136,
+      "name": {
+        "cn": "个人藏书借阅台专业版2026"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797205790132,
+      "_discountType": "app"
+    },
+    {
+      "id": 6763980778,
+      "name": {
+        "cn": "MemoryDay-纪念日、生日记录"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797205852941,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6841758564,
+      "name": {
+        "cn": "EarStates: 听力保护与耳机记录"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797205852941,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6747717354,
+      "name": {
+        "cn": "Supplement Scanner - RegimeRX"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797205852941,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6816299430,
+      "name": {
+        "cn": "Scribble Zoo"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797205852941,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6841306437,
+      "name": {
+        "cn": "OBD2 Scanner for Car - Torqa"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797205852941,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6745007496,
+      "name": {
+        "cn": "ELELearn"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797205852941,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6757846091,
+      "name": {
+        "cn": "BLE Scanner & Tracker: ProbeBT"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797205852941,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6762957173,
+      "name": {
+        "cn": "Signature Scanner - SignaScan"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797205852941,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6756287805,
+      "name": {
+        "cn": "Receipt Scanner & Keeper: RCPT"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797205852941,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6756514305,
+      "name": {
+        "cn": "Travel Animator 3D Video-TripQ"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797205852941,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6755850653,
+      "name": {
+        "cn": "Slideshow Frames"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797205852941,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6754696051,
+      "name": {
+        "cn": "時空信使 - 寫給未來的自己"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797205852941,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6742365728,
+      "name": {
+        "cn": "Irish - Listening Speaking"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797205852941,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6822710221,
+      "name": {
+        "cn": "DayByDay: 照片变视频"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797205852941,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6759592087,
+      "name": {
+        "cn": "Nomu - 间歇性禁食"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797205852941,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6756496172,
+      "name": {
+        "cn": "FlowFocus: Pomodoro Timer"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797205852941,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6843314570,
+      "name": {
+        "cn": "小缸"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797205852941,
+      "_discountType": "app"
+    },
+    {
+      "id": 6837245436,
+      "name": {
+        "cn": "留白壁纸 - 锁屏壁纸"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797205852941,
+      "_discountType": "app"
+    },
+    {
+      "id": 6821751990,
+      "name": {
+        "cn": "HushConvert: Private Files"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797205852941,
+      "_discountType": "app"
+    },
+    {
+      "id": 6467569872,
+      "name": {
+        "cn": "A Grin Without a Cat"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797205852941,
+      "_discountType": "app"
+    },
+    {
+      "id": 6804301896,
+      "name": {
+        "cn": "Deftest: Freelancer’s Ledger"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797205852941,
+      "_discountType": "app"
+    },
+    {
+      "id": 6831528563,
+      "name": {
+        "cn": "Lensprint: Printer & Scanner"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797205852941,
+      "_discountType": "app"
+    },
+    {
       "id": 1406093405,
       "name": {
         "cn": "French Etymological Dictionary"
@@ -14499,7 +15047,8 @@
       "_shouldBePaid": true,
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1791028043586,
-      "_discountType": "app"
+      "_discountType": "app",
+      "allowNotification": false
     },
     {
       "id": 6744325501,
