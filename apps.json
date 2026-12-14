@@ -2,6 +2,382 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 375664143,
+      "name": {
+        "cn": "Score Keeper HD"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797257087735,
+      "_discountType": "app"
+    },
+    {
+      "id": 457863522,
+      "name": {
+        "cn": "Rhythm Pad Pro"
+      },
+      "addType": "auto",
+      "addSource": "keyword-search",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797257113455,
+      "_discountType": "app"
+    },
+    {
+      "id": 463471164,
+      "name": {
+        "cn": "船舶和渔船"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797257099046,
+      "_discountType": "app"
+    },
+    {
+      "id": 573192227,
+      "name": {
+        "cn": "CloudBeats: Cloud Music Player"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797257093392,
+      "_discountType": "app"
+    },
+    {
+      "id": 1006454802,
+      "name": {
+        "cn": "Hebrew Alphabet Now"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797257099046,
+      "_discountType": "app"
+    },
+    {
+      "id": 1090012016,
+      "name": {
+        "cn": "Airbus ECAM Resets+"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797257090521,
+      "_discountType": "app"
+    },
+    {
+      "id": 1481008703,
+      "name": {
+        "cn": "Moodio | Emotion Tracker"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797257095974,
+      "_discountType": "app"
+    },
+    {
+      "id": 1586159516,
+      "name": {
+        "cn": "Memoreed"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797257183967,
+      "_discountType": "app"
+    },
+    {
+      "id": 1665650963,
+      "name": {
+        "cn": "戒条 - 戒断打卡与习惯复盘"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797257183967,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6758029629,
+      "name": {
+        "cn": "Second (2FA)"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797257084698,
+      "_discountType": "app"
+    },
+    {
+      "id": 6819963672,
+      "name": {
+        "cn": "栗游世界"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797257087708,
+      "_discountType": "app"
+    },
+    {
+      "id": 6757434293,
+      "name": {
+        "cn": "Stone - 攀岩记录"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797257087735,
+      "_discountType": "app"
+    },
+    {
+      "id": 6846376792,
+      "name": {
+        "cn": "Pasvault"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797257090526,
+      "_discountType": "app"
+    },
+    {
+      "id": 6826854654,
+      "name": {
+        "cn": "到期喊我"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797257090526,
+      "_discountType": "app"
+    },
+    {
+      "id": 6743664134,
+      "name": {
+        "cn": "Autoprompt Pro AI Teleprompter"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797257090526,
+      "_discountType": "app"
+    },
+    {
+      "id": 6817177044,
+      "name": {
+        "cn": "相机日记"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797257090624,
+      "_discountType": "app"
+    },
+    {
+      "id": 6818673560,
+      "name": {
+        "cn": "Snapshots: Instant Film Camera"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797257090624,
+      "_discountType": "app"
+    },
+    {
+      "id": 6832928251,
+      "name": {
+        "cn": "Photobooth Roll Check"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797257090624,
+      "_discountType": "app"
+    },
+    {
+      "id": 6777174817,
+      "name": {
+        "cn": "AlphaFTP"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797257090624,
+      "_discountType": "app"
+    },
+    {
+      "id": 6817225294,
+      "name": {
+        "cn": "大象倒数"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797257095974,
+      "_discountType": "app"
+    },
+    {
+      "id": 6766546313,
+      "name": {
+        "cn": "Tryst — AI Roleplay Stories"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797257095974,
+      "_discountType": "app"
+    },
+    {
+      "id": 6845821134,
+      "name": {
+        "cn": "Maruami - 钩针玩偶图解生成"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797257095974,
+      "_discountType": "app"
+    },
+    {
+      "id": 6843520800,
+      "name": {
+        "cn": "Uplift：每日一句与语录小组件"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797257095974,
+      "_discountType": "app"
+    },
+    {
+      "id": 6836308120,
+      "name": {
+        "cn": "Lost Bitcoin"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797257098869,
+      "_discountType": "app"
+    },
+    {
+      "id": 6809618983,
+      "name": {
+        "cn": "Glitter Touch"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797257098869,
+      "_discountType": "app"
+    },
+    {
+      "id": 6803756626,
+      "name": {
+        "cn": "人生地铁"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797257183967,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6781580778,
+      "name": {
+        "cn": "Nota AI-中英混合语音转文字智能会议AI纪要整理"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797257183967,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6825367675,
+      "name": {
+        "cn": "Phototem - 相册整理"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797257183967,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6798158014,
+      "name": {
+        "cn": "AI Text Editor in Picture"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797257183967,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6822766198,
+      "name": {
+        "cn": "Timestamp Camera: Map & GPS"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797257183967,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6840287576,
+      "name": {
+        "cn": "Optic Canvas"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797257183967,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6746725794,
+      "name": {
+        "cn": "Mind Screen Time - MindPhone"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797257183967,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6822985964,
+      "name": {
+        "cn": "Sports Card Scanner: CardMint"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797257183967,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6762259538,
+      "name": {
+        "cn": "PTimer：番茄钟专注计时器"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797257183967,
+      "_discountType": "app"
+    },
+    {
       "id": 342450791,
       "name": {
         "cn": "사주대전 - 종합 운세"
@@ -17,8 +393,8 @@
       "name": {
         "cn": "记录生活"
       },
-      "addType": "external",
-      "addSource": "OODATA",
+      "addType": "auto",
+      "addSource": "paid-top",
       "_shouldBePaid": true,
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1797205852941,
