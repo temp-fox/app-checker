@@ -2,6 +2,550 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 297540383,
+      "name": {
+        "cn": "贷款计算器 +"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797334195837,
+      "_discountType": "app"
+    },
+    {
+      "id": 507872941,
+      "name": {
+        "cn": "宝宝起名攻略大全"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797334187663,
+      "_discountType": "app"
+    },
+    {
+      "id": 1043729482,
+      "name": {
+        "cn": "Magic Fireplace"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797334195731,
+      "_discountType": "app"
+    },
+    {
+      "id": 1118896048,
+      "name": {
+        "cn": "Scrying Ink Lenormand"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797334195731,
+      "_discountType": "app"
+    },
+    {
+      "id": 1231407382,
+      "name": {
+        "cn": "Carell"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797334187720,
+      "_discountType": "app"
+    },
+    {
+      "id": 1517364362,
+      "name": {
+        "cn": "EasyResume 简历制作专家 - AI简历诊断"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797334279185,
+      "_discountType": "iap"
+    },
+    {
+      "id": 1524202457,
+      "name": {
+        "cn": "时间胶囊 · 记住重要日子"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797334182301,
+      "_discountType": "app"
+    },
+    {
+      "id": 1528820778,
+      "name": {
+        "cn": "Hebrew Origin Dictionary"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797334187663,
+      "_discountType": "app"
+    },
+    {
+      "id": 1536114416,
+      "name": {
+        "cn": "Fraction Challenge Premium"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797334279185,
+      "_discountType": "app"
+    },
+    {
+      "id": 1539241240,
+      "name": {
+        "cn": "电子公章大师 - PDF盖章与印章制作"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797334279185,
+      "_discountType": "iap"
+    },
+    {
+      "id": 1560593107,
+      "name": {
+        "cn": "aSPICE Pro - oVirt Proxmox"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797334187720,
+      "_discountType": "app"
+    },
+    {
+      "id": 1574887077,
+      "name": {
+        "cn": "痣检查器健康追踪器分析仪"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797334198549,
+      "_discountType": "app"
+    },
+    {
+      "id": 6822966596,
+      "name": {
+        "cn": "DigiLink Radio"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797334182301,
+      "_discountType": "app"
+    },
+    {
+      "id": 6504365887,
+      "name": {
+        "cn": "Car parts for Kia (EPC)"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797334187663,
+      "_discountType": "app"
+    },
+    {
+      "id": 6755896515,
+      "name": {
+        "cn": "Unofficial Palia Notebook"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797334187663,
+      "_discountType": "app"
+    },
+    {
+      "id": 6744041061,
+      "name": {
+        "cn": "BELUGA - Classic Film Filters"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797334187733,
+      "_discountType": "app"
+    },
+    {
+      "id": 6845293451,
+      "name": {
+        "cn": "Pod Duo"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797334190486,
+      "_discountType": "app"
+    },
+    {
+      "id": 6802148550,
+      "name": {
+        "cn": "90天成长计划"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797334193221,
+      "_discountType": "app"
+    },
+    {
+      "id": 6795172753,
+      "name": {
+        "cn": "FaceSlim：3D脸型分析"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797334193221,
+      "_discountType": "app"
+    },
+    {
+      "id": 6757844482,
+      "name": {
+        "cn": "黑漆漆"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797334193116,
+      "_discountType": "app"
+    },
+    {
+      "id": 6841019321,
+      "name": {
+        "cn": "CrazyDuo - 屏幕整蛊"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797334195731,
+      "_discountType": "app"
+    },
+    {
+      "id": 6826139801,
+      "name": {
+        "cn": "猜角度"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797334195731,
+      "_discountType": "app"
+    },
+    {
+      "id": 6835219852,
+      "name": {
+        "cn": "青空文库·日语阅读器"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797334198301,
+      "_discountType": "app"
+    },
+    {
+      "id": 6843946055,
+      "name": {
+        "cn": "Gemsake · 珍匣 - 表盘照片轮播"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797334279185,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6835088568,
+      "name": {
+        "cn": "Piclong - 长截图与滚动截屏"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797334279185,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6760869789,
+      "name": {
+        "cn": "Hydrate 电解质与喝水记录"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797334279185,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6800746278,
+      "name": {
+        "cn": "Lessonday 记课时｜自由教练的课表"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797334279185,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6748889278,
+      "name": {
+        "cn": "Music Speed Changer - Slouly"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797334279185,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6837927824,
+      "name": {
+        "cn": "象记 - 家务和缴费到期提醒"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797334279185,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6819917663,
+      "name": {
+        "cn": "Tacu Inspire CAS Graphing Calc"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797334279185,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6825669478,
+      "name": {
+        "cn": "Make Friends Online - Palzo"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797334279185,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6822992554,
+      "name": {
+        "cn": "积木造物 - 3D模型转积木"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797334279185,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6794989494,
+      "name": {
+        "cn": "轻记账 - 共享账本"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797334279185,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6837043575,
+      "name": {
+        "cn": "Kugel：雪花水晶球"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797334279185,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6812900357,
+      "name": {
+        "cn": "NasV"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797334279185,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6826759339,
+      "name": {
+        "cn": "Flatbed: PDF Document Scanner"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797334279185,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6823207435,
+      "name": {
+        "cn": "PageVale: PDF Toolkit"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797334279185,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6763359033,
+      "name": {
+        "cn": "Glowix"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797334279185,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6817744304,
+      "name": {
+        "cn": "DoneWithThis"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797334279185,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6818190342,
+      "name": {
+        "cn": "Tidy Valet"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797334279185,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6817249234,
+      "name": {
+        "cn": "File Expiry"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797334279185,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6772721718,
+      "name": {
+        "cn": "Snap Deck HQ"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797334279185,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6762252431,
+      "name": {
+        "cn": "Sound Warden"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797334279185,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6835210215,
+      "name": {
+        "cn": "PerkKeep"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797334279185,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6787709804,
+      "name": {
+        "cn": "Night Story: Snore Recorder"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797334279185,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6786218249,
+      "name": {
+        "cn": "快图工坊 - 图片编辑与修图"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797334279185,
+      "_discountType": "app"
+    },
+    {
+      "id": 6760106574,
+      "name": {
+        "cn": "纪念日 - 日期倒计时与生日提醒"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797334279185,
+      "_discountType": "app"
+    },
+    {
+      "id": 6811751457,
+      "name": {
+        "cn": "Pushup Alarm Clock: Missions"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797334279185,
+      "_discountType": "app"
+    },
+    {
+      "id": 6790087739,
+      "name": {
+        "cn": "got bored?"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797334279185,
+      "_discountType": "app"
+    },
+    {
       "id": 375664143,
       "name": {
         "cn": "Score Keeper HD"
@@ -16915,7 +17459,8 @@
       "addSource": "paid-top",
       "_shouldBePaid": true,
       "_externalSourceFirstSeen": 1790746817483,
-      "_discountType": "app"
+      "_discountType": "app",
+      "allowNotification": false
     },
     {
       "id": 6804757195,
@@ -31633,7 +32178,8 @@
       "addSource": "paid-top",
       "_shouldBePaid": true,
       "_externalSourceFirstSeen": 1788101707403,
-      "_discountType": "app"
+      "_discountType": "app",
+      "allowNotification": false
     },
     {
       "id": 903874266,
@@ -32308,7 +32854,8 @@
       "_shouldBePaid": true,
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1788078261623,
-      "_discountType": "app"
+      "_discountType": "app",
+      "allowNotification": false
     },
     {
       "id": 419281314,
