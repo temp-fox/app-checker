@@ -2,6 +2,546 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 427796548,
+      "name": {
+        "cn": "Letters and Numbers in English"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797441493783,
+      "_discountType": "app"
+    },
+    {
+      "id": 440216395,
+      "name": {
+        "cn": "Tangrams: Kids Shape Puzzles"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797441493783,
+      "_discountType": "app"
+    },
+    {
+      "id": 723568072,
+      "name": {
+        "cn": "Peekaboo: toddler hide & seek"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797441493783,
+      "_discountType": "app"
+    },
+    {
+      "id": 960170004,
+      "name": {
+        "cn": "The Lost Fountain"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797441493783,
+      "_discountType": "app"
+    },
+    {
+      "id": 962086731,
+      "name": {
+        "cn": "iScrapbook Magazine"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797441409250,
+      "_discountType": "app"
+    },
+    {
+      "id": 1191380081,
+      "name": {
+        "cn": "PractiScore Competitor"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797441392749,
+      "_discountType": "app"
+    },
+    {
+      "id": 1223101406,
+      "name": {
+        "cn": "The Ghost Town Treasure"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797441493783,
+      "_discountType": "app"
+    },
+    {
+      "id": 1257711898,
+      "name": {
+        "cn": "DeskCover"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797441493783,
+      "_discountType": "app"
+    },
+    {
+      "id": 1527208234,
+      "name": {
+        "cn": "Atomic Escape"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797441493783,
+      "_discountType": "app"
+    },
+    {
+      "id": 1570742891,
+      "name": {
+        "cn": "Ka'Link! 鸡尾酒配方"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797441409727,
+      "_discountType": "app"
+    },
+    {
+      "id": 1594015103,
+      "name": {
+        "cn": "Streets：走遍每一条街道"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797441493783,
+      "_discountType": "iap"
+    },
+    {
+      "id": 1610455878,
+      "name": {
+        "cn": "Earth Rotation"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797441404138,
+      "_discountType": "app"
+    },
+    {
+      "id": 6838170812,
+      "name": {
+        "cn": "漫游地球：随机漫步"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797441392816,
+      "_discountType": "app"
+    },
+    {
+      "id": 6832770801,
+      "name": {
+        "cn": "櫻花最前線 - 2027年預測"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797441392816,
+      "_discountType": "app"
+    },
+    {
+      "id": 6835220880,
+      "name": {
+        "cn": "篮球记分记录表：得分与犯规"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797441392749,
+      "_discountType": "app"
+    },
+    {
+      "id": 6803013826,
+      "name": {
+        "cn": "黄历万年历-起名大师 紫薇斗数 八字排盘"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797441395566,
+      "_discountType": "app"
+    },
+    {
+      "id": 6832887280,
+      "name": {
+        "cn": "姿整"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797441395747,
+      "_discountType": "app"
+    },
+    {
+      "id": 6790067539,
+      "name": {
+        "cn": "日本夏日相机 - 胶片风相机"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797441395747,
+      "_discountType": "app"
+    },
+    {
+      "id": 6793950109,
+      "name": {
+        "cn": "Receipt Roll 收据相机"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797441395747,
+      "_discountType": "app"
+    },
+    {
+      "id": 6814006664,
+      "name": {
+        "cn": "S-Mode Camera"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797441395747,
+      "_discountType": "app"
+    },
+    {
+      "id": 6776675118,
+      "name": {
+        "cn": "FieldNav: MGRS & UTM GPS"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797441398744,
+      "_discountType": "app"
+    },
+    {
+      "id": 6833705428,
+      "name": {
+        "cn": "子曰算算"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797441401364,
+      "_discountType": "app"
+    },
+    {
+      "id": 6841754396,
+      "name": {
+        "cn": "舞动指挥家"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797441401431,
+      "_discountType": "app"
+    },
+    {
+      "id": 6829451517,
+      "name": {
+        "cn": "SnakeFocus"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797441404205,
+      "_discountType": "app"
+    },
+    {
+      "id": 6843968817,
+      "name": {
+        "cn": "Every Last Grain Multiplayer"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797441404205,
+      "_discountType": "app"
+    },
+    {
+      "id": 6758328893,
+      "name": {
+        "cn": "The Goblin: Magnet Detector"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797441404205,
+      "_discountType": "app"
+    },
+    {
+      "id": 6835219467,
+      "name": {
+        "cn": "英语口语练习：看中文开口说"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797441404138,
+      "_discountType": "app"
+    },
+    {
+      "id": 6785788544,
+      "name": {
+        "cn": "PixSafe: 照片隐私清理"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797441493783,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6821294364,
+      "name": {
+        "cn": "PrintOne"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797441493783,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6823810305,
+      "name": {
+        "cn": "Three Routes：跑步路线 骑行 徒步"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797441493783,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6817167359,
+      "name": {
+        "cn": "Termini - SSH Client"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797441493783,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6758277220,
+      "name": {
+        "cn": "Compress GIFs - Shrink Gifs"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797441493783,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6788081843,
+      "name": {
+        "cn": "Timegrapher 机械表校表仪"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797441493783,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6827232124,
+      "name": {
+        "cn": "Jobsite Calc: Feet Inch Math"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797441493783,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6787521130,
+      "name": {
+        "cn": "Unfollowers Tracker: No Login"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797441493783,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6839809348,
+      "name": {
+        "cn": "DozeLog - 打鼾・打呼噜・梦话・睡眠录音记录"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797441493783,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6844084375,
+      "name": {
+        "cn": "FixSlip: Home Appliance Care"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797441493783,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6779545464,
+      "name": {
+        "cn": "Liply：口红试色"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797441493783,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6835275159,
+      "name": {
+        "cn": "StampThis"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797441493783,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6791885975,
+      "name": {
+        "cn": "Kounts Trip: Travel Countdown"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797441493783,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6745823863,
+      "name": {
+        "cn": "Kounts: 倒数日・倒计时小组件"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797441493783,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6790147064,
+      "name": {
+        "cn": "Kounts Dose: 吃药提醒"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797441493783,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6790636241,
+      "name": {
+        "cn": "Spedmtr: GPS Speed & Compass"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797441493783,
+      "_discountType": "iap"
+    },
+    {
+      "id": 6837640896,
+      "name": {
+        "cn": "随手拍-视频防抖王"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797441493783,
+      "_discountType": "app"
+    },
+    {
+      "id": 6754758604,
+      "name": {
+        "cn": "VinylCrate: Record Collection"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797441493783,
+      "_discountType": "app"
+    },
+    {
+      "id": 6835151188,
+      "name": {
+        "cn": "Numeronomicon"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797441493783,
+      "_discountType": "app"
+    },
+    {
+      "id": 6759835027,
+      "name": {
+        "cn": "Trap The Dot Game"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797441493783,
+      "_discountType": "app"
+    },
+    {
+      "id": 6757984000,
+      "name": {
+        "cn": "Block Tower Sort Puzzle Game"
+      },
+      "addType": "external",
+      "addSource": "OODATA",
+      "_shouldBePaid": true,
+      "_externalSource": "OODATA",
+      "_externalSourceFirstSeen": 1797441493783,
+      "_discountType": "app"
+    },
+    {
       "id": 990467434,
       "name": {
         "cn": "Snooker Buddy"
@@ -9565,7 +10105,8 @@
       "addSource": "paid-top",
       "_shouldBePaid": true,
       "_externalSourceFirstSeen": 1796341884673,
-      "_discountType": "app"
+      "_discountType": "app",
+      "allowNotification": false
     },
     {
       "id": 6802814389,
