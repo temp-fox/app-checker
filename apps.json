@@ -2,6 +2,336 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 990467434,
+      "name": {
+        "cn": "Snooker Buddy"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797400723972,
+      "_discountType": "app"
+    },
+    {
+      "id": 1193064922,
+      "name": {
+        "cn": "Today Lucky Numbers"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797400735067,
+      "_discountType": "app"
+    },
+    {
+      "id": 1437282350,
+      "name": {
+        "cn": "Clear Fear"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797400735191,
+      "_discountType": "app"
+    },
+    {
+      "id": 1481477445,
+      "name": {
+        "cn": "Euro Coins"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797400735067,
+      "_discountType": "app"
+    },
+    {
+      "id": 1489578940,
+      "name": {
+        "cn": "Tanpura"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797400732482,
+      "_discountType": "app"
+    },
+    {
+      "id": 1539135794,
+      "name": {
+        "cn": "Emoflix - Live Camera Effects"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797400729656,
+      "_discountType": "app"
+    },
+    {
+      "id": 6801256233,
+      "name": {
+        "cn": "Halcyon Forecast"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797400724136,
+      "_discountType": "app"
+    },
+    {
+      "id": 6758049523,
+      "name": {
+        "cn": "Webspace (app)"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797400729592,
+      "_discountType": "app"
+    },
+    {
+      "id": 6831443106,
+      "name": {
+        "cn": "好点没"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797400729592,
+      "_discountType": "app"
+    },
+    {
+      "id": 6827708033,
+      "name": {
+        "cn": "GeoTrace"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797400729592,
+      "_discountType": "app"
+    },
+    {
+      "id": 6824762371,
+      "name": {
+        "cn": "趁早 - 今日待办"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797400729592,
+      "_discountType": "app"
+    },
+    {
+      "id": 6762017712,
+      "name": {
+        "cn": "HabitBlocker: Earn Screen Time"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797400729592,
+      "_discountType": "app"
+    },
+    {
+      "id": 6839017720,
+      "name": {
+        "cn": "GRKit - 理光GR胶片风格与配方"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797400729656,
+      "_discountType": "app"
+    },
+    {
+      "id": 6835362444,
+      "name": {
+        "cn": "Plumb：调音器和节拍器"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797400732482,
+      "_discountType": "app"
+    },
+    {
+      "id": 6796063395,
+      "name": {
+        "cn": "Vocal Resonance"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797400732482,
+      "_discountType": "app"
+    },
+    {
+      "id": 6787052047,
+      "name": {
+        "cn": "Tales - Cinematic Guitar"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797400732482,
+      "_discountType": "app"
+    },
+    {
+      "id": 6780757410,
+      "name": {
+        "cn": "Good Sound- いい音判定"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797400732482,
+      "_discountType": "app"
+    },
+    {
+      "id": 6758010612,
+      "name": {
+        "cn": "箭头音乐 - 自建音乐服务客户端"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797400732482,
+      "_discountType": "app"
+    },
+    {
+      "id": 6844809071,
+      "name": {
+        "cn": "泰剧兔—海量精选热门泰句本"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797400735067,
+      "_discountType": "app"
+    },
+    {
+      "id": 6844595744,
+      "name": {
+        "cn": "Days记"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797400735067,
+      "_discountType": "app"
+    },
+    {
+      "id": 6779963881,
+      "name": {
+        "cn": "点心心理"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797400735191,
+      "_discountType": "app"
+    },
+    {
+      "id": 6819026914,
+      "name": {
+        "cn": "椭圆机训练"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797400735191,
+      "_discountType": "app"
+    },
+    {
+      "id": 6798505619,
+      "name": {
+        "cn": "Sacred Steps: 圣雅各朝圣路"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797400735191,
+      "_discountType": "app"
+    },
+    {
+      "id": 6468899337,
+      "name": {
+        "cn": "兰若异谭"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797400735012,
+      "_discountType": "app"
+    },
+    {
+      "id": 6844811642,
+      "name": {
+        "cn": "李大壮的修仙日记"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797400737952,
+      "_discountType": "app"
+    },
+    {
+      "id": 6797557420,
+      "name": {
+        "cn": "伪音变声器-语音聊天变声器"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797400737782,
+      "_discountType": "app"
+    },
+    {
+      "id": 6839662054,
+      "name": {
+        "cn": "好习惯大冒险"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797400737770,
+      "_discountType": "app"
+    },
+    {
+      "id": 6845307761,
+      "name": {
+        "cn": "Kirikuchi：立体展开图与截面"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797400737770,
+      "_discountType": "app"
+    },
+    {
+      "id": 6796899013,
+      "name": {
+        "cn": "青春期家长课堂"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797400737770,
+      "_discountType": "app"
+    },
+    {
+      "id": 6756821301,
+      "name": {
+        "cn": "RuHero"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797400737770,
+      "_discountType": "app"
+    },
+    {
       "id": 297540383,
       "name": {
         "cn": "贷款计算器 +"
@@ -8002,7 +8332,8 @@
       "addSource": "paid-top",
       "_shouldBePaid": true,
       "_externalSourceFirstSeen": 1796341867984,
-      "_discountType": "app"
+      "_discountType": "app",
+      "allowNotification": false
     },
     {
       "id": 6783248212,
@@ -24686,11 +25017,11 @@
       "name": {
         "cn": "Night Camera: Low Light FX Cam"
       },
-      "addType": "external",
-      "addSource": "OODATA",
+      "addType": "auto",
+      "addSource": "paid-top",
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1789448494238,
-      "_discountType": "iap",
+      "_discountType": "app",
       "_shouldBePaid": true
     },
     {
