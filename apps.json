@@ -2,6 +2,94 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 1057968515,
+      "name": {
+        "cn": "Piano For You"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797534159812,
+      "_discountType": "app"
+    },
+    {
+      "id": 6449363207,
+      "name": {
+        "cn": "Digi Khata Pro"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797534151389,
+      "_discountType": "app"
+    },
+    {
+      "id": 6765831627,
+      "name": {
+        "cn": "三眼监控 - 远程看家与宝宝监护"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797534156962,
+      "_discountType": "app"
+    },
+    {
+      "id": 6760128799,
+      "name": {
+        "cn": "Video Upscale Pro"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797534156962,
+      "_discountType": "app"
+    },
+    {
+      "id": 6787051708,
+      "name": {
+        "cn": "Terra Pulse: World Instruments"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797534159812,
+      "_discountType": "app"
+    },
+    {
+      "id": 6443626189,
+      "name": {
+        "cn": "AASamplePlayer"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797534159812,
+      "_discountType": "app"
+    },
+    {
+      "id": 6840837903,
+      "name": {
+        "cn": "随练-仰卧起坐"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797534162642,
+      "_discountType": "app"
+    },
+    {
+      "id": 6837155094,
+      "name": {
+        "cn": "摇机高手 - 手摇柴油机模拟器"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797534165416,
+      "_discountType": "app"
+    },
+    {
       "id": 463103928,
       "name": {
         "cn": "音乐闹钟 Gold"
@@ -1274,11 +1362,11 @@
       "name": {
         "cn": "电子公章大师 - PDF盖章与印章制作"
       },
-      "addType": "external",
-      "addSource": "OODATA",
+      "addType": "auto",
+      "addSource": "paid-top",
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1797334279185,
-      "_discountType": "iap",
+      "_discountType": "app",
       "_shouldBePaid": true
     },
     {
@@ -10428,7 +10516,8 @@
       "addSource": "paid-top",
       "_shouldBePaid": true,
       "_externalSourceFirstSeen": 1796341884673,
-      "_discountType": "app"
+      "_discountType": "app",
+      "allowNotification": false
     },
     {
       "id": 392531203,
