@@ -151,8 +151,8 @@
       "inAppPurchase": {}
     },
     "507828762": {
-      "all": 1,
-      "price": 1,
+      "all": 2,
+      "price": 2,
       "inAppPurchase": {}
     },
     "509641724": {
@@ -184,6 +184,13 @@
       "all": 1,
       "price": 1,
       "inAppPurchase": {}
+    },
+    "533299240": {
+      "all": 1,
+      "price": 0,
+      "inAppPurchase": {
+        "Premium": 1
+      }
     },
     "537759662": {
       "all": 1,
@@ -531,8 +538,8 @@
       "inAppPurchase": {}
     },
     "872966939": {
-      "all": 1,
-      "price": 1,
+      "all": 2,
+      "price": 2,
       "inAppPurchase": {}
     },
     "889580711": {
@@ -644,10 +651,10 @@
       }
     },
     "957061929": {
-      "all": 5,
-      "price": 3,
+      "all": 6,
+      "price": 4,
       "inAppPurchase": {
-        "PDF Scanner Pro": 3
+        "PDF Scanner Pro": 4
       }
     },
     "960170004": {
@@ -1405,8 +1412,8 @@
       "inAppPurchase": {}
     },
     "1447861806": {
-      "all": 1,
-      "price": 1,
+      "all": 2,
+      "price": 2,
       "inAppPurchase": {}
     },
     "1449736609": {
@@ -1428,6 +1435,13 @@
       "all": 2,
       "price": 2,
       "inAppPurchase": {}
+    },
+    "1456153507": {
+      "all": 1,
+      "price": 0,
+      "inAppPurchase": {
+        "Tip": 1
+      }
     },
     "1456237704": {
       "all": 1,
@@ -1644,8 +1658,8 @@
       "inAppPurchase": {}
     },
     "1527841661": {
-      "all": 1,
-      "price": 1,
+      "all": 2,
+      "price": 2,
       "inAppPurchase": {}
     },
     "1536114416": {
@@ -1815,6 +1829,11 @@
       }
     },
     "1576090578": {
+      "all": 1,
+      "price": 1,
+      "inAppPurchase": {}
+    },
+    "1576266585": {
       "all": 1,
       "price": 1,
       "inAppPurchase": {}
@@ -5858,9 +5877,11 @@
       "inAppPurchase": {}
     },
     "6752542780": {
-      "all": 1,
+      "all": 2,
       "price": 1,
-      "inAppPurchase": {}
+      "inAppPurchase": {
+        "Quaver Pro 永久专业版": 1
+      }
     },
     "6762130815": {
       "all": 1,
@@ -6264,6 +6285,30 @@
       "all": 1,
       "price": 1,
       "inAppPurchase": {}
+    },
+    "6838170812": {
+      "all": 1,
+      "price": 1,
+      "inAppPurchase": {}
+    },
+    "6803013826": {
+      "all": 1,
+      "price": 1,
+      "inAppPurchase": {}
+    },
+    "6762997060": {
+      "all": 1,
+      "price": 0,
+      "inAppPurchase": {
+        "GramPack 无限版": 1
+      }
+    },
+    "6450141503": {
+      "all": 1,
+      "price": 0,
+      "inAppPurchase": {
+        "一次性解锁": 1
+      }
     }
   }
 }

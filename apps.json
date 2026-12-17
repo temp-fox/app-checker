@@ -2,6 +2,61 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 304342869,
+      "name": {
+        "cn": "GeoCorder"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797486823342,
+      "_discountType": "app"
+    },
+    {
+      "id": 473563535,
+      "name": {
+        "cn": "Message Makeover - Colorful Text Message Bubbles"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797486820478,
+      "_discountType": "app"
+    },
+    {
+      "id": 6816404264,
+      "name": {
+        "cn": "WattBench FNIRSI FNB58 专用"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797486817515,
+      "_discountType": "app"
+    },
+    {
+      "id": 6475008632,
+      "name": {
+        "cn": "Streamlined - Widgets"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797486817515,
+      "_discountType": "app"
+    },
+    {
+      "id": 6830479627,
+      "name": {
+        "cn": "1in8b Life"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797486831493,
+      "_discountType": "app"
+    },
+    {
       "id": 800703906,
       "name": {
         "cn": "LP Esperanto"
@@ -1012,7 +1067,8 @@
       "addSource": "OODATA",
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1797334279185,
-      "_discountType": "iap"
+      "_discountType": "iap",
+      "_shouldBePaid": true
     },
     {
       "id": 1524202457,
@@ -1057,7 +1113,8 @@
       "addSource": "OODATA",
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1797334279185,
-      "_discountType": "iap"
+      "_discountType": "iap",
+      "_shouldBePaid": true
     },
     {
       "id": 1560593107,
@@ -27865,7 +27922,8 @@
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1789025027299,
       "_discountType": "app",
-      "_shouldBePaid": true
+      "_shouldBePaid": true,
+      "allowNotification": false
     },
     {
       "id": 1451570646,
