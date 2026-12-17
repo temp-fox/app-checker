@@ -2,6 +2,171 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 463103928,
+      "name": {
+        "cn": "音乐闹钟 Gold"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797512685176,
+      "_discountType": "app"
+    },
+    {
+      "id": 1509083972,
+      "name": {
+        "cn": "Slogger: Slow Motion Camera"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797512690925,
+      "_discountType": "app"
+    },
+    {
+      "id": 6805703615,
+      "name": {
+        "cn": "VioRelay"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797512685176,
+      "_discountType": "app"
+    },
+    {
+      "id": 6757423237,
+      "name": {
+        "cn": "Bass Log 鲈钓记录"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797512687873,
+      "_discountType": "app"
+    },
+    {
+      "id": 6835458015,
+      "name": {
+        "cn": "CAD 3D"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797512690867,
+      "_discountType": "app"
+    },
+    {
+      "id": 6813756086,
+      "name": {
+        "cn": "卡图cutout：实况照片视频互转照片视频格式转换、背景处理"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797512690925,
+      "_discountType": "app"
+    },
+    {
+      "id": 6801407202,
+      "name": {
+        "cn": "2pp Camera"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797512690925,
+      "_discountType": "app"
+    },
+    {
+      "id": 6812802111,
+      "name": {
+        "cn": "编号相机"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797512690925,
+      "_discountType": "app"
+    },
+    {
+      "id": 6819630773,
+      "name": {
+        "cn": "Humusmus"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797512693607,
+      "_discountType": "app"
+    },
+    {
+      "id": 6816634940,
+      "name": {
+        "cn": "TAPE ACT"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797512693607,
+      "_discountType": "app"
+    },
+    {
+      "id": 6759580674,
+      "name": {
+        "cn": "Sheeran Looper"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797512693607,
+      "_discountType": "app"
+    },
+    {
+      "id": 6842468433,
+      "name": {
+        "cn": "tea-茶艺"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797512699135,
+      "_discountType": "app"
+    },
+    {
+      "id": 6737777028,
+      "name": {
+        "cn": "This year"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797512699135,
+      "_discountType": "app"
+    },
+    {
+      "id": 6825025491,
+      "name": {
+        "cn": "腕上记忆 - 手表刷题和AI记忆卡片背诵"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797512698981,
+      "_discountType": "app"
+    },
+    {
+      "id": 6839929834,
+      "name": {
+        "cn": "最近在喝"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797512704996,
+      "_discountType": "app"
+    },
+    {
       "id": 304342869,
       "name": {
         "cn": "GeoCorder"
@@ -1063,11 +1228,11 @@
       "name": {
         "cn": "EasyResume 简历制作专家 - AI简历诊断"
       },
-      "addType": "external",
-      "addSource": "OODATA",
+      "addType": "auto",
+      "addSource": "paid-top",
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1797334279185,
-      "_discountType": "iap",
+      "_discountType": "app",
       "_shouldBePaid": true
     },
     {
