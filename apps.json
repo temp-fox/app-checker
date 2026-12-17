@@ -2,6 +2,83 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 800703906,
+      "name": {
+        "cn": "LP Esperanto"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797466023609,
+      "_discountType": "app"
+    },
+    {
+      "id": 6833069370,
+      "name": {
+        "cn": "Tactly - 猫猫陪你打字的键盘"
+      },
+      "addType": "auto",
+      "addSource": "paid-top-all",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797466006182,
+      "_discountType": "app"
+    },
+    {
+      "id": 6840866819,
+      "name": {
+        "cn": "Beer Tap: Fill Up"
+      },
+      "addType": "auto",
+      "addSource": "paid-top-all",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797466006182,
+      "_discountType": "app"
+    },
+    {
+      "id": 6794351060,
+      "name": {
+        "cn": "Picto: 필름 필터 · 네컷 사진"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797466014616,
+      "_discountType": "app"
+    },
+    {
+      "id": 6809688302,
+      "name": {
+        "cn": "听罐 - TuneJar"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797466017315,
+      "_discountType": "app"
+    },
+    {
+      "id": 6802573484,
+      "name": {
+        "cn": "COACH Vision"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797466020029,
+      "_discountType": "app"
+    },
+    {
+      "id": 6742818909,
+      "name": {
+        "cn": "TI-RADS 计算器"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797466026424,
+      "_discountType": "app"
+    },
+    {
       "id": 427796548,
       "name": {
         "cn": "Letters and Numbers in English"
