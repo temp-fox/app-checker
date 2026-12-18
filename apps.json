@@ -2,6 +2,18 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 621276557,
+      "name": {
+        "cn": "AnyMP4 MOD格式转换播放器"
+      },
+      "addType": "external",
+      "addSource": "GoFans",
+      "_shouldBePaid": true,
+      "_externalSource": "GoFans",
+      "_externalSourceFirstSeen": 1797571531580,
+      "_discountType": "app"
+    },
+    {
       "id": 945061097,
       "name": {
         "cn": "Shaolin Meditation"
@@ -26858,7 +26870,8 @@
       "addSource": "paid-top",
       "_shouldBePaid": true,
       "_externalSourceFirstSeen": 1789316742260,
-      "_discountType": "app"
+      "_discountType": "app",
+      "allowNotification": false
     },
     {
       "id": 311679013,
