@@ -2,6 +2,183 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 633260587,
+      "name": {
+        "cn": "AnyMP4 MP4 Converter"
+      },
+      "addType": "external",
+      "addSource": "GoFans",
+      "_shouldBePaid": true,
+      "_externalSource": "GoFans",
+      "_externalSourceFirstSeen": 1797620274916,
+      "_discountType": "app"
+    },
+    {
+      "id": 1579227424,
+      "name": {
+        "cn": "Padel Score: 网球记分牌 计分器"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797620199174,
+      "_discountType": "app"
+    },
+    {
+      "id": 6759159622,
+      "name": {
+        "cn": "职算盘"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797620196451,
+      "_discountType": "app"
+    },
+    {
+      "id": 6633430235,
+      "name": {
+        "cn": "Uffizi Gallery Full Audio"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797620199337,
+      "_discountType": "app"
+    },
+    {
+      "id": 6786520091,
+      "name": {
+        "cn": "GolfScope AI高尔夫挥杆分析·球速·距离·轨迹"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797620199174,
+      "_discountType": "app"
+    },
+    {
+      "id": 6797048581,
+      "name": {
+        "cn": "dotMD: Markdown Notes & Editor"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797620201945,
+      "_discountType": "app"
+    },
+    {
+      "id": 6758300007,
+      "name": {
+        "cn": "Buzz相机 - 自动拍照、定时连拍抓拍、自拍神器"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797620202029,
+      "_discountType": "app"
+    },
+    {
+      "id": 6845332644,
+      "name": {
+        "cn": "摆姿助手"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797620202029,
+      "_discountType": "app"
+    },
+    {
+      "id": 6757957948,
+      "name": {
+        "cn": "GRDelay"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797620204758,
+      "_discountType": "app"
+    },
+    {
+      "id": 6782623223,
+      "name": {
+        "cn": "Cigar Explorer"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797620207242,
+      "_discountType": "app"
+    },
+    {
+      "id": 6822088371,
+      "name": {
+        "cn": "TreadPath"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797620207408,
+      "_discountType": "app"
+    },
+    {
+      "id": 6448590005,
+      "name": {
+        "cn": "龙城高爆:新征战"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797620207267,
+      "_discountType": "app"
+    },
+    {
+      "id": 6824224178,
+      "name": {
+        "cn": "Folio 日报"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797620210261,
+      "_discountType": "app"
+    },
+    {
+      "id": 6816145174,
+      "name": {
+        "cn": "研数岛"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797620210261,
+      "_discountType": "app"
+    },
+    {
+      "id": 6793615455,
+      "name": {
+        "cn": "EchoMind：语言与研究"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797620210261,
+      "_discountType": "app"
+    },
+    {
+      "id": 6808984586,
+      "name": {
+        "cn": "点界对决 - 点格棋对战与教学"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797620210261,
+      "_discountType": "app"
+    },
+    {
       "id": 654946553,
       "name": {
         "cn": "Widgit Go SE"
@@ -26271,7 +26448,8 @@
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1789448494238,
       "_discountType": "app",
-      "_shouldBePaid": true
+      "_shouldBePaid": true,
+      "allowNotification": false
     },
     {
       "id": 1466277089,
@@ -46445,7 +46623,8 @@
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1785637992269,
       "_discountType": "iap",
-      "_shouldBePaid": true
+      "_shouldBePaid": true,
+      "allowNotification": false
     },
     {
       "id": 1281368793,
