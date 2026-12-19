@@ -2,6 +2,61 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 1542564771,
+      "name": {
+        "cn": "遗忘曲线记忆背英语单词"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797715188418,
+      "_discountType": "app"
+    },
+    {
+      "id": 6837760542,
+      "name": {
+        "cn": "caput"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797715179904,
+      "_discountType": "app"
+    },
+    {
+      "id": 6812629631,
+      "name": {
+        "cn": "夜伴 - 梦魇守护与睡眠记录"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797715185447,
+      "_discountType": "app"
+    },
+    {
+      "id": 6829427233,
+      "name": {
+        "cn": "大肥鱼 - 互动陪伴桌宠"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797715187950,
+      "_discountType": "app"
+    },
+    {
+      "id": 6843465136,
+      "name": {
+        "cn": "A320 CFDS模拟"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797715188418,
+      "_discountType": "app"
+    },
+    {
       "id": 942198879,
       "name": {
         "cn": "TouchSiren Delta"
