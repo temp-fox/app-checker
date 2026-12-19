@@ -2,6 +2,83 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 599456126,
+      "name": {
+        "cn": "Sleep Meister"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797657204819,
+      "_discountType": "app"
+    },
+    {
+      "id": 1124123665,
+      "name": {
+        "cn": "TwelvePoint Mobile"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797657199346,
+      "_discountType": "app"
+    },
+    {
+      "id": 1502539927,
+      "name": {
+        "cn": "Motion Blur : 运动模糊 - 平移照片"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797657199390,
+      "_discountType": "app"
+    },
+    {
+      "id": 6811144640,
+      "name": {
+        "cn": "Leashy"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797657192897,
+      "_discountType": "app"
+    },
+    {
+      "id": 6846303655,
+      "name": {
+        "cn": "Picroll - 随手一划，轻松清理相册"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797657192897,
+      "_discountType": "app"
+    },
+    {
+      "id": 6467175988,
+      "name": {
+        "cn": "图片转文字-精准文字识别软件"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797657199346,
+      "_discountType": "app"
+    },
+    {
+      "id": 6820756745,
+      "name": {
+        "cn": "Post Club: Pocket Typewriter"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797657204843,
+      "_discountType": "app"
+    },
+    {
       "id": 1175757480,
       "name": {
         "cn": "热湿度计"
