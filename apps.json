@@ -2,6 +2,183 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 1175757480,
+      "name": {
+        "cn": "热湿度计"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797637481151,
+      "_discountType": "app"
+    },
+    {
+      "id": 1530709754,
+      "name": {
+        "cn": "Hindi Etymology Dictionary"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797637486883,
+      "_discountType": "app"
+    },
+    {
+      "id": 1643649331,
+      "name": {
+        "cn": "OpenIn：浏览器与链接选择器"
+      },
+      "addType": "external",
+      "addSource": "GoFans",
+      "_shouldBePaid": true,
+      "_externalSource": "GoFans",
+      "_externalSourceFirstSeen": 1797637571936,
+      "_discountType": "app"
+    },
+    {
+      "id": 6633430268,
+      "name": {
+        "cn": "Vatican Museum Full Audio"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797637484216,
+      "_discountType": "app"
+    },
+    {
+      "id": 6633430034,
+      "name": {
+        "cn": "Capitolini Museum Full Guide"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797637484216,
+      "_discountType": "app"
+    },
+    {
+      "id": 6796737492,
+      "name": {
+        "cn": "PopCal"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797637486981,
+      "_discountType": "app"
+    },
+    {
+      "id": 6847411337,
+      "name": {
+        "cn": "小本本手记"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797637486981,
+      "_discountType": "app"
+    },
+    {
+      "id": 6837536695,
+      "name": {
+        "cn": "SubPie - 订阅管理与续费提醒"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797637486981,
+      "_discountType": "app"
+    },
+    {
+      "id": 6833498249,
+      "name": {
+        "cn": "Upp: NFC Alarm Clock"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797637486981,
+      "_discountType": "app"
+    },
+    {
+      "id": 6845497915,
+      "name": {
+        "cn": "MAXPA 监看"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797637487166,
+      "_discountType": "app"
+    },
+    {
+      "id": 6794596489,
+      "name": {
+        "cn": "格式工厂-视频音频格式转换"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797637487166,
+      "_discountType": "app"
+    },
+    {
+      "id": 6839919301,
+      "name": {
+        "cn": "S-Mix"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797637489849,
+      "_discountType": "app"
+    },
+    {
+      "id": 6785738471,
+      "name": {
+        "cn": "瘦了么-AI监督减肥"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797637492421,
+      "_discountType": "app"
+    },
+    {
+      "id": 6822305473,
+      "name": {
+        "cn": "PureOrigami"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797637495362,
+      "_discountType": "app"
+    },
+    {
+      "id": 6453987146,
+      "name": {
+        "cn": "Orthopedic Indications"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797637498057,
+      "_discountType": "app"
+    },
+    {
+      "id": 6822165800,
+      "name": {
+        "cn": "OliveScan"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797637503582,
+      "_discountType": "app"
+    },
+    {
       "id": 633260587,
       "name": {
         "cn": "AnyMP4 MP4 Converter"
