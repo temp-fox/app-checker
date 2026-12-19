@@ -2,6 +2,149 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 942198879,
+      "name": {
+        "cn": "TouchSiren Delta"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797699987197,
+      "_discountType": "app"
+    },
+    {
+      "id": 1160832703,
+      "name": {
+        "cn": "ScareHimAway - Personal Safety Alarm App"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797699984557,
+      "_discountType": "app"
+    },
+    {
+      "id": 6471924222,
+      "name": {
+        "cn": "PixFolio 商业相框"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797699973226,
+      "_discountType": "app"
+    },
+    {
+      "id": 6786556609,
+      "name": {
+        "cn": "金属重量计算器-圆钢钢管钢板槽钢工字钢角钢理论重量快算"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797699973129,
+      "_discountType": "app"
+    },
+    {
+      "id": 6821872148,
+      "name": {
+        "cn": "Duopaper: 折叠屏全景壁纸，展开发现画中隐藏的小惊喜"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797699978930,
+      "_discountType": "app"
+    },
+    {
+      "id": 6743402095,
+      "name": {
+        "cn": "Blackmagic Pocket Control"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797699978930,
+      "_discountType": "app"
+    },
+    {
+      "id": 6829392005,
+      "name": {
+        "cn": "V.T. 唱歌练习"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797699981751,
+      "_discountType": "app"
+    },
+    {
+      "id": 6796927691,
+      "name": {
+        "cn": "木琴"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797699981751,
+      "_discountType": "app"
+    },
+    {
+      "id": 6809721244,
+      "name": {
+        "cn": "反向打卡"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797699984553,
+      "_discountType": "app"
+    },
+    {
+      "id": 6836664058,
+      "name": {
+        "cn": "Neighbor Or Not"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797699987197,
+      "_discountType": "app"
+    },
+    {
+      "id": 6818103210,
+      "name": {
+        "cn": "初中计算错题特训"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797699987124,
+      "_discountType": "app"
+    },
+    {
+      "id": 6772535126,
+      "name": {
+        "cn": "天文知识启蒙"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797699987124,
+      "_discountType": "app"
+    },
+    {
+      "id": 6780412026,
+      "name": {
+        "cn": "特定技能 鉄道 対策"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797699987124,
+      "_discountType": "app"
+    },
+    {
       "id": 432180190,
       "name": {
         "cn": "Canine Acupoints"
@@ -2653,8 +2796,8 @@
       "name": {
         "cn": "快图工坊 - 图片编辑与修图"
       },
-      "addType": "external",
-      "addSource": "OODATA",
+      "addType": "auto",
+      "addSource": "paid-top",
       "_shouldBePaid": true,
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1797334279185,
@@ -26543,7 +26686,8 @@
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1789544870936,
       "_discountType": "iap",
-      "_shouldBePaid": true
+      "_shouldBePaid": true,
+      "allowNotification": false
     },
     {
       "id": 6767579868,
