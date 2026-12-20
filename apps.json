@@ -2,6 +2,116 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 532198951,
+      "name": {
+        "cn": "GeoMEMO - Create Your Own Map"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797777241585,
+      "_discountType": "app"
+    },
+    {
+      "id": 745116957,
+      "name": {
+        "cn": "新闻相机 - 一秒钟拍照变新闻"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797777239027,
+      "_discountType": "app"
+    },
+    {
+      "id": 6834611074,
+      "name": {
+        "cn": "拾页 · 收藏与笔记"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797777239045,
+      "_discountType": "app"
+    },
+    {
+      "id": 6759565093,
+      "name": {
+        "cn": "Quivra – MP3 媒体转换器"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797777239045,
+      "_discountType": "app"
+    },
+    {
+      "id": 6846895980,
+      "name": {
+        "cn": "Dynamic Auto Painter"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797777239027,
+      "_discountType": "app"
+    },
+    {
+      "id": 6840665098,
+      "name": {
+        "cn": "UNDER20HeadTracking"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797777239027,
+      "_discountType": "app"
+    },
+    {
+      "id": 6839662779,
+      "name": {
+        "cn": "口袋爱乐音乐厅"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797777242022,
+      "_discountType": "app"
+    },
+    {
+      "id": 6842850897,
+      "name": {
+        "cn": "Drain It All"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797777247335,
+      "_discountType": "app"
+    },
+    {
+      "id": 6840914221,
+      "name": {
+        "cn": "Every Last Grain!"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797777247335,
+      "_discountType": "app"
+    },
+    {
+      "id": 6832266010,
+      "name": {
+        "cn": "Cherrypage：Duo 阅读器"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797777250289,
+      "_discountType": "app"
+    },
+    {
       "id": 1354063228,
       "name": {
         "cn": "Plug Toolbox for Minecraft"
@@ -40129,8 +40239,8 @@
       "name": {
         "cn": "SpeedZip Pro - 压缩包管理器"
       },
-      "addType": "external",
-      "addSource": "OODATA",
+      "addType": "auto",
+      "addSource": "paid-top",
       "_shouldBePaid": true,
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1787021718068,
@@ -56782,8 +56892,8 @@
       "name": {
         "cn": "Pentris"
       },
-      "addType": "external",
-      "addSource": "OODATA",
+      "addType": "auto",
+      "addSource": "paid-top",
       "_shouldBePaid": true,
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1784081253179,
