@@ -2,6 +2,50 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 793356055,
+      "name": {
+        "cn": "Music Buddy Lite – 学习音符"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797728324427,
+      "_discountType": "app"
+    },
+    {
+      "id": 1669571304,
+      "name": {
+        "cn": "sMoteWatch - camera remote"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797728322351,
+      "_discountType": "app"
+    },
+    {
+      "id": 6815051255,
+      "name": {
+        "cn": "同舱"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797728320187,
+      "_discountType": "app"
+    },
+    {
+      "id": 6762882968,
+      "name": {
+        "cn": "KoTV"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797728328595,
+      "_discountType": "app"
+    },
+    {
       "id": 1542564771,
       "name": {
         "cn": "遗忘曲线记忆背英语单词"
