@@ -2,6 +2,216 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 486210964,
+      "name": {
+        "cn": "Choiceworks"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797866418297,
+      "_discountType": "app"
+    },
+    {
+      "id": 594731639,
+      "name": {
+        "cn": "超级MP3格式转换器"
+      },
+      "addType": "external",
+      "addSource": "GoFans",
+      "_shouldBePaid": true,
+      "_externalSource": "GoFans",
+      "_externalSourceFirstSeen": 1797866503450,
+      "_discountType": "app"
+    },
+    {
+      "id": 812977825,
+      "name": {
+        "cn": "Roomly: Phone Storage Cleaner"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797866410211,
+      "_discountType": "app"
+    },
+    {
+      "id": 820659911,
+      "name": {
+        "cn": "Voice Record Pro 7 Full"
+      },
+      "addType": "auto",
+      "addSource": "keyword-search",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797866431610,
+      "_discountType": "app"
+    },
+    {
+      "id": 1591614003,
+      "name": {
+        "cn": "照片相册小组件"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797866410284,
+      "_discountType": "app"
+    },
+    {
+      "id": 6823549082,
+      "name": {
+        "cn": "FileFit Business – PDF Pro"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797866404673,
+      "_discountType": "app"
+    },
+    {
+      "id": 6816278586,
+      "name": {
+        "cn": "Readback: METAR & TAF Decoder"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797866404610,
+      "_discountType": "app"
+    },
+    {
+      "id": 6844374167,
+      "name": {
+        "cn": "PawCat小猫键盘 - 萌宠输入法"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797866404493,
+      "_discountType": "app"
+    },
+    {
+      "id": 6789245701,
+      "name": {
+        "cn": "座次排版-会议桌签座位图2026"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797866410211,
+      "_discountType": "app"
+    },
+    {
+      "id": 6795788626,
+      "name": {
+        "cn": "Kizami"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797866410211,
+      "_discountType": "app"
+    },
+    {
+      "id": 6815618400,
+      "name": {
+        "cn": "水印相机 FrameStamp - 自定义模板"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797866410284,
+      "_discountType": "app"
+    },
+    {
+      "id": 6810212435,
+      "name": {
+        "cn": "框拍 - 人像美食風景，照著框線拍就好看"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797866410284,
+      "_discountType": "app"
+    },
+    {
+      "id": 6794026406,
+      "name": {
+        "cn": "Cinewarrant: Video Info & QC"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797866410284,
+      "_discountType": "app"
+    },
+    {
+      "id": 6788980249,
+      "name": {
+        "cn": "Lightscope"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797866410284,
+      "_discountType": "app"
+    },
+    {
+      "id": 6843923110,
+      "name": {
+        "cn": "迅簿"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797866417714,
+      "_discountType": "app"
+    },
+    {
+      "id": 6648776878,
+      "name": {
+        "cn": "Vidi · Media Center"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797866418331,
+      "_discountType": "app"
+    },
+    {
+      "id": 6832797603,
+      "name": {
+        "cn": "Learn to Draw & Paint"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797866418297,
+      "_discountType": "app"
+    },
+    {
+      "id": 6787317959,
+      "name": {
+        "cn": "英语单词本：中考高考四六级考研背单词"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797866418297,
+      "_discountType": "app"
+    },
+    {
+      "id": 6826138933,
+      "name": {
+        "cn": "Phonimation"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797866418297,
+      "_discountType": "app"
+    },
+    {
       "id": 908166686,
       "name": {
         "cn": "KaleidoScope FilterCam"
@@ -4308,7 +4518,8 @@
       "_shouldBePaid": true,
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1797205852941,
-      "_discountType": "app"
+      "_discountType": "app",
+      "allowNotification": false
     },
     {
       "id": 6821751990,
@@ -22348,8 +22559,8 @@
       "name": {
         "cn": "AuraRead - 本地小说阅读器"
       },
-      "addType": "external",
-      "addSource": "OODATA",
+      "addType": "auto",
+      "addSource": "paid-top",
       "_shouldBePaid": true,
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1790399291295,
