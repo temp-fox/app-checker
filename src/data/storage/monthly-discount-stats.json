@@ -1015,6 +1015,11 @@
       "price": 1,
       "inAppPurchase": {}
     },
+    "1061486140": {
+      "all": 1,
+      "price": 1,
+      "inAppPurchase": {}
+    },
     "1062022008": {
       "all": 3,
       "price": 1,
@@ -1336,12 +1341,19 @@
       "inAppPurchase": {}
     },
     "1227932062": {
-      "all": 2,
+      "all": 3,
       "price": 1,
       "inAppPurchase": {
-        "Pro Features Upgrade": 1,
-        "GeoFlute": 1,
-        "GeoTenorSax": 1
+        "Pro Features Upgrade": 2,
+        "GeoFlute": 2,
+        "GeoTenorSax": 2,
+        "GeoSWAM Collection III & IV": 1,
+        "GeoSWAM Collection I-IV": 1,
+        "GeoSWAM Collection III": 1,
+        "GeoSWAM Collection IV": 1,
+        "GeoSlide": 1,
+        "GeoWhistle": 1,
+        "GeoShaku": 1
       }
     },
     "1230497116": {
@@ -3018,8 +3030,8 @@
       "inAppPurchase": {}
     },
     "6799619926": {
-      "all": 1,
-      "price": 1,
+      "all": 2,
+      "price": 2,
       "inAppPurchase": {}
     },
     "6787700159": {
@@ -3549,8 +3561,8 @@
       "inAppPurchase": {}
     },
     "6791393409": {
-      "all": 1,
-      "price": 1,
+      "all": 2,
+      "price": 2,
       "inAppPurchase": {}
     },
     "6745764555": {
@@ -5673,8 +5685,8 @@
       "inAppPurchase": {}
     },
     "6757250972": {
-      "all": 1,
-      "price": 1,
+      "all": 2,
+      "price": 2,
       "inAppPurchase": {}
     },
     "6822513668": {
@@ -5822,10 +5834,15 @@
       }
     },
     "6754632717": {
-      "all": 1,
+      "all": 2,
       "price": 0,
       "inAppPurchase": {
-        "年度超级会员": 1
+        "年度超级会员": 1,
+        "月度超级会员": 1,
+        "月度普通会员": 1,
+        "季度超级会员": 1,
+        "年度普通会员": 1,
+        "季度普通会员": 1
       }
     },
     "6751800458": {
@@ -7159,6 +7176,25 @@
       "all": 1,
       "price": 1,
       "inAppPurchase": {}
+    },
+    "6817167359": {
+      "all": 1,
+      "price": 0,
+      "inAppPurchase": {
+        "永久Pro": 1
+      }
+    },
+    "6841234373": {
+      "all": 1,
+      "price": 1,
+      "inAppPurchase": {}
+    },
+    "6760010299": {
+      "all": 1,
+      "price": 0,
+      "inAppPurchase": {
+        "Pro": 1
+      }
     }
   }
 }
