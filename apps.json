@@ -2,6 +2,39 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 908166686,
+      "name": {
+        "cn": "KaleidoScope FilterCam"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797809749069,
+      "_discountType": "app"
+    },
+    {
+      "id": 6796118837,
+      "name": {
+        "cn": "Genderwave"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797809742446,
+      "_discountType": "app"
+    },
+    {
+      "id": 6809059070,
+      "name": {
+        "cn": "诗童"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797809757249,
+      "_discountType": "app"
+    },
+    {
       "id": 428767956,
       "name": {
         "cn": "AirBeam Video Surveillance"
@@ -51008,8 +51041,8 @@
       "name": {
         "cn": "Calorie Tracker - Calorya"
       },
-      "addType": "external",
-      "addSource": "OODATA",
+      "addType": "auto",
+      "addSource": "paid-top",
       "_shouldBePaid": true,
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1785033221933,
