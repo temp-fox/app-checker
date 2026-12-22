@@ -2,6 +2,194 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 294549225,
+      "name": {
+        "cn": "FlowMath"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797954888887,
+      "_discountType": "app"
+    },
+    {
+      "id": 581460668,
+      "name": {
+        "cn": "超级音视频转换器"
+      },
+      "addType": "external",
+      "addSource": "GoFans",
+      "_shouldBePaid": true,
+      "_externalSource": "GoFans",
+      "_externalSourceFirstSeen": 1797954970791,
+      "_discountType": "app"
+    },
+    {
+      "id": 661926224,
+      "name": {
+        "cn": "Italian Food Decoder"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797954894470,
+      "_discountType": "app"
+    },
+    {
+      "id": 1135287517,
+      "name": {
+        "cn": "Internal Medicine Exam Review"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797954888887,
+      "_discountType": "app"
+    },
+    {
+      "id": 1515215142,
+      "name": {
+        "cn": "3DM Viewer & Converter"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797954880638,
+      "_discountType": "app"
+    },
+    {
+      "id": 1564403188,
+      "name": {
+        "cn": "StbEmuTV (Pro)"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797954889093,
+      "_discountType": "app"
+    },
+    {
+      "id": 1592465722,
+      "name": {
+        "cn": "Kanji, Kana"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797954880627,
+      "_discountType": "app"
+    },
+    {
+      "id": 6759844646,
+      "name": {
+        "cn": "Cold Wx Tool"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797954874947,
+      "_discountType": "app"
+    },
+    {
+      "id": 6791397600,
+      "name": {
+        "cn": "Soccer Time Track：足球跑动与心率"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797954877838,
+      "_discountType": "app"
+    },
+    {
+      "id": 6823824615,
+      "name": {
+        "cn": "GPSTRADA"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797954883429,
+      "_discountType": "app"
+    },
+    {
+      "id": 6779909576,
+      "name": {
+        "cn": "Resamplr"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797954883378,
+      "_discountType": "app"
+    },
+    {
+      "id": 6475739371,
+      "name": {
+        "cn": "Performance Sampler: Samposium"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797954883378,
+      "_discountType": "app"
+    },
+    {
+      "id": 6838656963,
+      "name": {
+        "cn": "BabyCry: 宝宝哭啦"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797954886089,
+      "_discountType": "app"
+    },
+    {
+      "id": 6830523605,
+      "name": {
+        "cn": "壁炉TV:温暖炉火与声音4K"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797954886089,
+      "_discountType": "app"
+    },
+    {
+      "id": 6822677448,
+      "name": {
+        "cn": "mirror投屏-手机投影仪投屏助手"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797954886089,
+      "_discountType": "app"
+    },
+    {
+      "id": 6828015104,
+      "name": {
+        "cn": "屁屁机"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797954889093,
+      "_discountType": "app"
+    },
+    {
+      "id": 6827546288,
+      "name": {
+        "cn": "灰烬边境"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797954889093,
+      "_discountType": "app"
+    },
+    {
       "id": 1615430454,
       "name": {
         "cn": "Practice Pro | 节拍器调音"
@@ -71713,8 +71901,8 @@
       "name": {
         "cn": "MarkdownSnap"
       },
-      "addType": "external",
-      "addSource": "OODATA",
+      "addType": "auto",
+      "addSource": "paid-top",
       "_shouldBePaid": true,
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1781668121559,
