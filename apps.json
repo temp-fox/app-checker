@@ -2,6 +2,28 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 1615430454,
+      "name": {
+        "cn": "Practice Pro | 节拍器调音"
+      },
+      "addType": "auto",
+      "addSource": "keyword-search",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797921991909,
+      "_discountType": "app"
+    },
+    {
+      "id": 6795152195,
+      "name": {
+        "cn": "Kan Do: Project Management"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1797921969968,
+      "_discountType": "app"
+    },
+    {
       "id": 795117821,
       "name": {
         "cn": "Speedy Note : 低音谱号"
@@ -7644,7 +7666,8 @@
       "addSource": "paid-top",
       "_shouldBePaid": true,
       "_externalSourceFirstSeen": 1796754394318,
-      "_discountType": "app"
+      "_discountType": "app",
+      "allowNotification": false
     },
     {
       "id": 6842747128,
