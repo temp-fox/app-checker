@@ -161,6 +161,11 @@
       "price": 1,
       "inAppPurchase": {}
     },
+    "440666387": {
+      "all": 1,
+      "price": 1,
+      "inAppPurchase": {}
+    },
     "441912291": {
       "all": 1,
       "price": 1,
@@ -616,11 +621,11 @@
       "inAppPurchase": {}
     },
     "802792057": {
-      "all": 2,
+      "all": 3,
       "price": 1,
       "inAppPurchase": {
-        "设置": 1,
-        "音叉": 1
+        "设置": 2,
+        "音叉": 2
       }
     },
     "806250172": {
@@ -686,6 +691,11 @@
       "inAppPurchase": {}
     },
     "865931860": {
+      "all": 1,
+      "price": 1,
+      "inAppPurchase": {}
+    },
+    "865942517": {
       "all": 1,
       "price": 1,
       "inAppPurchase": {}
@@ -1008,6 +1018,11 @@
         "Upgrade from Observatory 1": 1
       }
     },
+    "1039733201": {
+      "all": 1,
+      "price": 1,
+      "inAppPurchase": {}
+    },
     "1040017318": {
       "all": 1,
       "price": 1,
@@ -1327,8 +1342,8 @@
       "inAppPurchase": {}
     },
     "1185353935": {
-      "all": 1,
-      "price": 1,
+      "all": 2,
+      "price": 2,
       "inAppPurchase": {}
     },
     "1190108058": {
@@ -1781,8 +1796,8 @@
       "inAppPurchase": {}
     },
     "1437345765": {
-      "all": 1,
-      "price": 0,
+      "all": 2,
+      "price": 1,
       "inAppPurchase": {
         "删除广告": 1,
         "音叉": 1
@@ -1921,6 +1936,13 @@
       "all": 2,
       "price": 2,
       "inAppPurchase": {}
+    },
+    "1469365718": {
+      "all": 1,
+      "price": 0,
+      "inAppPurchase": {
+        "Visual extension": 1
+      }
     },
     "1470774095": {
       "all": 1,
@@ -2217,13 +2239,18 @@
       "price": 1,
       "inAppPurchase": {}
     },
-    "1546641851": {
+    "1546216343": {
       "all": 1,
+      "price": 1,
+      "inAppPurchase": {}
+    },
+    "1546641851": {
+      "all": 2,
       "price": 0,
       "inAppPurchase": {
-        "自动续期1年": 1,
-        "10年使用期": 1,
-        "永久使用期": 1
+        "自动续期1年": 2,
+        "10年使用期": 2,
+        "永久使用期": 2
       }
     },
     "1549126927": {
@@ -7626,6 +7653,50 @@
       "inAppPurchase": {
         "移除广告": 1
       }
+    },
+    "6814701938": {
+      "all": 1,
+      "price": 1,
+      "inAppPurchase": {}
+    },
+    "6794840656": {
+      "all": 1,
+      "price": 1,
+      "inAppPurchase": {}
+    },
+    "6802047671": {
+      "all": 1,
+      "price": 1,
+      "inAppPurchase": {}
+    },
+    "6796662407": {
+      "all": 1,
+      "price": 1,
+      "inAppPurchase": {}
+    },
+    "6772648377": {
+      "all": 1,
+      "price": 0,
+      "inAppPurchase": {
+        "Hydrate or Diedrate": 1
+      }
+    },
+    "6773661282": {
+      "all": 1,
+      "price": 1,
+      "inAppPurchase": {}
+    },
+    "6761190341": {
+      "all": 1,
+      "price": 0,
+      "inAppPurchase": {
+        "永久会员": 1
+      }
+    },
+    "6746699177": {
+      "all": 1,
+      "price": 1,
+      "inAppPurchase": {}
     }
   }
 }

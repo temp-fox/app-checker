@@ -2,6 +2,237 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 928455182,
+      "name": {
+        "cn": "The K53 Learner's Test App"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798025470082,
+      "_discountType": "app"
+    },
+    {
+      "id": 949245178,
+      "name": {
+        "cn": "学法语中法双语版 -简明法文会话"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798025470082,
+      "_discountType": "app"
+    },
+    {
+      "id": 1340269276,
+      "name": {
+        "cn": "电子探测器"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798025456313,
+      "_discountType": "app"
+    },
+    {
+      "id": 1458120743,
+      "name": {
+        "cn": "SWAM Bassoon"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798025464720,
+      "_discountType": "app"
+    },
+    {
+      "id": 1480791726,
+      "name": {
+        "cn": "Pro Compass for Watch"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798025464645,
+      "_discountType": "app"
+    },
+    {
+      "id": 6847468993,
+      "name": {
+        "cn": "销售小本本"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798025456505,
+      "_discountType": "app"
+    },
+    {
+      "id": 6751306506,
+      "name": {
+        "cn": "NoSelect Browser"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798025456505,
+      "_discountType": "app"
+    },
+    {
+      "id": 6759611403,
+      "name": {
+        "cn": "证件宝-本地加密存储 保护身份隐私"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798025456313,
+      "_discountType": "app"
+    },
+    {
+      "id": 6842899767,
+      "name": {
+        "cn": "打卡哨兵-上下班打卡提醒·工时"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798025456313,
+      "_discountType": "app"
+    },
+    {
+      "id": 6759836429,
+      "name": {
+        "cn": "Marathon Meta"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798025461822,
+      "_discountType": "app"
+    },
+    {
+      "id": 6847418881,
+      "name": {
+        "cn": "留白·语音速记待办"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798025462021,
+      "_discountType": "app"
+    },
+    {
+      "id": 6834312911,
+      "name": {
+        "cn": "未尽"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798025462021,
+      "_discountType": "app"
+    },
+    {
+      "id": 6830239571,
+      "name": {
+        "cn": "Double Display"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798025462021,
+      "_discountType": "app"
+    },
+    {
+      "id": 6842313239,
+      "name": {
+        "cn": "Folio Scan: Books & Photos"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798025462021,
+      "_discountType": "app"
+    },
+    {
+      "id": 6833433793,
+      "name": {
+        "cn": "牛马鼓励器"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798025467258,
+      "_discountType": "app"
+    },
+    {
+      "id": 6814456204,
+      "name": {
+        "cn": "Nerivao: 睡眠与HRV健康追踪"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798025467467,
+      "_discountType": "app"
+    },
+    {
+      "id": 6763470126,
+      "name": {
+        "cn": "DoubleTime Timer"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798025467467,
+      "_discountType": "app"
+    },
+    {
+      "id": 6848545584,
+      "name": {
+        "cn": "健身记录 - 力量与有氧打卡"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798025467467,
+      "_discountType": "app"
+    },
+    {
+      "id": 6819290396,
+      "name": {
+        "cn": "每日脑力训练 - 专注力与记忆力游戏"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798025470086,
+      "_discountType": "app"
+    },
+    {
+      "id": 6819971844,
+      "name": {
+        "cn": "Electric Circuit Simulator Pro"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798025470082,
+      "_discountType": "app"
+    },
+    {
+      "id": 6781628823,
+      "name": {
+        "cn": "植树问题图解练习2026"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798025470082,
+      "_discountType": "app"
+    },
+    {
       "id": 1446737725,
       "name": {
         "cn": "VDScan"
@@ -49666,8 +49897,8 @@
       "name": {
         "cn": "RevoCam"
       },
-      "addType": "external",
-      "addSource": "OODATA",
+      "addType": "auto",
+      "addSource": "paid-top",
       "_shouldBePaid": true,
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1785465293313,
