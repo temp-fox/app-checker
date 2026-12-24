@@ -2,6 +2,61 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 6850504923,
+      "name": {
+        "cn": "iKnow知识库"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798071797317,
+      "_discountType": "app"
+    },
+    {
+      "id": 6775472159,
+      "name": {
+        "cn": "TonalSnap: Intonation Trainer"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798071799898,
+      "_discountType": "app"
+    },
+    {
+      "id": 6849120327,
+      "name": {
+        "cn": "daydays · 倒数日与纪念日"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798071802713,
+      "_discountType": "app"
+    },
+    {
+      "id": 6844516260,
+      "name": {
+        "cn": "人生清单100件事：愿望打卡"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798071802713,
+      "_discountType": "app"
+    },
+    {
+      "id": 6801757402,
+      "name": {
+        "cn": "减烟助手"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798071803898,
+      "_discountType": "app"
+    },
+    {
       "id": 590369409,
       "name": {
         "cn": "超级 DVD 创造者刻录机"
@@ -19830,7 +19885,8 @@
       "addSource": "paid-top",
       "_shouldBePaid": true,
       "_externalSourceFirstSeen": 1791027972841,
-      "_discountType": "app"
+      "_discountType": "app",
+      "allowNotification": false
     },
     {
       "id": 6818024403,
