@@ -747,9 +747,11 @@
       "inAppPurchase": {}
     },
     "872763741": {
-      "all": 1,
+      "all": 2,
       "price": 1,
-      "inAppPurchase": {}
+      "inAppPurchase": {
+        "Lifetime Supporter": 1
+      }
     },
     "872966939": {
       "all": 2,
@@ -1000,9 +1002,11 @@
       "inAppPurchase": {}
     },
     "1008067212": {
-      "all": 1,
+      "all": 2,
       "price": 1,
-      "inAppPurchase": {}
+      "inAppPurchase": {
+        "永久解锁": 1
+      }
     },
     "1011014154": {
       "all": 1,
@@ -1010,9 +1014,11 @@
       "inAppPurchase": {}
     },
     "1011979611": {
-      "all": 1,
+      "all": 2,
       "price": 1,
-      "inAppPurchase": {}
+      "inAppPurchase": {
+        "Lifetime Unlock": 1
+      }
     },
     "1014191410": {
       "all": 1,
@@ -1616,9 +1622,11 @@
       "inAppPurchase": {}
     },
     "1259936593": {
-      "all": 1,
+      "all": 2,
       "price": 1,
-      "inAppPurchase": {}
+      "inAppPurchase": {
+        "终身解锁": 1
+      }
     },
     "1260183195": {
       "all": 1,
@@ -1724,6 +1732,11 @@
       "inAppPurchase": {}
     },
     "1323686265": {
+      "all": 1,
+      "price": 1,
+      "inAppPurchase": {}
+    },
+    "1323787567": {
       "all": 1,
       "price": 1,
       "inAppPurchase": {}
@@ -5093,10 +5106,11 @@
       "inAppPurchase": {}
     },
     "6754980046": {
-      "all": 2,
+      "all": 3,
       "price": 0,
       "inAppPurchase": {
-        "Joy Pro Forever 早鸟特惠!": 2
+        "Joy Pro Forever 早鸟特惠!": 2,
+        "Joy Pro Forever 特惠版": 1
       }
     },
     "6444431379": {
@@ -5453,9 +5467,11 @@
       }
     },
     "6739734338": {
-      "all": 1,
+      "all": 2,
       "price": 1,
-      "inAppPurchase": {}
+      "inAppPurchase": {
+        "暗夜相机 Pro": 1
+      }
     },
     "6834241649": {
       "all": 1,
@@ -7394,9 +7410,11 @@
       "inAppPurchase": {}
     },
     "6841019321": {
-      "all": 1,
+      "all": 2,
       "price": 1,
-      "inAppPurchase": {}
+      "inAppPurchase": {
+        "去除水印": 1
+      }
     },
     "6816675193": {
       "all": 1,
@@ -7420,8 +7438,8 @@
       }
     },
     "6840494150": {
-      "all": 2,
-      "price": 2,
+      "all": 3,
+      "price": 3,
       "inAppPurchase": {}
     },
     "6804634550": {
@@ -8016,8 +8034,8 @@
       "inAppPurchase": {}
     },
     "6784456169": {
-      "all": 1,
-      "price": 1,
+      "all": 2,
+      "price": 2,
       "inAppPurchase": {}
     },
     "6844401831": {
@@ -8040,8 +8058,8 @@
       }
     },
     "6760606355": {
-      "all": 1,
-      "price": 1,
+      "all": 2,
+      "price": 2,
       "inAppPurchase": {}
     },
     "6753816386": {
@@ -8244,6 +8262,51 @@
       "all": 1,
       "price": 1,
       "inAppPurchase": {}
+    },
+    "6782669499": {
+      "all": 1,
+      "price": 1,
+      "inAppPurchase": {}
+    },
+    "6780575828": {
+      "all": 1,
+      "price": 1,
+      "inAppPurchase": {}
+    },
+    "6760251490": {
+      "all": 1,
+      "price": 0,
+      "inAppPurchase": {
+        "Premium": 1
+      }
+    },
+    "6760931929": {
+      "all": 1,
+      "price": 0,
+      "inAppPurchase": {
+        "GLOWD Pro Weekly": 1
+      }
+    },
+    "6670686328": {
+      "all": 1,
+      "price": 0,
+      "inAppPurchase": {
+        "无限卷胶卷": 1
+      }
+    },
+    "6711341067": {
+      "all": 1,
+      "price": 0,
+      "inAppPurchase": {
+        "Unlimited compressions": 1
+      }
+    },
+    "6753894048": {
+      "all": 1,
+      "price": 0,
+      "inAppPurchase": {
+        "Lifetime": 1
+      }
     }
   }
 }
