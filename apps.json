@@ -2,6 +2,172 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 539259008,
+      "name": {
+        "cn": "Suitcase"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798152964581,
+      "_discountType": "app"
+    },
+    {
+      "id": 924431280,
+      "name": {
+        "cn": "Earth Live Wallpaper"
+      },
+      "addType": "external",
+      "addSource": "GoFans",
+      "_shouldBePaid": true,
+      "_externalSource": "GoFans",
+      "_externalSourceFirstSeen": 1798153056695,
+      "_discountType": "app"
+    },
+    {
+      "id": 6467678289,
+      "name": {
+        "cn": "PayToPark"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798152958987,
+      "_discountType": "app"
+    },
+    {
+      "id": 6834308332,
+      "name": {
+        "cn": "科文中医：古籍检索"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798152964581,
+      "_discountType": "app"
+    },
+    {
+      "id": 6803778820,
+      "name": {
+        "cn": "QuietMD"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798152964867,
+      "_discountType": "app"
+    },
+    {
+      "id": 6824840569,
+      "name": {
+        "cn": "水印记录相机-时间地点打卡拍照"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798152964807,
+      "_discountType": "app"
+    },
+    {
+      "id": 6754957868,
+      "name": {
+        "cn": "SampleScape"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798152967697,
+      "_discountType": "app"
+    },
+    {
+      "id": 6831367168,
+      "name": {
+        "cn": "DJ REC ONE: Record DJ Sets"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798152967697,
+      "_discountType": "app"
+    },
+    {
+      "id": 6845569483,
+      "name": {
+        "cn": "桌面相册-会变化的相册"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798152970293,
+      "_discountType": "app"
+    },
+    {
+      "id": 6834000967,
+      "name": {
+        "cn": "号运"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798152970293,
+      "_discountType": "app"
+    },
+    {
+      "id": 6841210307,
+      "name": {
+        "cn": "戒烟呼吸练习"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798152970709,
+      "_discountType": "app"
+    },
+    {
+      "id": 6789443092,
+      "name": {
+        "cn": "HealthRelay:健康Webhook同步"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798152970709,
+      "_discountType": "app"
+    },
+    {
+      "id": 6765872586,
+      "name": {
+        "cn": "ReWrite：成人手写练习"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798152970709,
+      "_discountType": "app"
+    },
+    {
+      "id": 6762511332,
+      "name": {
+        "cn": "Pocket：支出追踪器"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798152973360,
+      "_discountType": "app"
+    },
+    {
+      "id": 6821872275,
+      "name": {
+        "cn": "しおり - 青空文庫を縦書きで読む小説リーダー"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798152976868,
+      "_discountType": "app"
+    },
+    {
       "id": 1102097010,
       "name": {
         "cn": "Tone Pacer Pro"
