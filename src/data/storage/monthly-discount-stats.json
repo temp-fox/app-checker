@@ -299,8 +299,8 @@
       }
     },
     "536166856": {
-      "all": 1,
-      "price": 1,
+      "all": 2,
+      "price": 2,
       "inAppPurchase": {}
     },
     "537759662": {
@@ -401,6 +401,11 @@
         "Plus Monthly": 1,
         "Plus Yearly": 1
       }
+    },
+    "587256866": {
+      "all": 1,
+      "price": 1,
+      "inAppPurchase": {}
     },
     "590369409": {
       "all": 1,
@@ -1211,6 +1216,11 @@
       "price": 1,
       "inAppPurchase": {}
     },
+    "1079990061": {
+      "all": 1,
+      "price": 1,
+      "inAppPurchase": {}
+    },
     "1080938864": {
       "all": 1,
       "price": 1,
@@ -1404,8 +1414,8 @@
       "inAppPurchase": {}
     },
     "1185353935": {
-      "all": 2,
-      "price": 2,
+      "all": 3,
+      "price": 3,
       "inAppPurchase": {}
     },
     "1190108058": {
@@ -4094,8 +4104,8 @@
       "inAppPurchase": {}
     },
     "6758236996": {
-      "all": 1,
-      "price": 0,
+      "all": 2,
+      "price": 1,
       "inAppPurchase": {
         "Remove Ads": 1
       }
@@ -4568,11 +4578,11 @@
       "inAppPurchase": {}
     },
     "6754826510": {
-      "all": 2,
+      "all": 3,
       "price": 0,
       "inAppPurchase": {
         "Lifetime Access": 1,
-        "Yearly Pro": 1
+        "Yearly Pro": 2
       }
     },
     "6757443821": {
@@ -4951,8 +4961,8 @@
       }
     },
     "6746874284": {
-      "all": 1,
-      "price": 0,
+      "all": 2,
+      "price": 1,
       "inAppPurchase": {
         "More Alarms": 1
       }
@@ -8242,10 +8252,12 @@
       "inAppPurchase": {}
     },
     "6762520622": {
-      "all": 1,
+      "all": 2,
       "price": 0,
       "inAppPurchase": {
-        "Hibi 终身版": 1
+        "Hibi 终身版": 1,
+        "Hibi Plus 按月": 1,
+        "Hibi Plus 按年": 1
       }
     },
     "6759942571": {
@@ -8274,10 +8286,11 @@
       "inAppPurchase": {}
     },
     "6760251490": {
-      "all": 1,
+      "all": 2,
       "price": 0,
       "inAppPurchase": {
-        "Premium": 1
+        "Premium": 1,
+        "TimeSpan pro Monthly": 1
       }
     },
     "6760931929": {
@@ -8307,6 +8320,45 @@
       "inAppPurchase": {
         "Lifetime": 1
       }
+    },
+    "6833433793": {
+      "all": 1,
+      "price": 1,
+      "inAppPurchase": {}
+    },
+    "6844374167": {
+      "all": 1,
+      "price": 1,
+      "inAppPurchase": {}
+    },
+    "6795788626": {
+      "all": 1,
+      "price": 1,
+      "inAppPurchase": {}
+    },
+    "6829508846": {
+      "all": 1,
+      "price": 0,
+      "inAppPurchase": {
+        "Shiny Pro Lifetime": 1
+      }
+    },
+    "6800762440": {
+      "all": 1,
+      "price": 0,
+      "inAppPurchase": {
+        "终身会员": 1
+      }
+    },
+    "6780707108": {
+      "all": 1,
+      "price": 1,
+      "inAppPurchase": {}
+    },
+    "6743708612": {
+      "all": 1,
+      "price": 1,
+      "inAppPurchase": {}
     }
   }
 }
