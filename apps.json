@@ -2,6 +2,39 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 1243525680,
+      "name": {
+        "cn": "Blackie Darkroom"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798264455505,
+      "_discountType": "app"
+    },
+    {
+      "id": 6780992165,
+      "name": {
+        "cn": "QRectly — QR & Barcode Reader"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798264449730,
+      "_discountType": "app"
+    },
+    {
+      "id": 6778374483,
+      "name": {
+        "cn": "Birdify for Twitter / X"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798264452390,
+      "_discountType": "app"
+    },
+    {
       "id": 920631838,
       "name": {
         "cn": "GPX Viewer"
