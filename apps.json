@@ -2,6 +2,117 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 376654012,
+      "name": {
+        "cn": "Bescherelle Synonymes"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798290182244,
+      "_discountType": "app"
+    },
+    {
+      "id": 405835358,
+      "name": {
+        "cn": "MilGPS"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798290184973,
+      "_discountType": "app"
+    },
+    {
+      "id": 412671325,
+      "name": {
+        "cn": "iTrump - 2英寸小号  2-inch Trumpet"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798290185429,
+      "_discountType": "app"
+    },
+    {
+      "id": 599212305,
+      "name": {
+        "cn": "Mapping Tonal Harmony Pro"
+      },
+      "addType": "external",
+      "addSource": "GoFans",
+      "_shouldBePaid": true,
+      "_externalSource": "GoFans",
+      "_externalSourceFirstSeen": 1798290253217,
+      "_discountType": "app"
+    },
+    {
+      "id": 1455799642,
+      "name": {
+        "cn": "PB Play"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798290179520,
+      "_discountType": "app"
+    },
+    {
+      "id": 6850027431,
+      "name": {
+        "cn": "大水大睡薄肌-自律提醒、健康添寿"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798290182268,
+      "_discountType": "app"
+    },
+    {
+      "id": 6758943332,
+      "name": {
+        "cn": "Sumof: Home Inventory"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798290187964,
+      "_discountType": "app"
+    },
+    {
+      "id": 6818916400,
+      "name": {
+        "cn": "黄金矿工 - 手表淘金"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798290190806,
+      "_discountType": "app"
+    },
+    {
+      "id": 6787686882,
+      "name": {
+        "cn": "Black Hole Sun"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798290190806,
+      "_discountType": "app"
+    },
+    {
+      "id": 6780166199,
+      "name": {
+        "cn": "溶液配制计算练习2026"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798290190552,
+      "_discountType": "app"
+    },
+    {
       "id": 1243525680,
       "name": {
         "cn": "Blackie Darkroom"
@@ -3582,7 +3693,8 @@
       "addSource": "paid-top",
       "_shouldBePaid": true,
       "_externalSourceFirstSeen": 1797597983962,
-      "_discountType": "app"
+      "_discountType": "app",
+      "allowNotification": false
     },
     {
       "id": 6841932432,

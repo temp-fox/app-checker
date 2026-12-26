@@ -1,5 +1,45 @@
 [
   {
+    "timestamp": 1798296826633,
+    "cn": {
+      "total": 5,
+      "price": 3,
+      "iap": 2,
+      "apps": [
+        {
+          "id": 6830676482,
+          "name": "VoxNotes - Ting",
+          "type": "price",
+          "detail": "¥18.00 → ¥8.00"
+        },
+        {
+          "id": 6814715702,
+          "name": "PocketTok - 保存视频",
+          "type": "iap",
+          "detail": "PocketTok Pro Lifetime: ¥68.00 → ¥0.00"
+        },
+        {
+          "id": 6745785918,
+          "name": "Composite - Image Converter",
+          "type": "price",
+          "detail": "¥38.00 → 免费"
+        },
+        {
+          "id": 6480593266,
+          "name": "Tesla蓝牙钥匙-iWatch与iPhone蓝牙控车",
+          "type": "price",
+          "detail": "¥28.00 → 免费"
+        },
+        {
+          "id": 6756098058,
+          "name": "Swingo",
+          "type": "iap",
+          "detail": "Swingo 完整版: ¥12.00 → ¥3.00"
+        }
+      ]
+    }
+  },
+  {
     "timestamp": 1798271211535,
     "cn": {
       "total": 5,
@@ -4475,316 +4515,6 @@
           "name": "Block Tower Sort Puzzle Game",
           "type": "price",
           "detail": "付费 → 免费"
-        }
-      ]
-    }
-  },
-  {
-    "timestamp": 1797407313242,
-    "cn": {
-      "total": 50,
-      "price": 40,
-      "iap": 10,
-      "apps": [
-        {
-          "id": 6795057750,
-          "name": "文件管理-es文件管理器",
-          "type": "price",
-          "detail": "¥8.00 → 免费"
-        },
-        {
-          "id": 6826459096,
-          "name": "Nokunera",
-          "type": "price",
-          "detail": "¥8.00 → ¥3.00"
-        },
-        {
-          "id": 6811297039,
-          "name": "妞来便利店",
-          "type": "price",
-          "detail": "¥1.00 → 免费"
-        },
-        {
-          "id": 6781537149,
-          "name": "Not My Tempo: 语音节拍器",
-          "type": "iap",
-          "detail": "yearly: ¥22.00 → ¥18.00"
-        },
-        {
-          "id": 6811285856,
-          "name": "痛风记录",
-          "type": "price",
-          "detail": "¥8.00 → 免费"
-        },
-        {
-          "id": 1622554557,
-          "name": "正弦餘弦正切专业的",
-          "type": "price",
-          "detail": "¥15.00 → 免费"
-        },
-        {
-          "id": 6445799825,
-          "name": "That Checklist",
-          "type": "price",
-          "detail": "¥22.00 → ¥15.00"
-        },
-        {
-          "id": 1406898032,
-          "name": "CalendarTV",
-          "type": "price",
-          "detail": "¥68.00 → 免费"
-        },
-        {
-          "id": 6761496861,
-          "name": "Clear Magnifier: 放大镜 OCR",
-          "type": "price",
-          "detail": "¥22.00 → ¥3.00"
-        },
-        {
-          "id": 6761496861,
-          "name": "Clear Magnifier: 放大镜 OCR",
-          "type": "iap",
-          "detail": "Clear Magnifier Pro: ¥22.00 → ¥3.00"
-        },
-        {
-          "id": 6788257782,
-          "name": "她来自清朝",
-          "type": "price",
-          "detail": "¥9.90 → ¥1.00"
-        },
-        {
-          "id": 6755182865,
-          "name": "自在电视遥控",
-          "type": "price",
-          "detail": "¥8.00 → 免费"
-        },
-        {
-          "id": 6792660266,
-          "name": "T9简拼拨号-拼音首字母速拨，电话短信拦截",
-          "type": "price",
-          "detail": "¥12.00 → 免费"
-        },
-        {
-          "id": 6789046605,
-          "name": "睡眠录音机：睡着后，房间发生了什么？",
-          "type": "price",
-          "detail": "¥3.00 → ¥1.00"
-        },
-        {
-          "id": 6758077572,
-          "name": "Mood Life - 情绪人生 | 心情记录 | 情绪日记",
-          "type": "price",
-          "detail": "¥3.00 → ¥1.00"
-        },
-        {
-          "id": 6779157571,
-          "name": "Arca Photo Vault - 私密照片保险箱",
-          "type": "iap",
-          "detail": "Arca Premium: ¥398.00 → ¥98.00"
-        },
-        {
-          "id": 6756568209,
-          "name": "外卖拍拍记 - 奶茶、外卖拍一拍，记录每一次美好心情",
-          "type": "price",
-          "detail": "¥8.00 → ¥3.00"
-        },
-        {
-          "id": 6782555631,
-          "name": "LongPic - 长图拼接·长截图·横竖拼接·画笔打码水印",
-          "type": "price",
-          "detail": "¥3.00 → ¥1.00"
-        },
-        {
-          "id": 1568021003,
-          "name": "CINEMA24 - Cinematic Multi Cam",
-          "type": "iap",
-          "detail": "UPGRADE PRO: ¥148.00 → ¥22.00"
-        },
-        {
-          "id": 6472449062,
-          "name": "伯努利过程 专业的",
-          "type": "price",
-          "detail": "¥15.00 → 免费"
-        },
-        {
-          "id": 6758985790,
-          "name": "心记 - 日记手账 生活记录打卡",
-          "type": "price",
-          "detail": "¥12.00 → 免费"
-        },
-        {
-          "id": 6777899812,
-          "name": "一日一道理：每日一句国学经典·道德经庄子人生感悟修心一日一偈",
-          "type": "price",
-          "detail": "¥3.00 → ¥1.00"
-        },
-        {
-          "id": 1513759808,
-          "name": "txt.edit – Text & Code Editor",
-          "type": "price",
-          "detail": "¥17.80 → 免费"
-        },
-        {
-          "id": 6776447464,
-          "name": "一日一佛理：每日一句佛经，修心静心，一日一偈，修身养性与养心",
-          "type": "price",
-          "detail": "¥3.00 → ¥1.00"
-        },
-        {
-          "id": 6761646667,
-          "name": "鼾鼾梦梦-打呼噜·打鼾·梦话·睡眠录音检测记录回放·午睡夜间",
-          "type": "price",
-          "detail": "¥6.00 → ¥3.00"
-        },
-        {
-          "id": 1273600793,
-          "name": "解决一次方程 专业的",
-          "type": "price",
-          "detail": "¥15.00 → 免费"
-        },
-        {
-          "id": 1273601215,
-          "name": "解决毕达哥拉斯 专业的",
-          "type": "price",
-          "detail": "¥15.00 → 免费"
-        },
-        {
-          "id": 1494505052,
-          "name": "因式分解二次式 专业的",
-          "type": "price",
-          "detail": "¥15.00 → 免费"
-        },
-        {
-          "id": 1497475541,
-          "name": "百分比计算器 专业的",
-          "type": "price",
-          "detail": "¥15.00 → 免费"
-        },
-        {
-          "id": 1500087480,
-          "name": "简化与求解方程 专业的",
-          "type": "price",
-          "detail": "¥15.00 → 免费"
-        },
-        {
-          "id": 1567415905,
-          "name": "直角三角形 专业的",
-          "type": "price",
-          "detail": "¥22.00 → 免费"
-        },
-        {
-          "id": 1571358105,
-          "name": "金字塔计算器专业的",
-          "type": "price",
-          "detail": "¥22.00 → 免费"
-        },
-        {
-          "id": 1606376541,
-          "name": "单位圆 专业的",
-          "type": "price",
-          "detail": "¥15.00 → 免费"
-        },
-        {
-          "id": 1617819308,
-          "name": "任意三角形 专业的",
-          "type": "price",
-          "detail": "¥22.00 → 免费"
-        },
-        {
-          "id": 6762357349,
-          "name": "Drink Flow - 水律 喝水时间 补水提醒 饮水记录",
-          "type": "price",
-          "detail": "¥3.00 → ¥1.00"
-        },
-        {
-          "id": 6754764537,
-          "name": "小峰背单词 - 让背单词变得有趣、简单 四六级 雅思 托福",
-          "type": "price",
-          "detail": "¥8.00 → ¥1.00"
-        },
-        {
-          "id": 6748901961,
-          "name": "公考资料分析计算器 - 公务员·事业单位·国企·行测通用",
-          "type": "price",
-          "detail": "¥18.00 → ¥6.00"
-        },
-        {
-          "id": 6749743585,
-          "name": "蓝牙寻物 - 查找耳机、手环等蓝牙设备，防丢找回，蓝牙雷达",
-          "type": "price",
-          "detail": "¥6.00 → ¥1.00"
-        },
-        {
-          "id": 1190312896,
-          "name": "Cut for Stories",
-          "type": "price",
-          "detail": "¥22.00 → 免费"
-        },
-        {
-          "id": 1515157180,
-          "name": "在家训练专业版 - HWP",
-          "type": "price",
-          "detail": "¥28.00 → ¥15.00"
-        },
-        {
-          "id": 1628826081,
-          "name": "数字幂的高级计算专业的",
-          "type": "price",
-          "detail": "¥15.00 → 免费"
-        },
-        {
-          "id": 456637671,
-          "name": "Safety Photo+Video Pro",
-          "type": "price",
-          "detail": "¥38.00 → 免费"
-        },
-        {
-          "id": 6757543277,
-          "name": "毛选日历",
-          "type": "price",
-          "detail": "¥6.00 → 免费"
-        },
-        {
-          "id": 296160763,
-          "name": "iPhemeris 占星图",
-          "type": "iap",
-          "detail": "所有高级功能: ¥168.00 → ¥22.00"
-        },
-        {
-          "id": 6739532518,
-          "name": "DisabilityApp",
-          "type": "iap",
-          "detail": "Where would you like to go?: ¥38.00 → ¥15.00"
-        },
-        {
-          "id": 1034774337,
-          "name": "OVLA - 照片加文字·海报制作",
-          "type": "price",
-          "detail": "¥8.00 → 免费"
-        },
-        {
-          "id": 1062022008,
-          "name": "LumaFusion",
-          "type": "iap",
-          "detail": "FCPXML Export: ¥68.00 → ¥53.80"
-        },
-        {
-          "id": 1062022008,
-          "name": "LumaFusion",
-          "type": "iap",
-          "detail": "速度提升和关键帧: ¥98.00 → ¥73.80"
-        },
-        {
-          "id": 1062022008,
-          "name": "LumaFusion",
-          "type": "iap",
-          "detail": "Multicam Studio: ¥98.00 → ¥73.80"
-        },
-        {
-          "id": 1062022008,
-          "name": "LumaFusion",
-          "type": "iap",
-          "detail": "CoreMelt PaintX Plug-In: ¥98.00 → ¥87.00"
         }
       ]
     }
