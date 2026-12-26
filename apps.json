@@ -2,6 +2,62 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 920631838,
+      "name": {
+        "cn": "GPX Viewer"
+      },
+      "addType": "external",
+      "addSource": "GoFans",
+      "_shouldBePaid": true,
+      "_externalSource": "GoFans",
+      "_externalSourceFirstSeen": 1798243390962,
+      "_discountType": "app"
+    },
+    {
+      "id": 950012652,
+      "name": {
+        "cn": "LTE Info"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798243291478,
+      "_discountType": "app"
+    },
+    {
+      "id": 6785792594,
+      "name": {
+        "cn": "解压助手 - ZIP、7Z、TAR、GZ、TGZ解压"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798243297392,
+      "_discountType": "app"
+    },
+    {
+      "id": 6789845793,
+      "name": {
+        "cn": "MagicStage"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798243297627,
+      "_discountType": "app"
+    },
+    {
+      "id": 6823499293,
+      "name": {
+        "cn": "sleepping"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798243303235,
+      "_discountType": "app"
+    },
+    {
       "id": 439581967,
       "name": {
         "cn": "星布苍穹 (StarTracker)"
