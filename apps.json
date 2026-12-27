@@ -2,6 +2,61 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 6766449813,
+      "name": {
+        "cn": "寻车助手"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798328532496,
+      "_discountType": "app"
+    },
+    {
+      "id": 6819247385,
+      "name": {
+        "cn": "MUNELA - Glow Film Camera"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798328538270,
+      "_discountType": "app"
+    },
+    {
+      "id": 6840966133,
+      "name": {
+        "cn": "Vottur: Clicks and Cuts"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798328540929,
+      "_discountType": "app"
+    },
+    {
+      "id": 6809823395,
+      "name": {
+        "cn": "肌肉图谱"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798328546710,
+      "_discountType": "app"
+    },
+    {
+      "id": 6782945198,
+      "name": {
+        "cn": "穷鬼地图"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798328552414,
+      "_discountType": "app"
+    },
+    {
       "id": 473206441,
       "name": {
         "cn": "Stocks Live + 股票追踪"
@@ -58291,8 +58346,8 @@
       "name": {
         "cn": "Orientation: Compass & Map"
       },
-      "addType": "external",
-      "addSource": "OODATA",
+      "addType": "auto",
+      "addSource": "paid-top",
       "_shouldBePaid": true,
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1784255086289,
@@ -134326,7 +134381,8 @@
       "_shouldBePaid": true,
       "_externalSource": "GoFans",
       "_externalSourceFirstSeen": 1773931532494,
-      "_discountType": "app"
+      "_discountType": "app",
+      "allowNotification": false
     },
     {
       "id": 1195788077,
