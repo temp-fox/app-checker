@@ -2,6 +2,39 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 312055852,
+      "name": {
+        "cn": "Bencao: Chinese Medicine Herbs"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798439533092,
+      "_discountType": "app"
+    },
+    {
+      "id": 6760554712,
+      "name": {
+        "cn": "FFT Analyzer"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798439515996,
+      "_discountType": "app"
+    },
+    {
+      "id": 6849597930,
+      "name": {
+        "cn": "体感跑酷 - 大屏健身跑"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798439527641,
+      "_discountType": "app"
+    },
+    {
       "id": 409667863,
       "name": {
         "cn": "Skratcher"
@@ -16880,7 +16913,8 @@
       "_shouldBePaid": true,
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1791963922829,
-      "_discountType": "app"
+      "_discountType": "app",
+      "allowNotification": false
     },
     {
       "id": 6755482195,
