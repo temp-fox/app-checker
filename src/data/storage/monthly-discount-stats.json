@@ -8478,9 +8478,11 @@
       "inAppPurchase": {}
     },
     "6502905400": {
-      "all": 1,
+      "all": 2,
       "price": 1,
-      "inAppPurchase": {}
+      "inAppPurchase": {
+        "Lifetime Premium": 1
+      }
     },
     "6760693630": {
       "all": 1,
@@ -8570,6 +8572,23 @@
       "all": 1,
       "price": 1,
       "inAppPurchase": {}
+    },
+    "6833608280": {
+      "all": 1,
+      "price": 1,
+      "inAppPurchase": {}
+    },
+    "6756198981": {
+      "all": 1,
+      "price": 1,
+      "inAppPurchase": {}
+    },
+    "6758549154": {
+      "all": 1,
+      "price": 0,
+      "inAppPurchase": {
+        "永久访问": 1
+      }
     }
   }
 }
