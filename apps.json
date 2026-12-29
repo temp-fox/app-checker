@@ -2,6 +2,138 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 432749899,
+      "name": {
+        "cn": "BiliCalc"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798547682070,
+      "_discountType": "app"
+    },
+    {
+      "id": 593322224,
+      "name": {
+        "cn": "HTML 阅读器"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798547665747,
+      "_discountType": "app"
+    },
+    {
+      "id": 6738116695,
+      "name": {
+        "cn": "视频速度控制器"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798547665763,
+      "_discountType": "app"
+    },
+    {
+      "id": 6835488215,
+      "name": {
+        "cn": "P&ID CAD"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798547671300,
+      "_discountType": "app"
+    },
+    {
+      "id": 6814289886,
+      "name": {
+        "cn": "栖光专注"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798547671300,
+      "_discountType": "app"
+    },
+    {
+      "id": 6822583802,
+      "name": {
+        "cn": "Keepr: 隐私保险箱"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798547671300,
+      "_discountType": "app"
+    },
+    {
+      "id": 6820338350,
+      "name": {
+        "cn": "Click歌单"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798547673974,
+      "_discountType": "app"
+    },
+    {
+      "id": 6806858610,
+      "name": {
+        "cn": "Piano H88"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798547673974,
+      "_discountType": "app"
+    },
+    {
+      "id": 6797817535,
+      "name": {
+        "cn": "Moment Music"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798547673974,
+      "_discountType": "app"
+    },
+    {
+      "id": 6754612669,
+      "name": {
+        "cn": "100 Button Calculator"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798547673974,
+      "_discountType": "app"
+    },
+    {
+      "id": 6845862764,
+      "name": {
+        "cn": "见底记"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798547676667,
+      "_discountType": "app"
+    },
+    {
+      "id": 6761669302,
+      "name": {
+        "cn": "音訓"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798547679272,
+      "_discountType": "app"
+    },
+    {
       "id": 309501173,
       "name": {
         "cn": "Bowls - Tibetan Singing Bowls"
@@ -20720,8 +20852,8 @@
       "name": {
         "cn": "PDF Ultra: PDF Reader & Voice"
       },
-      "addType": "external",
-      "addSource": "OODATA",
+      "addType": "auto",
+      "addSource": "paid-top",
       "_shouldBePaid": true,
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1791320673178,
