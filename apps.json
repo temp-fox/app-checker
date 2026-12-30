@@ -118648,7 +118648,8 @@
       "addSource": "paid-top",
       "_shouldBePaid": true,
       "_externalSourceFirstSeen": 1775660927670,
-      "_discountType": "app"
+      "_discountType": "app",
+      "allowNotification": false
     },
     {
       "id": 1498178042,
@@ -158698,7 +158699,8 @@
         "cn": "Epoch X"
       },
       "addType": "auto",
-      "addSource": "paid-top"
+      "addSource": "paid-top",
+      "_shouldBePaid": true
     },
     {
       "id": 6755574828,
