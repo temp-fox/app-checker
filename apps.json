@@ -2,6 +2,118 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 292238137,
+      "name": {
+        "cn": "Collins-Robert Concise"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798659174197,
+      "_discountType": "app"
+    },
+    {
+      "id": 649761691,
+      "name": {
+        "cn": "Stark Bodyweight"
+      },
+      "addType": "external",
+      "addSource": "IT之家",
+      "_shouldBePaid": true,
+      "_externalSource": "IT之家",
+      "_externalSourceFirstSeen": 1798659264065,
+      "_discountType": "app"
+    },
+    {
+      "id": 1447043133,
+      "name": {
+        "cn": "Cursor Pro"
+      },
+      "addType": "external",
+      "addSource": "GoFans",
+      "_shouldBePaid": true,
+      "_externalSource": "GoFans",
+      "_externalSourceFirstSeen": 1798659264065,
+      "_discountType": "app"
+    },
+    {
+      "id": 1473111210,
+      "name": {
+        "cn": "TB Equalizer"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798659177196,
+      "_discountType": "app"
+    },
+    {
+      "id": 6786178393,
+      "name": {
+        "cn": "PickleVision 匹克球AI检测分析"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798659171326,
+      "_discountType": "app"
+    },
+    {
+      "id": 6822261327,
+      "name": {
+        "cn": "2Secret Password Manager"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798659174190,
+      "_discountType": "app"
+    },
+    {
+      "id": 6827849365,
+      "name": {
+        "cn": "Blinkeep · 好合照"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798659174284,
+      "_discountType": "app"
+    },
+    {
+      "id": 6831317249,
+      "name": {
+        "cn": "SM-1: Semi-modular synth"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798659177196,
+      "_discountType": "app"
+    },
+    {
+      "id": 6852348881,
+      "name": {
+        "cn": "Dirt Town!"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798659182584,
+      "_discountType": "app"
+    },
+    {
+      "id": 6447788759,
+      "name": {
+        "cn": "A32X Cockpit"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798659182710,
+      "_discountType": "app"
+    },
+    {
       "id": 913731304,
       "name": {
         "cn": "Peekaboo Barn Farm Day"
@@ -16284,7 +16396,8 @@
       "addSource": "OODATA",
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1792270200089,
-      "_discountType": "iap"
+      "_discountType": "iap",
+      "_shouldBePaid": true
     },
     {
       "id": 6760627418,
@@ -91821,7 +91934,8 @@
       "_shouldBePaid": true,
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1778912463164,
-      "_discountType": "app"
+      "_discountType": "app",
+      "allowNotification": false
     },
     {
       "id": 6757146141,
