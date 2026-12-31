@@ -1,5 +1,489 @@
 [
   {
+    "timestamp": 1798746413324,
+    "cn": {
+      "total": 79,
+      "price": 39,
+      "iap": 40,
+      "apps": [
+        {
+          "id": 6836932159,
+          "name": "模拟养娃：趣味攒钱·养成存钱罐",
+          "type": "iap",
+          "detail": "扩展栏位 +1: ¥3.00 → ¥0.00"
+        },
+        {
+          "id": 6805253423,
+          "name": "Keepr: Video & Photo Organizer",
+          "type": "iap",
+          "detail": "Keepr Pro Annual: ¥148.00 → ¥68.00"
+        },
+        {
+          "id": 6839985712,
+          "name": "片场时间",
+          "type": "price",
+          "detail": "¥1.00 → 免费"
+        },
+        {
+          "id": 6759968471,
+          "name": "钱衡",
+          "type": "price",
+          "detail": "¥68.00 → ¥12.00"
+        },
+        {
+          "id": 6812937956,
+          "name": "鹿拾忆：身体记录本·体温记录·吃药提醒",
+          "type": "iap",
+          "detail": "Pro 永久会员: ¥128.00 → ¥88.00"
+        },
+        {
+          "id": 1662238887,
+          "name": "CleanAlbum: 照片清理，删除重复相片释放空间",
+          "type": "iap",
+          "detail": "Zweep Pro 永久会员: ¥48.00 → ¥0.00"
+        },
+        {
+          "id": 1486564501,
+          "name": "三国志汉末霸业",
+          "type": "price",
+          "detail": "¥18.00 → ¥12.00"
+        },
+        {
+          "id": 1486564501,
+          "name": "三国志汉末霸业",
+          "type": "iap",
+          "detail": "英雄的黎明: ¥28.00 → ¥18.00"
+        },
+        {
+          "id": 1486564501,
+          "name": "三国志汉末霸业",
+          "type": "iap",
+          "detail": "汉末地图重制版: ¥16.00 → ¥15.00"
+        },
+        {
+          "id": 6444253288,
+          "name": "清理大师 - AI清理照片与视频",
+          "type": "iap",
+          "detail": "Lifetime Purchase VIP: ¥148.00 → ¥0.00"
+        },
+        {
+          "id": 6788331801,
+          "name": "MemoMark",
+          "type": "iap",
+          "detail": "MemoMark+ 永久解锁: ¥68.00 → ¥54.00"
+        },
+        {
+          "id": 6816555427,
+          "name": "高质量人生手册",
+          "type": "price",
+          "detail": "¥8.00 → ¥1.00"
+        },
+        {
+          "id": 6811375859,
+          "name": "PDF水印分发",
+          "type": "price",
+          "detail": "¥8.00 → 免费"
+        },
+        {
+          "id": 6480367122,
+          "name": "自律锁：不做手机控",
+          "type": "iap",
+          "detail": "life_time: ¥68.00 → ¥0.00"
+        },
+        {
+          "id": 6765803576,
+          "name": "HPTI：你的历史人格索引",
+          "type": "price",
+          "detail": "¥1.00 → 免费"
+        },
+        {
+          "id": 6786214588,
+          "name": "便历 - 便便日历",
+          "type": "price",
+          "detail": "¥3.00 → ¥1.00"
+        },
+        {
+          "id": 6755585736,
+          "name": "Dee Jellie: Jellyfin 媒体",
+          "type": "price",
+          "detail": "¥68.00 → ¥38.00"
+        },
+        {
+          "id": 6755585736,
+          "name": "Dee Jellie: Jellyfin 媒体",
+          "type": "iap",
+          "detail": "支持者 - 永久: ¥328.00 → ¥298.00"
+        },
+        {
+          "id": 6755585736,
+          "name": "Dee Jellie: Jellyfin 媒体",
+          "type": "iap",
+          "detail": "支持者 - 1个月: ¥22.00 → ¥8.00"
+        },
+        {
+          "id": 6755585736,
+          "name": "Dee Jellie: Jellyfin 媒体",
+          "type": "iap",
+          "detail": "支持者 - 1年: ¥168.00 → ¥68.00"
+        },
+        {
+          "id": 6778223704,
+          "name": "牛来",
+          "type": "price",
+          "detail": "¥8.00 → 免费"
+        },
+        {
+          "id": 6762236318,
+          "name": "双摄相机 - 同时录制横屏和竖屏视频Dual Shot",
+          "type": "price",
+          "detail": "¥1.00 → 免费"
+        },
+        {
+          "id": 6802689983,
+          "name": "Playwall: Game Backlog Tracker",
+          "type": "iap",
+          "detail": "Night Owl: ¥298.00 → ¥228.00"
+        },
+        {
+          "id": 6802689983,
+          "name": "Playwall: Game Backlog Tracker",
+          "type": "iap",
+          "detail": "Patron: ¥598.00 → ¥448.00"
+        },
+        {
+          "id": 1387400884,
+          "name": "i临帖-多宝塔碑",
+          "type": "price",
+          "detail": "¥15.00 → ¥8.00"
+        },
+        {
+          "id": 6800928630,
+          "name": "FRMT - 胶片模拟相机",
+          "type": "price",
+          "detail": "¥98.00 → ¥38.00"
+        },
+        {
+          "id": 6771271431,
+          "name": "家庭领航",
+          "type": "price",
+          "detail": "¥3.00 → 免费"
+        },
+        {
+          "id": 655753093,
+          "name": "Hash Calculator",
+          "type": "price",
+          "detail": "¥22.00 → ¥15.00"
+        },
+        {
+          "id": 6781000861,
+          "name": "Nagram",
+          "type": "price",
+          "detail": "¥18.00 → ¥6.00"
+        },
+        {
+          "id": 6759914086,
+          "name": "针孔摄像头探测器 - 酒店隐藏摄像头探测",
+          "type": "price",
+          "detail": "¥3.00 → 免费"
+        },
+        {
+          "id": 6762442876,
+          "name": "Tracker Note - 全能追踪笔记",
+          "type": "price",
+          "detail": "¥8.00 → 免费"
+        },
+        {
+          "id": 299117180,
+          "name": "Airports",
+          "type": "price",
+          "detail": "¥88.00 → 免费"
+        },
+        {
+          "id": 6779102829,
+          "name": "Xtunes - 本地音乐与有声书",
+          "type": "iap",
+          "detail": "永久授权: ¥6.00 → ¥1.00"
+        },
+        {
+          "id": 6474212499,
+          "name": "TimeTill：倒数日·倒计时小组件",
+          "type": "iap",
+          "detail": "Lifetime discount: ¥68.00 → ¥48.00"
+        },
+        {
+          "id": 428900033,
+          "name": "i临帖-勤礼碑",
+          "type": "price",
+          "detail": "¥15.00 → ¥8.00"
+        },
+        {
+          "id": 6772417782,
+          "name": "络图-WiFi热力图测绘",
+          "type": "price",
+          "detail": "¥12.00 → ¥3.00"
+        },
+        {
+          "id": 6772417782,
+          "name": "络图-WiFi热力图测绘",
+          "type": "iap",
+          "detail": "Pro 永久版: ¥198.00 → ¥88.00"
+        },
+        {
+          "id": 1398824655,
+          "name": "i临帖-九成宫",
+          "type": "price",
+          "detail": "¥15.00 → ¥8.00"
+        },
+        {
+          "id": 6759197452,
+          "name": "计步器 - 每日步数追踪",
+          "type": "iap",
+          "detail": "Premium Yearly: ¥198.00 → ¥148.00"
+        },
+        {
+          "id": 6758986130,
+          "name": "家族星团 - 认亲戚、算称呼的家族星图",
+          "type": "price",
+          "detail": "¥18.00 → ¥1.00"
+        },
+        {
+          "id": 1395894101,
+          "name": "i临帖-兰亭序",
+          "type": "price",
+          "detail": "¥15.00 → ¥8.00"
+        },
+        {
+          "id": 6759541820,
+          "name": "人生大事 - 每一件事都是人生大事",
+          "type": "iap",
+          "detail": "人生大事专业版: ¥6.00 → ¥0.00"
+        },
+        {
+          "id": 6758233482,
+          "name": "图标帝",
+          "type": "iap",
+          "detail": "图标帝专业版: ¥6.00 → ¥0.00"
+        },
+        {
+          "id": 6759190254,
+          "name": "车牌大师 - 一键生成车牌&模拟车牌生成",
+          "type": "iap",
+          "detail": "车牌大师专业版: ¥6.00 → ¥0.00"
+        },
+        {
+          "id": 6757663344,
+          "name": "全能扫码王",
+          "type": "price",
+          "detail": "¥1.00 → 免费"
+        },
+        {
+          "id": 6756155471,
+          "name": "百战天虫",
+          "type": "price",
+          "detail": "¥12.00 → ¥6.00"
+        },
+        {
+          "id": 6480389336,
+          "name": "庇护所",
+          "type": "price",
+          "detail": "¥18.00 → ¥6.00"
+        },
+        {
+          "id": 680170305,
+          "name": "7 Minute Workout Challenge",
+          "type": "iap",
+          "detail": "Bonus Workout Pack 2: ¥15.00 → ¥0.00"
+        },
+        {
+          "id": 680170305,
+          "name": "7 Minute Workout Challenge",
+          "type": "iap",
+          "detail": "Bonus Workout Pack 1: ¥15.00 → ¥0.00"
+        },
+        {
+          "id": 6761821105,
+          "name": "历史上的今天 - 历史今日大事件",
+          "type": "iap",
+          "detail": "历史上的今天专业版: ¥6.00 → ¥0.00"
+        },
+        {
+          "id": 6761331058,
+          "name": "宝宝记录：喂奶睡眠尿布与成长",
+          "type": "iap",
+          "detail": "家庭共享终身版: ¥18.00 → ¥9.90"
+        },
+        {
+          "id": 1564232180,
+          "name": "家默本",
+          "type": "price",
+          "detail": "¥8.00 → 免费"
+        },
+        {
+          "id": 1290096679,
+          "name": "Facula",
+          "type": "price",
+          "detail": "¥8.00 → 免费"
+        },
+        {
+          "id": 6760477510,
+          "name": "Mindful Body: 训练与追踪",
+          "type": "iap",
+          "detail": "Mindful Body Pro: ¥198.00 → ¥98.00"
+        },
+        {
+          "id": 6502439587,
+          "name": "GlideGear: AI Teleprompter Pro",
+          "type": "iap",
+          "detail": "Lifetime basic access plan: ¥698.00 → ¥498.00"
+        },
+        {
+          "id": 6502439587,
+          "name": "GlideGear: AI Teleprompter Pro",
+          "type": "iap",
+          "detail": "Credits Pack Extra Large: ¥328.00 → ¥268.00"
+        },
+        {
+          "id": 6502439587,
+          "name": "GlideGear: AI Teleprompter Pro",
+          "type": "iap",
+          "detail": "Credits Pack Large: ¥198.00 → ¥148.00"
+        },
+        {
+          "id": 6502439587,
+          "name": "GlideGear: AI Teleprompter Pro",
+          "type": "iap",
+          "detail": "Credits Pack Medium: ¥98.00 → ¥88.00"
+        },
+        {
+          "id": 6502439587,
+          "name": "GlideGear: AI Teleprompter Pro",
+          "type": "iap",
+          "detail": "Credits Pack Small: ¥38.00 → ¥28.00"
+        },
+        {
+          "id": 6502439587,
+          "name": "GlideGear: AI Teleprompter Pro",
+          "type": "iap",
+          "detail": "Lifetime access plan: ¥998.00 → ¥798.00"
+        },
+        {
+          "id": 6444508254,
+          "name": "汉末霸业",
+          "type": "price",
+          "detail": "¥18.00 → ¥12.00"
+        },
+        {
+          "id": 6444508254,
+          "name": "汉末霸业",
+          "type": "iap",
+          "detail": "美术升级包: ¥20.00 → ¥18.00"
+        },
+        {
+          "id": 6444508254,
+          "name": "汉末霸业",
+          "type": "iap",
+          "detail": "群英荟: ¥20.00 → ¥18.00"
+        },
+        {
+          "id": 6444508254,
+          "name": "汉末霸业",
+          "type": "iap",
+          "detail": "出类拔萃: ¥20.00 → ¥18.00"
+        },
+        {
+          "id": 6444508254,
+          "name": "汉末霸业",
+          "type": "iap",
+          "detail": "英雄的黎明: ¥20.00 → ¥18.00"
+        },
+        {
+          "id": 6444508254,
+          "name": "汉末霸业",
+          "type": "iap",
+          "detail": "山河归一: ¥20.00 → ¥18.00"
+        },
+        {
+          "id": 6444508254,
+          "name": "汉末霸业",
+          "type": "iap",
+          "detail": "华夏九州-水浒英雄传: ¥20.00 → ¥18.00"
+        },
+        {
+          "id": 6757969502,
+          "name": "CNAPS - 银行联行号银联号查询清算行号开户行联行号查询",
+          "type": "price",
+          "detail": "¥1.00 → 免费"
+        },
+        {
+          "id": 498360026,
+          "name": "睡觉时间+: − 睡眠周期追踪",
+          "type": "iap",
+          "detail": "Premium: ¥198.00 → ¥123.00"
+        },
+        {
+          "id": 6756836150,
+          "name": "应用集",
+          "type": "iap",
+          "detail": "应用集专业版: ¥6.00 → ¥0.00"
+        },
+        {
+          "id": 469705478,
+          "name": "世界地图 -中国的",
+          "type": "price",
+          "detail": "¥8.00 → 免费"
+        },
+        {
+          "id": 931188326,
+          "name": "DayCost",
+          "type": "price",
+          "detail": "¥22.00 → 免费"
+        },
+        {
+          "id": 1533372181,
+          "name": "什么时辰 - 生辰文字时钟小组件Widgets",
+          "type": "price",
+          "detail": "¥8.00 → 免费"
+        },
+        {
+          "id": 6759132280,
+          "name": "海关税则速查 - 2026海关税则查询海关编码查询进出口关税",
+          "type": "price",
+          "detail": "¥1.00 → 免费"
+        },
+        {
+          "id": 6758887384,
+          "name": "车牌号查询 - 车牌号码查询归属地车牌属地信息查询",
+          "type": "price",
+          "detail": "¥1.00 → 免费"
+        },
+        {
+          "id": 6757795954,
+          "name": "戒了没",
+          "type": "price",
+          "detail": "¥8.00 → ¥4.00"
+        },
+        {
+          "id": 1551596643,
+          "name": "模拟地铁",
+          "type": "price",
+          "detail": "¥9.00 → ¥6.00"
+        },
+        {
+          "id": 1437479513,
+          "name": "逃脱者：困境突围",
+          "type": "price",
+          "detail": "¥15.00 → ¥10.00"
+        },
+        {
+          "id": 6450877530,
+          "name": "花园之间",
+          "type": "price",
+          "detail": "¥12.00 → ¥3.00"
+        }
+      ]
+    }
+  },
+  {
     "timestamp": 1798716157855,
     "cn": {
       "total": 25,
@@ -3757,310 +4241,6 @@
           "name": "WiFox",
           "type": "price",
           "detail": "¥22.00 → 免费"
-        }
-      ]
-    }
-  },
-  {
-    "timestamp": 1797872882827,
-    "cn": {
-      "total": 49,
-      "price": 25,
-      "iap": 24,
-      "apps": [
-        {
-          "id": 6758010612,
-          "name": "箭头音乐 - 自建音乐服务客户端",
-          "type": "price",
-          "detail": "¥58.00 → 免费"
-        },
-        {
-          "id": 6837245436,
-          "name": "留白壁纸 - 锁屏壁纸",
-          "type": "price",
-          "detail": "¥18.00 → 免费"
-        },
-        {
-          "id": 6833451550,
-          "name": "Seeora - 实况拼图·九宫格切图·裸眼3D照片书",
-          "type": "iap",
-          "detail": "终身会员: ¥198.00 → ¥58.00"
-        },
-        {
-          "id": 6833451550,
-          "name": "Seeora - 实况拼图·九宫格切图·裸眼3D照片书",
-          "type": "iap",
-          "detail": "Seeora Member Yearly: ¥88.00 → ¥38.00"
-        },
-        {
-          "id": 6833451550,
-          "name": "Seeora - 实况拼图·九宫格切图·裸眼3D照片书",
-          "type": "iap",
-          "detail": "Seeora Member Monthly: ¥12.00 → ¥8.00"
-        },
-        {
-          "id": 6804634550,
-          "name": "SeeBoth · 飓风相机 · 前后双摄",
-          "type": "price",
-          "detail": "¥8.00 → 免费"
-        },
-        {
-          "id": 6816806372,
-          "name": "ImgClean：手机存储空间清理",
-          "type": "iap",
-          "detail": "月度会员: ¥28.00 → ¥18.00"
-        },
-        {
-          "id": 6816806372,
-          "name": "ImgClean：手机存储空间清理",
-          "type": "iap",
-          "detail": "周度会员: ¥12.00 → ¥8.00"
-        },
-        {
-          "id": 6816806372,
-          "name": "ImgClean：手机存储空间清理",
-          "type": "iap",
-          "detail": "年度会员: ¥68.00 → ¥38.00"
-        },
-        {
-          "id": 6790085987,
-          "name": "OWrite Pro",
-          "type": "iap",
-          "detail": "OWrite Pro 永久解锁: ¥88.00 → ¥68.00"
-        },
-        {
-          "id": 6790085987,
-          "name": "OWrite Pro",
-          "type": "iap",
-          "detail": "OWrite Pro 年度订阅: ¥68.00 → ¥48.00"
-        },
-        {
-          "id": 6790085987,
-          "name": "OWrite Pro",
-          "type": "iap",
-          "detail": "OWrite Pro 月度订阅: ¥8.00 → ¥6.00"
-        },
-        {
-          "id": 1467417914,
-          "name": "iWriter 2",
-          "type": "price",
-          "detail": "¥58.00 → ¥28.00"
-        },
-        {
-          "id": 6797989232,
-          "name": "Konnakol",
-          "type": "price",
-          "detail": "¥48.00 → ¥22.00"
-        },
-        {
-          "id": 620009806,
-          "name": "Skyrim Database: Map & Alchemy",
-          "type": "iap",
-          "detail": "Master Supporter: ¥98.00 → ¥88.00"
-        },
-        {
-          "id": 620009806,
-          "name": "Skyrim Database: Map & Alchemy",
-          "type": "iap",
-          "detail": "Expert Supporter: ¥98.00 → ¥58.00"
-        },
-        {
-          "id": 6787106097,
-          "name": "Develop Later: Film & Party",
-          "type": "iap",
-          "detail": "Unlock Everything: ¥68.00 → ¥38.00"
-        },
-        {
-          "id": 6780600464,
-          "name": "KinetSoul AI情绪伙伴",
-          "type": "price",
-          "detail": "¥68.00 → ¥58.00"
-        },
-        {
-          "id": 1290260255,
-          "name": "推理恋爱 - 高自由度galgame",
-          "type": "price",
-          "detail": "¥18.00 → 免费"
-        },
-        {
-          "id": 6786212021,
-          "name": "Rovo Cam",
-          "type": "iap",
-          "detail": "Rovo Cam Pro 永久版: ¥28.00 → ¥22.00"
-        },
-        {
-          "id": 6760871632,
-          "name": "每日黄历 - 万年历与农历节气、天气预报、法定节假日与调休表",
-          "type": "iap",
-          "detail": "一个月VIP: ¥8.00 → ¥3.00"
-        },
-        {
-          "id": 6760871632,
-          "name": "每日黄历 - 万年历与农历节气、天气预报、法定节假日与调休表",
-          "type": "iap",
-          "detail": "年度会员: ¥28.00 → ¥18.00"
-        },
-        {
-          "id": 6774911049,
-          "name": "Lumen - 双摄Vlog相机",
-          "type": "price",
-          "detail": "¥6.00 → 免费"
-        },
-        {
-          "id": 6780620671,
-          "name": "Solitvde Reverb",
-          "type": "price",
-          "detail": "¥48.00 → ¥28.00"
-        },
-        {
-          "id": 6760935768,
-          "name": "Mossca Player - HiFi音乐",
-          "type": "iap",
-          "detail": "Mossca Pro 永久会员: ¥328.00 → ¥128.00"
-        },
-        {
-          "id": 6781266330,
-          "name": "火锅侠 - 火锅计时器",
-          "type": "iap",
-          "detail": "火锅侠 Pro · 终身: ¥18.00 → ¥9.90"
-        },
-        {
-          "id": 6783404970,
-          "name": "Live拼拼 - Livephoto实况照片拼图神器",
-          "type": "price",
-          "detail": "¥8.00 → ¥1.00"
-        },
-        {
-          "id": 6761484595,
-          "name": "FastZen：禁食计时器",
-          "type": "iap",
-          "detail": "FastZen Custom Week: ¥38.00 → ¥28.00"
-        },
-        {
-          "id": 458022442,
-          "name": "德语4初学者 - (DE4L2 - PE)",
-          "type": "price",
-          "detail": "¥15.00 → ¥3.00"
-        },
-        {
-          "id": 962263890,
-          "name": "Duplicate File Finder Pro",
-          "type": "price",
-          "detail": "¥228.00 → ¥198.00"
-        },
-        {
-          "id": 6760734723,
-          "name": "Imposter: Who Is the Spy Game",
-          "type": "iap",
-          "detail": "Premium Lifetime: ¥198.00 → ¥38.00"
-        },
-        {
-          "id": 6761359971,
-          "name": "Dahlia Tape Delay",
-          "type": "price",
-          "detail": "¥28.00 → ¥15.00"
-        },
-        {
-          "id": 6757694225,
-          "name": "打工喵 - 工资实时计算器，上班摸鱼日报",
-          "type": "iap",
-          "detail": "Pro 永久会员: ¥48.00 → ¥38.00"
-        },
-        {
-          "id": 6761066887,
-          "name": "IPTV Smarters Pro 直播 M3U",
-          "type": "iap",
-          "detail": "IPTV Premium Yearly: ¥79.00 → ¥59.00"
-        },
-        {
-          "id": 6767906574,
-          "name": "OffShelf: Study Timer, Tracker",
-          "type": "iap",
-          "detail": "OffShelf Premium — Weekly: ¥28.00 → ¥15.00"
-        },
-        {
-          "id": 6767906574,
-          "name": "OffShelf: Study Timer, Tracker",
-          "type": "iap",
-          "detail": "OffShelf Premium — Annual: ¥298.00 → ¥148.00"
-        },
-        {
-          "id": 1209684795,
-          "name": "Panogrid",
-          "type": "price",
-          "detail": "¥8.00 → 免费"
-        },
-        {
-          "id": 1566504157,
-          "name": "天体重力 - 牛顿万有引力定律",
-          "type": "price",
-          "detail": "¥38.00 → 免费"
-        },
-        {
-          "id": 6744247860,
-          "name": "捏泡泡纸",
-          "type": "price",
-          "detail": "¥1.00 → 免费"
-        },
-        {
-          "id": 6760844961,
-          "name": "Detect Metal",
-          "type": "price",
-          "detail": "¥38.00 → ¥28.00"
-        },
-        {
-          "id": 1114389016,
-          "name": "小时刻-时间线日记",
-          "type": "price",
-          "detail": "¥22.00 → 免费"
-        },
-        {
-          "id": 6746965680,
-          "name": "一拳超响",
-          "type": "price",
-          "detail": "¥1.00 → 免费"
-        },
-        {
-          "id": 893199093,
-          "name": "iWriter Pro",
-          "type": "price",
-          "detail": "¥88.00 → ¥38.00"
-        },
-        {
-          "id": 6739067155,
-          "name": "藏讯预约助手",
-          "type": "price",
-          "detail": "¥6.00 → ¥3.00"
-        },
-        {
-          "id": 6742566060,
-          "name": "DocCompare - PDF比较",
-          "type": "iap",
-          "detail": "永久高级版: ¥398.00 → ¥148.00"
-        },
-        {
-          "id": 892374380,
-          "name": "iWriter Pro",
-          "type": "price",
-          "detail": "¥38.00 → ¥22.00"
-        },
-        {
-          "id": 1313357241,
-          "name": "Glass & Island  - Custom Notch",
-          "type": "price",
-          "detail": "¥8.00 → 免费"
-        },
-        {
-          "id": 1438820350,
-          "name": "末日方舟(无广告版)",
-          "type": "price",
-          "detail": "¥30.00 → ¥18.00"
-        },
-        {
-          "id": 594731639,
-          "name": "超级MP3格式转换器",
-          "type": "price",
-          "detail": "付费 → 免费"
         }
       ]
     }
