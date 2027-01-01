@@ -2,6 +2,61 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 6813929452,
+      "name": {
+        "cn": "Forever Talents"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798786548808,
+      "_discountType": "app"
+    },
+    {
+      "id": 6847530451,
+      "name": {
+        "cn": "Just A Dict 极客词典"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798786554334,
+      "_discountType": "app"
+    },
+    {
+      "id": 6831141753,
+      "name": {
+        "cn": "原译 - AI 网页翻译"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798786554337,
+      "_discountType": "app"
+    },
+    {
+      "id": 6840488999,
+      "name": {
+        "cn": "我的导航-好用的旅行搭子"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798786557010,
+      "_discountType": "app"
+    },
+    {
+      "id": 6852412829,
+      "name": {
+        "cn": "Nowhere Train"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798786562607,
+      "_discountType": "app"
+    },
+    {
       "id": 963373273,
       "name": {
         "cn": "DateLens：时间戳相机"
