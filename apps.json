@@ -2,6 +2,83 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 963373273,
+      "name": {
+        "cn": "DateLens：时间戳相机"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798760363273,
+      "_discountType": "app"
+    },
+    {
+      "id": 6822074325,
+      "name": {
+        "cn": "World Tides 2027"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798760357441,
+      "_discountType": "app"
+    },
+    {
+      "id": 6751441944,
+      "name": {
+        "cn": "学易工具"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798760363270,
+      "_discountType": "app"
+    },
+    {
+      "id": 6835760846,
+      "name": {
+        "cn": "Display2"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798760363258,
+      "_discountType": "app"
+    },
+    {
+      "id": 6740609838,
+      "name": {
+        "cn": "年度进度：倒计时小组件"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798760363258,
+      "_discountType": "app"
+    },
+    {
+      "id": 6831017439,
+      "name": {
+        "cn": "Passfoto: Photo Studio"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798760363273,
+      "_discountType": "app"
+    },
+    {
+      "id": 6778866634,
+      "name": {
+        "cn": "SleepCat-睡眠监测, 鼾声记录SleepCycle"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798760368946,
+      "_discountType": "app"
+    },
+    {
       "id": 336363694,
       "name": {
         "cn": "New Year Countdown"
@@ -30561,8 +30638,8 @@
       "name": {
         "cn": "静谧时钟"
       },
-      "addType": "external",
-      "addSource": "OODATA",
+      "addType": "auto",
+      "addSource": "paid-top",
       "_shouldBePaid": true,
       "_externalSource": "OODATA",
       "_externalSourceFirstSeen": 1789769828613,
