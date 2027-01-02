@@ -2,6 +2,39 @@
   "$schema": "apps.json-schema.json",
   "appConfig": [
     {
+      "id": 6827484531,
+      "name": {
+        "cn": "习惯助手"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798870413374,
+      "_discountType": "app"
+    },
+    {
+      "id": 6758741150,
+      "name": {
+        "cn": "英中大词典：AI增强版"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798870416099,
+      "_discountType": "app"
+    },
+    {
+      "id": 6836500792,
+      "name": {
+        "cn": "Calibre Web Companion"
+      },
+      "addType": "auto",
+      "addSource": "paid-top",
+      "_shouldBePaid": true,
+      "_externalSourceFirstSeen": 1798870418781,
+      "_discountType": "app"
+    },
+    {
       "id": 6845442855,
       "name": {
         "cn": "美剧鸟—海量热门谜季匣"
